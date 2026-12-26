@@ -1,0 +1,5 @@
+0=Acho que é só isso.
+1=E agora?
+2=Acho que devíamos falar com algumas testemunhas de novo.
+3=Tipo o Sr. Furtado... e a Azarina?
+4=É. Quero muito perguntar ao Sr. Furtado das superstições da vila e do Tenma Taro.

@@ -1,0 +1,4 @@
+0=Que zona! Que desastre completo! Lindo! Era tudo o que eu queria hoje!
+1=Essa Wright é artista de festinha infantil: nem estourou e já virou decadente!
+2=Hm? [(Tem alguém no palco.)
+3=(Quem será, e o que está fazendo? Talvez seja bom falar com ele.)

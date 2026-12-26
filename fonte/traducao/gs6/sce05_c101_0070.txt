@@ -1,0 +1,10 @@
+0=Quero que o tribunal preste atenção nisto, bem aqui!
+1=Hmm... Receio não entender nada.
+2=O que exatamente estamos vendo aqui, Sr. Wright?
+4=Esse olhar distante sugere que a mente dele está igualmente distante, no mundo da lua.
+5=A defesa vai se concentrar no julgamento, se não for pedir demais.
+6=(Bom, isso me trouxe de volta à realidade rapidinho.)
+11=Pétalas de flor, Sr. Wright?
+12=Estas pétalas são de um tipo de flor que não tinha no salão de festas.
+13=Quer dizer que devem ter entrado na lanterna quando ela tava em outro lugar.
+14=E onde propõe que seja esse "outro lugar", Sr. Wright?

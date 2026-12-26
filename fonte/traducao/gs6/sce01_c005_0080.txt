@@ -1,0 +1,11 @@
+0=27 de abril|TV Tomada 2 - Estúdio
+1=Eita! Olha só este lugar!
+2=Tem tanta coisa acontecendo ao mesmo tempo que estou ficando tonto.
+3=Olha aquele telão! E escuta aqueles apresentadores!
+4="[Assassinato Mágico! Plateia vê homem ser perfurado ao vivo!]"
+5="[Trucy Wright, a Mágica de Dezessete Anos!]"
+6="[Imagens exclusivas do crime hediondo, na íntegra e sem cortes!]"
+7=Não podem exibir isso! A Trucy vai ser julgada pela opinião pública!
+8=Bom, duvido que a gente consiga impedir que passem isso...
+9=...mas podemos provar a inocência dela num tribunal de verdade!
+10=Não importa o lixo que mostrem na TV, no julgamento a gente esclarece tudo!

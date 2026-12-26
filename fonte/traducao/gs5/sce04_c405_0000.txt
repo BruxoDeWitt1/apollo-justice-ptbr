@@ -1,0 +1,8 @@
+0=É uma bela teoria, Sr. Wright, mas receio que seja impossível.
+1=O q-quê?! Por quê?!
+2=A jaqueta da vítima está bem visível ali no vídeo!
+3=E é precisamente esse o problema.
+4=O crachá da jaqueta achada no local confirma, sem dúvida, que era a da vítima.
+5=Se quem saiu do laboratório vestia mesmo a jaqueta da vítima...
+6=...como ela pode ter ido parar de novo no local do crime?!
+7=Hmm... [(O que está havendo? Isso não faz sentido...)

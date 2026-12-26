@@ -1,0 +1,17 @@
+0=Muito bem. Vejamos o que você tem, defesa.
+1=O que a vítima podia estar segurando que servisse de guia na escuridão?
+2=A vítima estava segurando isto!
+4=...NÃO era o que eu queria dizer...?
+5=Você mudou a resposta por causa da minha reação, não foi?
+6=(Ahh, ele é bom...)
+7=Hmpf. Advogados! Criaturas tristes e patéticas...
+8=Hora de uma penalidade triste e patética!
+9=Aaaaaaagh!
+10=Belo tom nesse grito, cara. Solta esse gogó!
+11=Vossa Magistratura, por favor, me deixe tentar de novo!
+12=Isso! Manda esse crescendo insano mais uma vez!
+13=Muito bem. Permito que tente de novo.
+21=Acredito que a vítima segurava... o [baú do tesouro].
+22=Hm?
+24=Quêêê?
+25=Ficou louco?

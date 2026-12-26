@@ -1,0 +1,10 @@
+0=Isto mostra onde a vítima foi morta!
+1=Isso mostra onde a vítima foi morta?
+2=Deixo por conta da sua imaginação.
+3=...Eu imaginava lhe dar uma penalidade, mas agora não preciso mais só imaginar.
+4=(Imagina só...)
+5=Eu sabia. A vítima não pode ter sido morta em outro lugar que não a praça.
+6=Não, ela foi morta em outro lugar!
+7=(Era um lugar verde e felpudo.)
+8=(Sei que já vi um lugar assim, mas onde?)
+16=O [esconderijo secreto] que os rebeldes usavam!

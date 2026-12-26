@@ -1,0 +1,3 @@
+11=A porta está destrancada!
+12=Obrigado, Bonny! Bom, Athena, lá vamos nós.
+13=A escada do Abismo... É por aqui que se chega à passagem do porão.

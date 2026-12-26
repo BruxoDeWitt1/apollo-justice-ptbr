@@ -1,0 +1,15 @@
+0=Esta é a prova de que a Rifle visitou o palco do show!
+1=Advogado não sou, mas até um pirata como eu vê que isso está errado. Arr!
+3=ESSA PROVA É FURADA, VIROU VERGONHA! ISCA DE TUBARÃO, SAI FORA, PAMONHA!
+4=Hmm, sim. Concordo plenamente. Essa prova [não sustenta a afirmação], Sr. Wright.
+5=Com mil trovões, Meritíssimo! Levais jeito para o rap!
+6=(Por alguma razão, a sola dos pés da Rifle estava [rosa]...)
+9=...Prometo apresentar uma prova bem melhor desta vez, Meritíssimo!
+10=Oh, céus! Que plaquinha fofa. Vejam que estrelinhas adoráveis!
+11=Na verdade, são [estrelas-do-mar]. Foi a Srta. Buccaneri quem pintou a placa.
+12=Na madrugada do dia 20, ela a deixou no palco do show para secar.
+13=O Sr. Rimas ficou de olho na placa enquanto a tinta secava.
+14=Sim, é verdade! Mas aonde quereis chegar?
+15=Nesta placa...
+16=...está a prova de que a Rifle visitou o palco.
+17=Prova da visita da pinguim? Receio não estar vendo...

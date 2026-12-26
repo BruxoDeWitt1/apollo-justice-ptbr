@@ -1,0 +1,15 @@
+0=Um guia na escuridão?
+1="[Algo]"? É mais do que um pouco vago, não acha?
+2=Não vai levantar a plateia com um palpite meia-boca desses, mano!
+3=Tem que chegar com tudo, fazer a galera sentir, tá ouvindo?!
+4=Que nem os meus versos, bicho! Uhuu!
+5=Hmm... Bem, receio não entender muito bem a letra da testemunha, também...
+6=Mas, num julgamento, os argumentos têm de ser claros e precisos.
+7=Vejamos um pouco dessa clareza e precisão agora, defesa.
+8=(Ih. O que eu faço?)
+9=Pode nos apresentar algo que tenha servido de guia na escuridão?
+10=(Bom, não posso simplesmente dizer "não, não posso". Nem se eu quisesse.)
+11=(Se eu fizesse isso, o julgamento inteiro acabaria.)
+12=(Tenho que dizer algo, qualquer coisa, mesmo que seja um blefe!)
+13=Sim, posso!
+14=(Porque TEM que haver alguma coisa!)

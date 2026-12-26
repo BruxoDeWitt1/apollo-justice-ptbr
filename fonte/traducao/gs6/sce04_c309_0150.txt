@@ -1,0 +1,14 @@
+0=Acho que estes respingos de sangue são de...
+15=Acredita mesmo que o sangue é dessa pessoa?
+17=E de quem acha que é esta penalidade?
+18=Acho que essa é bem óbvia...
+19=(O jeito como o sangue respingou também devia deixar bem óbvio de quem ele é.)
+20=Agora, pode a defesa nos dizer de quem é o sangue nestas roupas?
+21=Se o assassino usou estas roupas durante o crime...
+22=...então os respingos só podem ser do ministro Inga.
+24=Eu achava que era tudo do Dhurke, mas faz sentido.
+25=Só tem um jeito de ter certeza. Vamos mandar analisar essas manchas agora mesmo!
+26=De fato. Pode ser a prova conclusiva de que precisamos contra a rainha.
+27=Não podem provar que fui eu quem escondeu essas roupas!
+28=Podem muito bem ter sido escondidas por um terceiro!
+29=(...Será que podem mesmo?)

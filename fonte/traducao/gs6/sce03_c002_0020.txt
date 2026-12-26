@@ -1,0 +1,17 @@
+0=Promotor Blackquill, tem algum protesto ao depoimento desta testemunha?
+1=.........Não.
+2=Tsc! Decida-se, Monge Tristonho Sahdmadhi. Primeiro me exorciza, agora isto.
+3=Hmpf. Basta-lhe fazer o que manda este humilde servo da Santa Mãe.
+4=Não havendo protestos, Meritíssimo, passemos à salvação da alma da vítima.
+5=Ei! A advogada de defesa aqui sou EU, promotor Sahdmadhi!
+6=E talvez eu tenha um protesto ou dois depois que REALMENTE acarear a testemunha!
+7=Por que tá perguntando pro promotor Blackquill?! Era pra perguntar pra MIM!
+9="[Agitar o vento está além do poder de um pintinho.]"
+10=Em outras palavras, os inexperientes são inúteis.
+11=Tendo isso em mente, pareceu-me mais sensato consultar o promotor Blackquill.
+13=Ele nem sequer a vê como adversária, Cykes-dono!
+14=Pois eu não vou deixar nenhum dos dois me insultar!
+15=Vou mostrar que não sou nenhum "pintinho" inexperiente!
+16=Excelência! Tô pronta pra acarear a testemunha!
+18=Espero que faça o promotor Sahdmadhi vê-la como uma adversária à altura.
+19=Permito a sua acareação, então trate de malhar o ferro enquanto está quente!

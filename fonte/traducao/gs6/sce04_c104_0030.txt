@@ -1,0 +1,17 @@
+0=O senhor diz que o doutor tava em pé diante das estantes, absorto num livro?
+1=Lamento, mas parece que o seu depoimento não é nada confiável.
+2=Que afirmação ousada. Bem, vamos ver se consegue sustentá-la.
+3=Desafio você a provar que não sou cem por cento confiável.
+4=Com todo o prazer.
+5=Parece que a vista do doutor tinha piorado tanto que ele precisava de óculos pra ler.
+6=Só que os óculos de leitura tavam lá na mesa dele.
+7=Então não tem como ele tá lendo diante das estantes!
+8=Hrrrrrrgh!
+9=Sinto muito, Sr. Ítico-Tibbio, mas...
+10=...vou ter que pedir que explique essa discrepância ao eleitorado!
+11=Ngah, gah gah gah!
+12=E-E-Eu...
+14=E-Eu explico, seu cão sarnento!
+15=É que eu simplesmente me enganei.
+16=O doutor estava sentado à mesa quando o Sr. Reb'eldi o golpeou na cabeça!
+17=Mas aí o doutor ia tá de frente pra ele. Não ia ver e tentar fugir?

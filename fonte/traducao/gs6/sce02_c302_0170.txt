@@ -1,0 +1,7 @@
+12=Não acho nenhuma contradição, Maya.
+13=Não desiste ainda, Nico.
+14=Tipo, e aquela Revelação? Sabe, a que dizia:
+15="[A vítima estava com as mãos na laje de pedra do esconderijo]."
+16=Tem alguma coisa aí que não bate com as sensações do falecido.
+17=Entendi o que você quer dizer...
+18=Vamos comparar as [sensações] da vítima com essa Revelação.

@@ -1,0 +1,17 @@
+0=18 de abril|Mansão Kyubi - Vestíbulo
+1=É a maldição, a maldição! A maldição do Tenma Taro!
+3=Ocês de fora ignora as superstição, e quem paga é NÓIS! Num se mete, tá bom?!
+5=Ai! Que história é essa de maldição?
+6=O Tenma Taro vai amaldiçoar nóis tudo se ocês num parar de meter o nariz!
+7=Para com a investigação! Escuta o que as superstição diz!
+8=Certo... Hum...
+9=Que tal obedecer à lei... antes de obedecer às superstições?
+11=Ei, o que o Widget tá fazendo no seu pescoço? Ele é meu!
+12=O senhor sabe muito bem que não pode sair roubando as coisas dos outros!
+13=O mesmo vale para o meu bracelete!
+14=D-D-Desculpa, desculpa! Prometo que num faço mais!
+15=Tsc, ele quase sequestrou o meu Widgetinho fofo.
+16=Que babaca!
+17=Desculpaaaaaa!
+18=*ai, ai* Tanuki velho não aprende truque novo.
+19=(Já que ele está aqui, acho que devemos perguntar sobre o que aconteceu.)

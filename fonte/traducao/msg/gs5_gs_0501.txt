@@ -1,0 +1,5 @@
+0=Uma hora para o lançamento.
+1=Por favor, iniciem a última verificação.
+2=Verificação concluída!|Tudo em ordem.
+3=Estamos prontos, é só dizer!
+4=Na escuta, HAT-2! Na escuta!|Estão me ouvindo?!

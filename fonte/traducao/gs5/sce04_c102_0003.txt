@@ -1,0 +1,11 @@
+0=19 de dezembro|Centro Espacial Cosmos - Museu Espacial
+1=Uau! Que lugar É este?!
+2=Aquele... Aquele foguete é de verdade?!
+3=Bem-vindos! Bem-vindos!
+4=O Museu Espacial abre ao público todos os dias do ano, das 9h às 19h!
+5=Conheça a história da exploração espacial do país e o Projeto HAT-1!
+6=O foguete é só uma réplica, mas tem o mesmo tamanho do verdadeiro!
+7=O Museu Espacial... Ah, aqui no mapa.
+8=Certo, então fica do lado oposto do prédio principal em relação à Plataforma 1.
+9=Folheto do Centro Espacial atualizado no Processo.
+10=Pergunte o que quiser! Qualquer coisa! Eu explico!

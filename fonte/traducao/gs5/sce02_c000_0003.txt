@@ -1,0 +1,8 @@
+0=Bom, não dá para ficar aqui parado feito ostra!
+1=Quero que conheçam logo a minha amiga! Venham ao [Aquário Vento em Popa] comigo!
+2=É para já!
+3=E eu também vou!
+4=Desculpe, mas preciso que você cuide do escritório até a Trucy voltar.
+5=Nunca se sabe quando um novo cliente vai aparecer.
+6=Por que EU é que tenho que ficar?!
+7=Muitíssimo obrigado, Apollo. Bom, moças, vamos [para] o aquário?

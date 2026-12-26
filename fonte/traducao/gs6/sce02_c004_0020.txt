@@ -1,0 +1,15 @@
+0=Lady Kreya não mudou de ideia, e simplesmente esperar não mudará isso.
+1=N-Não dá para esperar só mais um pouco? [(Será que ela vai se abrir um dia?)
+2=Ah, ainda estão aqui.
+3=Lady Kreya...
+4=Sra. Em'mim... A senhora acha que está pronta para falar?
+5=...Tudo bem para você, querido? ...Sim. Sim, eu aviso a ele.
+6=Lady Kreya, não precisa falar com este advogado se não for do seu desejo.
+7=Não, está tudo bem. Se meu marido ainda estivesse conosco, ele diria...
+8="Por mais que me doa ver minha linda esposa falar de tais assuntos..."
+9="...se ajudar a achar a verdade... pergunta o que quiseres."
+10=T-Tá bom, vou aceitar a sua generosa oferta.
+11=(Espera... A Sra. Em'mim acabou de se chamar de "linda"?)
+12=Ora, o que está esperando?!
+13=Faça suas perguntas depressa, para que sua partida seja igualmente rápida!
+14=S-Sim, claro...

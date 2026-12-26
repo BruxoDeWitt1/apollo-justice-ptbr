@@ -1,0 +1,15 @@
+0=Então, o senhor acha que esta máscara é autêntica?
+1=Sem dúvida. Essa aí é a máscara que o Incrível Nove-Caudas usava.
+2=E o cabelo branco que achei dentro da máscara?
+3=Espera! Acabo de pensar numa coisa!
+4=Lembra do pelo dourado que a gente achou na cena do crime?
+5=Será que ele veio desta máscara?
+6=Olha! Tem até um lugar em que falta um pouco de pelo.
+7=Hmm... Então esta máscara esteve na cena do crime em algum momento.
+8=O que quer dizer......... [(O que isso quer dizer?)
+9=(Alguém de cabelo branco, ligado ao crime e contra a fusão?)
+10=(Não pode ser...! Será que o Incrível Nove-Caudas e o vereador são...?!)
+11=O que foi, Apollo? Você devia ver a sua cara!
+12=Ah, não, não é n-nada.
+13=(Talvez a Azarina saiba de algo, já que trabalha aqui...)
+14=Pelo Dourado recolocado na máscara do Incrível Nove-Caudas.

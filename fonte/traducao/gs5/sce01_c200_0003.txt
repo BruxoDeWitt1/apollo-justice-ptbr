@@ -1,0 +1,13 @@
+0=Há alguma outra novidade que a gente devesse saber?
+1=Hm, agora que falou...
+2=Nosso suspeito tem amnésia parcial, mas conseguiu se lembrar de uma coisa.
+3=Conseguiu? O que ele disse?
+4=Disse que não queria falar com a gente.
+5=As palavras exatas foram: "Não tenho obrigação de falar com vós, mortais!"
+6=...e outras coisas do gênero.
+7=(Do que será que o prefeito Tenma se lembrou?)
+8=Pena que não dá para perguntar agora: o promotor Blackquill o está interrogando.
+9=Já sei! Por que não esperam no parquinho com as outras crianças? Ha ha.
+10=E agora, Apollo?
+11=Que tal nos reorganizarmos lá na agência?
+12=Boa ideia. Quem sabe o Sr. Wright não solta umas palavras sábias?

@@ -1,0 +1,9 @@
+0=Aonde pensa que vai, Cabeça Espetada?
+1=Não foi você quem disse que desejava falar comigo?
+2=(É melhor eu ficar aqui e falar com a Rayfa por enquanto.)
+3=O que é mesmo esse emblema estranho na bolsa dela?
+4=É do Samurai de Aço, um herói de ação lá do meu país.
+5=É tão parecido com a Justiceira Emplumada... É impressionante.
+6=Hmm, entendo... "Samurai de Aço"...
+7=Você ficou interessada, né?
+8=D-De onde tirou essa ideia?!

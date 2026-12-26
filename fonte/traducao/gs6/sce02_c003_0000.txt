@@ -1,0 +1,17 @@
+0=10 de maio|Praça da Devoção
+1=(Uau... Eles AINDA estão rezando!)
+2=A devoção religiosa de nosso povo é o orgulho de nosso reino.
+3=Aconteça o que acontecer, continuarão a rezar até amanhã à tarde.
+4=(Bom, uma coisa eu admito: tanta devoção com certeza merece respeito...)
+5=Agora, achar a Ema.
+6=Ei, você aí! Espera.
+7=Quero te perguntar uma coisa.
+8=T-Tá bom...
+9=Cê me conhece? E eu conheço você?
+10=Hã, bom... E-Eu sou o Phoenix. Phoenix Wright. Sou advogado.
+11=Não, não...!
+12=Quero saber se cê sabe quem EU sou!
+13=H-Hã?
+14=Como é que eu vou saber? Eu nunca vi o senhor antes.
+15=(Este cara está agindo de um jeito bem estranho. Será que tem amnésia?)
+16=(É bom conversar mais com ele, caso tenha alguma ligação com o caso.)

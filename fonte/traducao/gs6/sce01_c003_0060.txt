@@ -1,0 +1,16 @@
+0=Bom, acho que isso encerra a investigação do palco.
+1=Na verdade... ainda tem a área [atrás daquela cortina]...
+2=Você não quer saber o que tem lá atrás?
+3=Claro que quero. Mas a Ema disse para a gente não mexer em nada, lembra?
+5=............ Quer parar de me encarar?!
+6=Tá bom. Eu abro para vocês.
+7=Uau, olha só você, abusando desse olhar de galã.
+8=Aha ha. Eu tenho os meus truques!
+9=Só estou fazendo isso porque negar um ossinho a você seria maus-tratos a animais.
+10=É, olhar de cachorrinho pidão também funciona.
+12=Pronto, já volto.
+13=Bom, podem investigar à vontade. Mas, antes de tirar qualquer coisa do lugar...
+14=Já sei, já sei, a gente pergunta antes.
+15=Ah, a propósito...
+16=É só "[Examinar]" os bastidores para passar para o outro lado da cortina.
+17=(Certo! Hora de investigar!)

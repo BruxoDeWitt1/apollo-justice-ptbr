@@ -1,0 +1,8 @@
+0=Acho que terminamos a investigação aqui.
+1=A Orla ainda não acordou direito...
+2=Ah, lá vem o pessoal! Parece que vão pôr a Orla de volta na piscina.
+3=E devem encher a piscina de novo. Aposto que vai demorar...
+4=Bom, acho que já podemos deixar a Orla nas mãos da equipe.
+5=...Certo! E agora, para onde?!
+6=Vamos ao palco do show.
+7=Com sorte, a polícia já terminou por lá.

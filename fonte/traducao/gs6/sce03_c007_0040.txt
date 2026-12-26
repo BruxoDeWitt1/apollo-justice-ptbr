@@ -1,0 +1,14 @@
+0=A verdadeira arma do crime foi [a massa de udon que a vítima fez]!
+1=Se a gente achar essa massa, vai provar que a minha teoria tá certa!
+2=E vai provar de vez a culpa da Ráfaga!
+3=Mesmo que achássemos essa massa, o que a faz pensar que provaria que foi ela?
+4=Por favor, lembra do que o Igor viu e contou, promotor Sahdmadhi.
+5=Se o ferimento na testa da Ráfaga foi feito pela faca da vítima...
+6=...então o sangue dela deve ter pingado na massa usada como arma do crime!
+7=Isso faria da massa uma prova bem conclusiva, você não acha?!
+8=Ahh, mas onde ESTÁ essa "prova conclusiva"?
+9=Ouçamos sua teoria sobre onde está essa "arma do crime"!
+10=B-Bom, ela tá...
+11=(Se eu não achar a resposta nas provas que eu tenho, a gente perde o julgamento!)
+12=(Então, como a Ráfaga deu um fim na massa de udon?)
+13=(Pensa, Athena! O que eu tenho que aponta pra um comportamento suspeito dela?)

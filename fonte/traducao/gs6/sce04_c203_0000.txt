@@ -1,0 +1,9 @@
+0=Ema, dá pra gente começar a dar uma olhada?
+1=Claro, já liberaram. Fiquem à vontade.
+2=Ah, e toma aqui.
+3=É uma planta do túmulo que a polícia desenhou.
+4=Achei bom te dar uma cópia pra ajudar na investigação.
+6=Planta do Túmulo anexada ao Processo.
+7=Ah, e me avisem se precisarem da minha perícia científica.
+8=Não ousem guardar toda a diversão só pra vocês, ouviram?!
+9=Não se preocupa com isso. [(Se bem que eu não chamaria isto de "diversão".)

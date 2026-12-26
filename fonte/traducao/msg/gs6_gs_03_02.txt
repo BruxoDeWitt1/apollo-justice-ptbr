@@ -1,0 +1,3 @@
+0=Como tem passado, Sr. Wright?|Faz muito tempo.
+1=|E-E, hã, quem seria você?
+2=|M-Maya?!

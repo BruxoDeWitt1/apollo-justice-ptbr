@@ -1,0 +1,9 @@
+0=Achei que tivesse ficado inconsciente o tempo todo...
+1=...mas agora me lembro de ter acordado por um breve instante.
+2=I-Isso é enorme! O senhor lembra de ter visto alguma coisa?!
+3=...Um [isqueiro]. Vi a chama de um isqueiro flutuando na escuridão.
+4=Ótimo, ótimo! O que mais o senhor viu?! O que havia por perto?
+5=Era a Sala de Embarque, então deve ter sido depois que o Argilo me levou para lá.
+6=À luz da chama, vi uma [sombra escura] tremulando.
+7=Uma sombra escura... Devia ser...
+8=(...[a terceira pessoa] que estamos procurando!)

@@ -1,0 +1,13 @@
+0=Hmm... Não notei nenhuma emoção inesperada nesse depoimento...
+1=Mas nem sempre se trata da presença de uma emoção, e sim da ausência dela.
+2=Sabe que... você tem razão?
+3=(Nem sempre são as emoções que eu vejo.)
+4=(Às vezes, é o [que eu não vejo, mas esperava ver]...)
+5=(Vou comparar com cuidado as afirmações do Ventino com as emoções dele de novo!)
+6=Ventino, tem uma coisa aqui que não bate!
+7=Bate, bate... Ahhh, entendi. "BATER", de...
+8="[B]olei [A]lgo [T]otalmente [E]rrado e [R]idículo."
+9=Ou seja, quem devia "[BATER]" em retirada é a senhorita, certo?
+10=Hmpf. Parece que essa bateu forte.
+11=Que nada!
+12=Foi só uma batidinha. Ainda tem muito jogo pela frente!

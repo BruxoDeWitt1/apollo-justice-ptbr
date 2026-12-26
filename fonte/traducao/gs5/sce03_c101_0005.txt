@@ -1,0 +1,12 @@
+0=(A tinta fluorescente deve ter grudado nas mãos de quem tocou no figurino.)
+1=(E essa tinta deve brilhar no escuro...)
+2=(Então é só conferir com cuidado cada uma das provas!)
+3=Esta prova mostra quem tocou no figurino!
+5=Parece que o promotor não gostou muito da sua prova fora do alvo.
+6=Ou é tão certeira que ele ficou sem palavras?!
+7=Hmm... Vamos perguntar o que ele acha. Promotor Blackquill?
+9=Foi o que pensei. Minha suspeita inicial estava certa.
+10=Gah hah! [(Agora EU tô sem palavras...)
+11=Por favor! Acho que desta vez eu acertei!
+12=Um jornal da escola?
+13=...Interessante.

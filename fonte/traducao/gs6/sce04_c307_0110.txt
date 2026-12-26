@@ -1,0 +1,15 @@
+0=(...O que tá acontecendo aqui?)
+1=Se a pessoa desta foto não é a rainha Ga'ran, então quem é?
+12=.........Ah, hã... Desculpa, minha mão escorregou.
+13=.........Ops. Veja só. A MINHA também escorregou.
+15=Tem uma pessoa envolvida neste caso que deve ter uma cicatriz de queimadura.
+16=Bom, com certeza não é Sua Eminência...
+17=Rainha Amara. A pessoa desta foto não é a rainha Ga'ran.
+18=É você, se passando por ela, não é?
+20=Vocês duas são bem parecidas. Mas não é surpresa, já que são irmãs.
+21=Até a forma e a posição das tatuagens do rosto são quase idênticas.
+22=E as duas sabem canalizar espíritos.
+23=Então ia ser fácil pra você se passar pela rainha Ga'ran.
+24=.........Ugh!
+26=Você tem uma cicatriz de queimadura no peito, não tem?
+27=Por favor, tira essa mandala redonda pra gente ver com os próprios olhos!

@@ -1,0 +1,7 @@
+0=Ei, o que pensam que estão fazendo? Alunos não podem entrar na cena do crime.
+1=Tsc, não sou aluna. Sou advogada!
+2=Até parece! Só porque estuda direito não quer dizer que é advogada!
+3=Devia ver o que ela fez com o último policial que disse algo assim.
+4=Ora, seu...! Está ameaçando um agente da lei?!
+5=Ai! N-N-Não, não é uma ameaça! É mais um aviso de amigo!
+6=(...*ai, ai* Melhor irmos, antes que me prendam por agredir um policial.)

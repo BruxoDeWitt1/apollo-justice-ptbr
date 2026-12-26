@@ -1,0 +1,5 @@
+0=Resumo do Caso
+1=Réu
+2=Vítima
+3=Notas
+4=Cliente

@@ -1,0 +1,12 @@
+0=.........Mãe.
+2=Preciso perguntar à minha mãe... sobre o segredo que ela esconde.
+3=Hã, que segredo...?
+4=...Preciso ir. Adeus.
+6=...O que foi isso? Parecia que ela tava com a cabeça em outro lugar.
+7=Pelo visto, esta foto a abalou muito.
+8=(Quem será a mulher desta foto?)
+9=Para! Sohm'bra! Volta aqui!
+10=Au au au au au au!
+11=Peraí, parecem... o Sehgui e o Sohm'bra.
+12=Que estranho. Plebeus normalmente não podem entrar nesta área.
+13=O que será que está acontecendo?

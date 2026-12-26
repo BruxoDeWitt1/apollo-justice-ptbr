@@ -1,0 +1,11 @@
+0=(Com certeza tem coisas que não batem direito.)
+1=(Será que a verdade inteira ainda não veio à tona?)
+2=(Será que eu devo insistir em continuar este julgamento?)
+3=(.........Será que é a coisa certa?)
+4=(A inocência do Dhurke foi provada, isso já é alguma coisa.)
+5=(Mas... será que toda a verdade saiu mesmo aqui hoje?)
+6=Apollo, se você tem alguma dúvida, devia continuar cavando.
+7=Se não der pra chegar à verdade aqui, num sagrado tribunal, onde mais vai dar?
+9=...Vossa Magistratura, sinto que ainda não descobrimos toda a verdade.
+10=E o único jeito de achar ela é continuar este julgamento.
+11=Cabeça de Chifre!

@@ -1,0 +1,8 @@
+1=Já terminaram de investigar a piscina?
+2=Demos uma boa olhada, mas agora vamos a outras áreas.
+3=Como vai a investigação da polícia?
+4=O senhor por acaso achou, sei lá, outro suspeito além da Orla...?
+5=Ha ha ha! Não seria uma sorte para vocês? Mas não, infelizmente.
+6=E, para maior azar de vocês...
+7=...achamos uma prova decisiva da culpa da orca.
+8=(O quê?!) [P-Por favor, conte mais, detetive!

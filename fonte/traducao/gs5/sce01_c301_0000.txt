@@ -1,0 +1,13 @@
+0=Sr. Furtado, o senhor saiu bem às pressas ontem.
+1=Cuide para que isso não se repita hoje.
+2=Eh heh heh. Desde moleque sou bom de dar no pé. É minha marca registrada.
+3=De fato. O senhor despistou um total de cinco oficiais.
+4=Como se aqueles amador fosse capaz de me pegar, eh heh heh.
+6=Talvez devêssemos acorrentá-lo pelo pescoço. Assim não sairia do lugar.
+7=Iipe! Não, por favor, se eu sair correndo, arranco a própria cabeça!
+8=.........Seu depoimento. Agora.
+9=Sim, senhor, Sr. Cravoquill, senhor!
+10=Ele pode até dar no pé, mas não dá para fugir do promotor Blackquill.
+11=É, o Blackquill não tem cara de quem desiste fácil.
+12=Pois bem, Sr. Furtado, seu depoimento, por favor.
+13=Mais precisamente, o que era de fato o yokai que viu pouco depois do crime.

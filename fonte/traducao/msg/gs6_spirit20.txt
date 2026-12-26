@@ -1,0 +1,8 @@
+0=A vítima iniciou o Rito da Purificação ao|se curvar às lanternas e ler um sutra.
+1=Ao fim da primeira parte, o Rito da|Transformação, ele baixou o sutra. De repente...
+2=...ouviu os passos da acusada se aproximando|e sentiu o cheiro do incenso em seu manto.
+3=Foi então que a vítima sentiu uma dor intensa.|Creio que foi aí que o esfaquearam.
+4=Enquanto o sangue de sua vida se derramava, a|visão se apagou, até ele deixar nosso mundo.
+5=...ele avançou sobre a acusada e tentou|lutar com ela junto à lanterna quebrada.
+6=...ele avançou sobre a acusada e tentou|lutar com ela junto à lanterna do lago.
+7=...ele avançou sobre a acusada e tentou|lutar com ela junto à lanterna da fonte.

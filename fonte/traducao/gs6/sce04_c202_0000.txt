@@ -1,0 +1,16 @@
+0=18 de maio|Centro de Detenção - Sala de Visitas
+1=Apollo! Veio ver o seu velho, é?
+2=Dhurke. Já terminaram de interrogar você?
+3=Não, a diversão nem começou. Mas imagino que vão me apertar bastante.
+4=Nem quero pensar no quanto esse interrogatório vai ser duro.
+5=...É, mas isso não é nada perto do que vão fazer se ele for considerado culpado.
+6=Fui tachado de terrorista que matou a rainha anterior e, agora, o ministro da Justiça.
+7=Se me condenarem por esses crimes, terei uma execução bem pública.
+8=E-Execução pública...?!
+9=(Isso é pior do que eu pensava!)
+10=Vamos, filho. Desfaça essa cara feia! Assim você dá azar.
+11=Assim que eu sair daqui, vou te levar a uma lanchonete deliciosa que conheço.
+12=.........Eu ia gostar.
+13=(Preciso me concentrar no que aconteceu. Hora de entrar no modo trabalho.)
+14=Dhurke, pode me contar o que aconteceu?
+15=...Ah, e também tem uma coisa que eu quero que você dê uma olhada.

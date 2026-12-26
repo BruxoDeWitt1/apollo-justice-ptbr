@@ -1,0 +1,8 @@
+0=Só queria agradecer pela ajuda na nossa investigação!
+1=Não precisa dizer danke, Fräulein. Fiz isso em parte por mim também.
+2=E tenho acesso aos dados e ao material da polícia, com tantas fãs na corporação.
+3=Suponho que sempre tenha autorização oficial, certo, promotor Gavin?
+4=Como você é careta, Herr Testa. Digamos que tenho os meus métodos.
+5=Relaxe. Ao contrário do Prof. Meyos, creio que não há bom fim sem meios justos.
+6=E isso sempre inclui um belo sorriso e um solo de guitarra imaginária.
+7=Por um segundo, achei que a conversa ia ficar filosófica... para variar.

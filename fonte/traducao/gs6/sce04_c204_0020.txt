@@ -1,0 +1,17 @@
+0=18 de maio|Palácio de Ga'ran - Sala de Audiências
+1=Ah, o advogado "Cabeça Espetada" chegou. Seja bem-vindo.
+2=E o senhor também, promotor-chefe Edgeworth.
+4=(Este lugar continua tão magnífico quanto da última vez.)
+5=Ouvimos falar muito de você, Espetado.
+6=Dizem que seus blefes e palhaçadas costumam deixar nosso tribunal em ruínas.
+7=Ah... É isso que andam falando de mim?
+8=...Wright! Onde estão os seus modos?!
+9=Vossa Eminência. É uma honra e uma alegria estar em sua presença.
+10=Ah, hã... Vossa Eminência... Hã, é um prazer. A senhora parece bem.
+11=...Heh. Tudo bem. Não precisa ficar de cabeça baixa o dia todo.
+12=Sim, Vossa Eminência.
+14=(A Rayfa não parece muito bem.)
+15=(Acho que nem ela consegue superar o assassinato do pai tão rápido...)
+16=...Então, em que posso ajudar, Vossa Eminência?
+17=Desejamos interrogá-lo sobre algo relacionado ao caso em questão.
+18=(Perfeito. Porque eu também tenho umas perguntas.)

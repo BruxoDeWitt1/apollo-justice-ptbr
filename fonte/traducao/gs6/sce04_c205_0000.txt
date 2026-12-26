@@ -1,0 +1,15 @@
+0=18 de maio|Palácio de Ga'ran - Aposentos do Inga
+1=(Que bagunça. Dá pra ver que era um homem que morava neste quarto.)
+2=(Acho que pelo menos isso eu e o Inga tínhamos em comum.)
+3=...Bah, este cajado só atrapalha.
+6=...Oh.
+7=(Hã? Cadê a Nayna?)
+8=(Normalmente...)
+9=(...ela vem correndo sempre que a Rayfa chama.)
+10=...É verdade. A Nayna está...
+11=(A Nayna tá... o quê?)
+12=Bem, não importa. Você, Cabeça Espetada! Venha segurar este cajado para mim.
+13=P-Por que eu?
+14=Apenas pegue! É pesado demais, e estou cansada de segurá-lo!
+15=(*suspiro* Como é que a Nayna aguenta isso todo santo dia...?)
+16=Hã... Vou só deixar isto aqui por enquanto.

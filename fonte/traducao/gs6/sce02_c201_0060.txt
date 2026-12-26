@@ -1,0 +1,12 @@
+0=E então, Cabeça Espetada? Já terminou?
+1=Só um segundo. O cordão em volta está se soltando...
+2=Opa!
+3=Ah...!
+4=AHHHHH! SEU TOLO! Não ponha os olhos nisso!
+5=Guarde isso! Depressa! Antes que fiquemos cegos!
+6=Calma. A minha mão escorregou, só isso.
+7=Este é o Tomo dos Segredos! Quer que sejamos amaldiçoados?!
+8=Lady Kee'ra é bem capaz de descer do céu e nos arrancar os olhos!
+9=Ah, é. Este livro tem a ver com a Lady Kee'ra, né?
+10=Vossa Benevolência, se importa se eu lhe fizer umas perguntas?
+11=Hmpf...

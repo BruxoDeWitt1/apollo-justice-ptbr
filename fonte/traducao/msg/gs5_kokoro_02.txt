@@ -1,0 +1,12 @@
+0=   Quase sem sentidos,|lá estava Damião   |||  em meio às trevas.
+1=  De repente, dois||||yokais surgiram!
+2= De um lado, eu,|||Tenma Taro, senhor|   dos demônios!
+3=|  E, do outro,|  meu inimigo mortal,|a Raposa de Nove Caudas!
+4=    Quase sem sentidos,|   lá estava Damião||           na Câmara|       Proibida.
+5=Em meio às trevas,|  uma estátua enorme|||    de Tenma Taro| erguia-se no alto.
+6=De repente, a porta|   se abriu, e um|||  raio de luz| cortou a escuridão!
+7=||| O Incrível Nove-Caudas|viera ao resgate!
+8=Quase sem sentidos,|lá estava Damião|na Câmara|Proibida.
+9=Em meio às trevas,|uma estátua enorme|de Tenma Taro|erguia-se no alto.
+10=De repente, o|Incrível Nove-Caudas|surgiu com sua|heroica capa vermelha!
+11=O Incrível|Nove-Caudas viera|ao resgate!

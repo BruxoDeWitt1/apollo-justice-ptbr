@@ -1,0 +1,5 @@
+0=Bom, acho que falei com todo mundo que tem alguma ligação com o caso.
+1=Certo, acho que já está na hora de encerrarmos a investigação.
+2=...Ah, espera. A gente ainda não foi ver a Junie.
+3=É, tem razão.
+4=Vamos ao centro de detenção.

@@ -1,0 +1,8 @@
+0=(Então o promotor Blackquill fez a Ponca caber no baú...?)
+1=Ele não pode ter amassado e compactado a Ponca um pouco? Sabe, tipo...
+2=...quando a gente suga o ar daqueles sacos de roupa com o aspirador?
+3=...Hmm. Teoria interessante. Que tal um experimento, então?
+4=Detetive Brilhante, poderia trazer um saco daqueles e um aspirador de pó?
+5=Vamos compactar o Sr. Wright e ver se cabe na lata de lixo.
+6=............Pensando bem, vamos jogar essa ideia fora e começar de novo, tá?
+7=Muito bem, mas o lixo de um homem é a penalidade desse mesmo homem.

@@ -1,0 +1,11 @@
+0=19 de dezembro|Agência Wright
+1=Então achou a estratégia para o julgamento de amanhã, é? Que bom, papai!
+2=Bom, pelo menos é um passo adiante. Tomara que nos dê uma chance no tribunal.
+3=(Desde que a gente descubra quem é essa terceira pessoa...)
+4=Agora vamos comer! Tô morrendo de fome! Voto no Macarrão do Nemal!
+5=Ah! [Apollo]!
+7=O que está fazendo aqui? Achei que a clínica ainda não ia lhe dar alta.
+8=Meus ferimentos estão bem. E cansei de ficar deitado.
+9=Apollo! Era para você tá na cama! Deixa o caso com a gente. A gente assume daqui!
+10=Obrigado, mas isso não é uma opção. Não para mim.
+11=(Apollo...)

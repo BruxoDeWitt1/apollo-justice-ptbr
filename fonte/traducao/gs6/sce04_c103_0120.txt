@@ -1,0 +1,12 @@
+0=A Santa Mãe do khurainismo tava no orbe em chamas?
+1=O-O que isso quer dizer?
+2=...Não tô com um bom pressentimento.
+3=Será que...?
+4=Será que isto explica o que a Sargento viu no orbe em chamas?
+5=O que é isso?
+6=Uma prova relacionada. Não concorda?
+7=Se bem que, sinceramente, se perguntarem se eu tenho certeza, prefiro ficar calado.
+8=Recruta! Achou mesmo que um plano tão maluco derrotaria o inimigo?!
+9=Iiiiiiiik! [(Preciso tomar mais cuidado!)
+10=Se o orbe tava queimando, talvez a prova que você procura tenha a ver com fogo.
+22=As anotações do Dr. Lógico? O que elas têm a ver com isso?

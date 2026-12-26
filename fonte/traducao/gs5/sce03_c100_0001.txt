@@ -1,0 +1,12 @@
+0=25 de outubro, 10:00|Corte Municipal - Tribunal n.º 4
+2=A-Athena Cykes, l-líder da defesa, pronta, Meritíssimo!
+3=Não pareceu muito confiante. Tem certeza de que está bem?
+4=Vou... Vou ficar bem!
+5=...Vossa Calvície.
+6=Eu sei, eu sei. Como sempre, quer que eu faça a declaração inicial.
+7=Agh!
+8=Este caso é cristalino. Não vejo necessidade de explicá-lo mais.
+9=...Agora, convoque a testemunha.
+11=.........Há algum problema? Queira nos contar, Vossa Calvície.
+12=D-De onde tirou essa ideia?! Meirinho, chame a primeira testemunha!
+13=(E agora a gente nem tem mais declaração inicial...?)

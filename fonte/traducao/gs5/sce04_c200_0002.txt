@@ -1,0 +1,17 @@
+0=-- O Que Vi no Local --
+1=A detetive Armas e eu corremos juntos para a sala de embarque.
+2=Fomos pela Sala de Controle e espiamos dali o que acontecia lá dentro.
+3=Vimos um vulto em pé no meio da sala e o Terran caído no chão.
+4=Odeio dizer isto, mas só posso imaginar que o vulto fosse o Estrela.
+5=Hmm, entendo. Então, em seu depoimento, afirma que...
+6=...chegou ao local depois que os dois fugiram da plataforma para a sala...
+7=...e logo após a vítima ser morta.
+8=Ah, que horror! Que tragédia! Mas o que eu disse é o que vi, e o que vi é o que disse.
+9=Um ato de coragem diante de explosões tão aterradoras, não acham?
+10=Para salvar meus homens, fui em pessoa ao epicentro do perigo...
+11=...e arrisquei minha vida pela deles! Ha ha ha ha ha ha ha ha ha!
+12=Ora, quem diria. Parece que o diretor se importa mesmo com os homens dele.
+13=É... Mas parece mais que ele ficou com medo e só espiou de longe.
+14=A defesa está pronta para acarear a testemunha?
+16=(............O depoimento do diretor Cosmos é bem vago.)
+17=(Antes de mais nada, vou ter que pressioná-lo e arrancar mais informações.)

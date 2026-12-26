@@ -1,0 +1,16 @@
+0=A vítima se esforçou tanto para salvar o réu...
+1=...e foi morta sem piedade! Não há justiça neste mundo?!
+2=A justiça foi pisoteada naquele dia.
+3=Isso mesmo. Nem sempre a justiça e o altruísmo são recompensados...
+4=Dói dizer, mas ultimamente tenho percebido que é verdade.
+5=(Parece que ele e a sua filosofia estão em crise de meia-idade.)
+6=Quando houve as explosões, todos estavam à beira do pânico.
+7=Mas o importante é que ninguém do público se feriu.
+8=E tudo graças à evacuação que nós conduzimos!
+9=Depois disso, o senhor também fugiu do prédio, certo?
+10=Eu? Fugir?! Que absurdo!
+11=Queria correr direto para as explosões! Os outros detetives é que me seguraram.
+12="Temos que levar o senhor a um lugar seguro!", disseram.
+13=...Da próxima vez, leve mais a sério a sua própria ordem de evacuação, detetive.
+14=É para os achados e perdidos? Pode deixar comigo!
+15=Não, não, não! É uma prova importante!

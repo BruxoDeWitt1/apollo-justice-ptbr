@@ -1,0 +1,6 @@
+2=Este sino deve servir para chamar o guarda.
+3=Aposto que um dos seus detetives vinha correndo se você tocasse.
+4=Vamos descobrir, sim?
+5=E-Eles não vão aparecer de verdade, vão?
+6=Ah, o guarda tá dormindo. E eu achando que ele cumpria o dever com firmeza.
+7=Impressionante.

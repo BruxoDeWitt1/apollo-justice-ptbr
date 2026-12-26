@@ -1,0 +1,13 @@
+0=13 de maio|Tribunal Distrital - Sala de Audiências nº 4
+1=Agora que os pãezinhos doces chegaram, está retomada a sessão!
+2=Vai, Ventino! Come tudo!
+4=*nhac* *nhoc* Hmm. Que saboroso... Dá mesmo para sentir o saquê... *nham*
+5=*glup* Estava uma delícia!
+6=Sim, uma doçura singular e o leve aroma do saquê...
+7=Ainda assim, duvido que alguém possa desmaiar por comer algo assim.
+8=O que foi, Ventino? Não está com medo de um manju minúsculo, está?
+9=Ou é das calorias que está com medo?!
+11=Um docinho desses não ia de jeito nenhum... D-Digo, ele nunca ia...
+12=Menos balido e mais mastigação, testemunha!
+13=Ngh... T-Tá bom. Que seja!
+14=*nhac* *nhac*... *glup*

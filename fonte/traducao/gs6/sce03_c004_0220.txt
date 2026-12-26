@@ -1,0 +1,13 @@
+0=Isto mostra o que deve ter feito o Ventino perder a consciência!
+1=Esse bilhete...? Está com tontura, criança? Ou talvez com um pouco de fome?
+2=Eu não tô com fome, e a minha cabeça tá ótima, muito obrigada!
+3=Olha o papel em que escreveram este bilhete. Não tem nada de familiar nele?
+4=Aonde exatamente quer chegar, defesa?
+5=Hmm... Este desenho clarinho me lembra o papel da...
+6=Isso! É um pedaço da embalagem da caixa de manju que tava no chão, perto da vítima!
+7=Ventino, você pode não ter bebido saquê...
+8=...mas comeu um pãozinho doce de feijão, né?
+9=Bom, comi... É verdade.
+10=Não sei se você se deu conta ou não, Ventino...
+11=...mas eu acho que foi o [manju] que você comeu que fez você apagar!
+12=O-O pãozinho de feijão? Mas como?

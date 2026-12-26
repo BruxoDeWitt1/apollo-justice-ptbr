@@ -1,0 +1,16 @@
+0=Srta. Woods, talvez você mesma não perceba...
+1=...mas há uma contradição entre o seu depoimento e as suas emoções.
+2=Hã? Como assim?
+9=Sinto uma dissonância na voz da Junie quando ouço o depoimento.
+13=...e depois escolher a emoção inesperada entre os quatro marcadores.
+14=Você ficou feliz quando o Sr. Justice a salvou, não foi?
+15=Sim... Fiquei feliz e aliviada.
+16=Mas também houve algo que a deixou triste ao mesmo tempo?
+19=...quando você contou como foi salva, sentimos também um pouco de tristeza.
+21=Acho que deve ter sido por causa do Rinocentado.
+22=Rinocentado? [(Ora, quem diria? Algo novo!)
+24=Eu trouxe meu bicho de pelúcia, o Rinocentado, para ver o julgamento comigo.
+25=O Rinocentado e o Fraudefante são irmãos.
+26=(Não me diga que essas coisas fazem parte de alguma febre de colecionáveis...)
+30=Sr. Wright! Não sinto mais dissonância nenhuma na voz da Junie!
+31=Acho que conseguimos extrair todo o depoimento dela!

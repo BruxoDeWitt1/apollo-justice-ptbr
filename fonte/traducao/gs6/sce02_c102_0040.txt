@@ -1,0 +1,14 @@
+0=-- A Noite do Crime (Corrigido) --
+1=Eu vi as silhuetas deles, projetadas na cortina ritual!
+2=Quem fazia as sombras era a luz da lua cheia, naquela noite limpa e calma.
+3=Era só uma sombra, mas dava pra ver que era a acusada, com a adaga invertida na mão!
+4=S-Sombras...? Foi isso que o senhor viu?
+6=Deu pra ver o que tava acontecendo pelas sombras na cortina ritual.
+7=No futuro, Sr. Imoh, prefiro que dê um depoimento exato desde o início.
+8=Foi mal aí, meu camarada Magistratura. Bota na conta da minha memória ruim!
+9=Embora só tenha visto sombras, é ainda um depoimento valioso.
+10=(Só pode ser brincadeira...)
+11=O-O que a gente vai fazer agora, Nico?!
+12=Hmm... Só me ocorre...
+13=...procurar contradições entre o rito de verdade e o que o Sr. Imoh diz ter visto.
+14=Pois bem, a defesa pode fazer nova acareação com a testemunha.

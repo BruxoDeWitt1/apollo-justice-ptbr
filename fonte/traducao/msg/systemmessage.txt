@@ -1,0 +1,8 @@
+0=Continua
+1=Fim
+2=Alguns meses depois
+3=Salvar o progresso?
+4=Tentar esta cena de novo
+5=Retomar um jogo salvo
+6=Voltar ao menu dos jogos
+7=Tocando agora

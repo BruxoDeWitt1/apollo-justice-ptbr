@@ -1,0 +1,17 @@
+0=Promotor Blackquill, estamos investigando o caso de sete anos atrás.
+1=Você procura alguém que chama de "[o Fantasma de sete anos atrás]", não é?
+2=Vilão! Onde ouviu falar disso?!
+3=(...E-Este vidro é mesmo, com toda a certeza, à prova de lâminas... né...?)
+4=Não! Não fui eu! Eu não disse uma única pal... ...Opa.
+5=Ai. [(Pelo menos não foi culpa minha!)
+7=Poderia me dizer quem é esse "[Fantasma]"?
+8=E também: você não matou mesmo a Dra. Cykes, matou...?
+9=Guarda! A visita já vai!
+10=Promotor Blackquill! Por favor, me escute!
+11=O culpado deste caso pode ser o mesmo do caso de sete anos atrás!
+12=Se você cooperasse, provavelmente resolveríamos os dois!
+13=............Hmph. Suponho que eu possa falar.
+14=Quem matou minha mentora fui, sem dúvida, eu.
+15=Tirei da Cykes-dono a mãe. Destruí a vida dela!
+16=(Promotor Blackquill...)
+17=Guarda! Onde está? Pare de arrastar os pés, já disse!

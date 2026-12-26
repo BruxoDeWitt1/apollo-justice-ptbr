@@ -1,0 +1,4 @@
+0=Assassinato no Rito da Purificação
+5=- A vítima foi esfaqueada durante o|  Rito da Purificação no Santuário|  Interno, onde poucos podem entrar.|- A Maya foi presa por estar lá.
+6=Assassinatos em Série do Rito
+9=- A Maya é suspeita dos crimes em série.|- A vítima foi morta enquanto rezava|  para Lady Kee'ra.

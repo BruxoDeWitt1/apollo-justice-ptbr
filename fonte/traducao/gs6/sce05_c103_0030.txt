@@ -1,0 +1,14 @@
+0=(Será que eu acuso o Lucca de ser o verdadeiro culpado?)
+1=(Acho que não tenho escolha a não ser acusar ele...!)
+2=(Espere aí...)
+3=(Mas o Lucca não tinha motivo nenhum pra matar o Lúgubri!)
+4=Não, tem razão, Sr. Edgeworth. O Sr. Beludo não tinha motivo pra matar o Sr. Lúgubri.
+5=Até podia ter um motivo imaginário pra matar o Ícaro, claro, mas não o Sr. Lúgubri.
+6=Afinal, ele roubou a noiva do Sr. Engrenelli e tentou fugir com ela...
+7=Só porque eu tentei roubar a noiva de alguém não quer dizer que eu sou assassino!
+8=......Eu acredito em você, Lucca. E também não acho que você matou ninguém.
+9=Você nunca ia fazer uma coisa dessas.
+10=N-Nico, meu velho parceiro, meu irmãozinho!
+11=Eu sabia que cê não ia me deixar na mão!
+12=(Engraçado, já que ele acabou de testemunhar que a amizade tinha acabado...)
+13=Sr. Beludo, é hora de contar toda a verdade a este tribunal. Entendido?

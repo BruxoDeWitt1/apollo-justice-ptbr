@@ -1,0 +1,3 @@
+0=(Acho que é melhor investigar um pouco mais o Dr. Siri.)
+1=Chefe, vamos falar com o Dr. Siri!
+2=Estava pensando a mesma coisa. Temos muitas perguntas para ele.

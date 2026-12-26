@@ -1,0 +1,12 @@
+0=Então o culpado dos dois casos pode ser o mesmo...? [Isso decide tudo], então.
+1=Decide o quê?
+2=Não é da sua conta. Esqueçam o que ouviram.
+3=Até quando vocês vão ficar rondando aqui, afinal?
+4=O quê? Mas a gente veio dar uma olhada...
+5=Acham que podem entrar e revirar o laboratório dos outros? Cadê o mandado?
+6=Hã, não somos da polícia, então não temos um...
+7=Então saiam. Agora! Clonco, ponha-os para fora!
+8=C-Certamente, Srta. Aura!
+9=Ai! Não empurra!
+10=Mil desculpas! Só estou cumprindo ordens!
+11=Aaaaagh...!

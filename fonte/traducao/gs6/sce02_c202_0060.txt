@@ -1,0 +1,6 @@
+0=Bom, tenho que começar a fazer as malas.
+1=Se eu não der o fora logo, quem sabe quando vão me pegar?
+2=Por favor, espere! Ainda preciso lhe perguntar uma coisa.
+3=Vai lá, manda.
+4=O que vocês, rebeldes, estão tentando fazer?
+6=E por que o senhor estava no Santuário Interno, para começo de conversa?

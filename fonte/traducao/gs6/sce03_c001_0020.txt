@@ -1,0 +1,12 @@
+0=Hmm... Muito bem, promotor Blackquill.
+1=Seu depoimento nos deu uma boa ideia da sequência dos fatos.
+2=Obrigado, promotor Blackquill. Agora, permita-me resumir seu depoimento.
+3=Enquanto o promotor Blackquill e a Ráfaga esperavam o mestre no corredor...
+4=...o acusado chegou e entrou no camarim, trazendo algumas coisas consigo.
+5=Ouviram-no gritar por algum tempo dentro do camarim.
+6=E, uns dez minutos depois, ele saiu de lá, parecendo bastante zangado.
+7=Pouco depois de o acusado ir embora, Ventino Tornado entrou no camarim.
+8=Minutos depois, tendo descoberto o corpo da vítima, o Ventino soltou um grito...
+9=...e saiu correndo para o corredor.
+10=O promotor Blackquill e a Ráfaga então entraram e viram o corpo.
+11=Pelas circunstâncias, está bem claro que o acusado assassinou a vítima.

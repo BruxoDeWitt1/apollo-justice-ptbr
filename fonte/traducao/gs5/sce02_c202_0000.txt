@@ -1,0 +1,14 @@
+1=Na justiça nós confiamos! Bem na hora! Já terminamos a cena do crime...
+2=...e vamos examinar o palco do show.
+3=Marlon Rimas ajudou na limpeza, então temos que falar com ele.
+4=(...Achei que ele seria mais discreto, mas enfim...)
+5=Agora podem dar uma olhada aqui, se quiserem!
+6=Obrigado. Acho que é o que vamos fazer.
+7=Ah, aliás... Se quiserem examinar o fundo da piscina...
+8=...recomendo usar aquele guindaste perto da escada para descer.
+9=(Aquela coisa pendurada no teto, né? Entendido.)
+10=Basta ficar na plataforma da escada, e o policial opera para vocês.
+11=Obrigado. [(Por que a piscina tinha que ser tão funda...?)
+12=Bom, boa sorte para todos nós! Na justiça nós confiamos!
+13=Agora que o detetive Brilhante saiu, dá para fazer o que a gente quiser aqui!
+14=O policial ainda está aqui, então fale baixo quando disser essas coisas, Athena...

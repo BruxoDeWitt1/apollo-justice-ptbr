@@ -1,0 +1,6 @@
+0=|Quando quiserem!
+1=|Pronto!
+2=|Lá vai!
+3=|Oba, eeei! Olha quem é a próxima!
+4=|Tenho muita sorte de ter você.
+5=|Aaah!

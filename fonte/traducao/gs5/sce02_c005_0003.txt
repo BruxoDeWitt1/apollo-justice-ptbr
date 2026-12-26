@@ -1,0 +1,6 @@
+1=Ah, voltaram! E aí, acharam alguma coisa?
+2=É claro que não!
+3=Lembre-se: mesmo que não dê certo, o que importa é o esforço!
+4=(Ele está tentando me consolar?)
+5=Vamos mostrar a prova que achamos! A que aponta para um culpado humano!
+6=Certo. Porque não vamos deixar que sacrifiquem a Orla.

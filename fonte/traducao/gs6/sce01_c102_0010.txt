@@ -1,0 +1,15 @@
+0=-- A Passagem do Porão --
+1=Nem consigo acreditar que a Trucy matou o Mr. Ério...
+2=Até dá pra uma garota miúda erguer um cadáver, se ela usar um elevador...
+3=Será possível...? Será que a Trucy...?
+4=Se a Trucy usou mesmo um elevador, acho que deve ter sido o nº 2...
+5=Aliás, eu fiquei no palco durante o show inteiro.
+6=Ficou no palco o tempo todo...? Tem certeza disso?
+7=Não resta dúvida. A plateia inteira poderia atestar esse fato.
+8=Ademais, ela também aparece claramente nas imagens da TV.
+9=Eu não podia ter matado o Mr. Ério! Logo eu, tão pequenininha!
+10=Portanto, só a ré poderia ter matado a vítima embaixo do palco.
+11=Além disso, usando um elevador, até uma jovem miúda...
+12=...poderia ter erguido o corpo até o palco sem dificuldade.
+13=(Só pode ser brincadeira...)
+14=Muito bem. A defesa pode fazer a acareação da testemunha.

@@ -1,0 +1,4 @@
+0=A planta do Santuário Interno?
+1=Acredita que a arma do crime esteja em algum lugar do santuário?
+3=(Está bem aqui na planta...)
+4=(O objeto cortante que tirou a vida da vítima!)

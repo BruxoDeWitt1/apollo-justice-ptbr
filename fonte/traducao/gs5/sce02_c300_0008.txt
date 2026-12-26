@@ -1,0 +1,11 @@
+0=A defesa protesta contra as alegações da acusação!
+1=Ora, ora. Ainda não admitiu a derrota?
+2=Promotor Blackquill.
+3=Não gosto de como o senhor só menciona o que lhe convém.
+5=O que quer dizer com isso, Sr. Wright?
+6=O promotor não mencionou que a Srta. Buccaneri não foi a única a alimentar a Orla!
+7=Como todos devem lembrar, outra pessoa também deu comida a ela.
+8=A-Ah! O senhor quer dizer aquela pessoa...?
+9=(Parece que a Athena também lembrou.)
+14=Ah, Sr. Wright! Não...
+15=(Eu também não quero acreditar, mas não dá para ignorar a verdade...)

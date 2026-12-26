@@ -1,0 +1,5 @@
+0=|Não sou totalmente sem coração!
+1=Vou até jogar com você essa máquina|do tempo que você tanto adora!
+2=Por favor, me leve de volta...|de volta àquele momento feliz...!
+3=|Está quase na hora da festa, senhorita.
+4=|Funcionou... funcionou mesmo...!

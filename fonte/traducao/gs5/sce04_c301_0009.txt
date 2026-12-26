@@ -1,0 +1,11 @@
+0=20 de dezembro|Laboratório de Robótica
+1=Então é este o laboratório? Fica bem em cima da sala de embarque.
+2=(...E daqui as pessoas saíram pela escada de emergência.)
+3=(Foi aqui que mataram a mãe da Athena, há sete anos...)
+4=Por falar em gente que trabalha com robôs...
+5=Papai, olha! Ali!
+10=Ora, ora. Vieram estragar a festa? Logo quando eu aproveitava nosso tempo a sós...
+11=Trucy! E... Sr. Wright.
+12=Se é o Apollo que querem, não podem levá-lo. Ele disse que investiga por conta própria.
+13=E eu respeito a vontade dele. Só viemos investigar este laboratório.
+14=Pois este laboratório é MEU, e só com a MINHA permissão vão bisbilhotar.

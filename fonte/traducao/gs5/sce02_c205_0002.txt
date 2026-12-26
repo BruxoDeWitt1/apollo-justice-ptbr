@@ -1,0 +1,14 @@
+0=*piu, piu, piu.*|*piu, piu, piu.*
+1=Que som é esse? Outro pinguim...?
+2=............É o toque do meu celular.
+3=Puxa, o Dr. Siri gosta mesmo de coisa fofa.
+4=...Vai ver queria que soasse como a Sniper.
+5=Alô? Siri falando... Macacos me mordam! Vocês de novo?! Deixem o aquário em paz!
+6=A Orla foi inocentada! Por que diabos ela deveria ser sacrificada?!
+7=Hã? Ir aí no dia 26 para explicar? Está bem. Deixe eu anotar no meu...
+8=Macacos me mordam! Cadê o meu [calendário]?
+9=(O calendário dele! Será que é AQUELE calendário...?)
+10=...Estou ciente. Se chegar a esse ponto, uso aquela droga para [sacrificá-la].
+12=Sr. Wright! Ele d-disse "sacrificá-la"!
+13=É melhor perguntarmos mais sobre isso.
+14=(E também vou tentar apresentar aquele calendário a ele.)

@@ -1,0 +1,8 @@
+0=O que prova que a lanterna e o corpo foram trazidos de outro lugar?
+1=Isto prova que o assassinato foi em algum lugar que não o salão de festas!
+3=Receio não conseguir acompanhá-lo.
+4=Essa prova não vai te ajudar, Nico!
+5=Mais uma prova inútil de um advogado sem noção.
+6=(Tá, esta prova não convenceu.)
+7=(Então deve ter outra coisa mais fácil de o juiz entender!)
+12=A foto da vítima de novo...?

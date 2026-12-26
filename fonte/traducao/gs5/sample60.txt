@@ -1,0 +1,8 @@
+0=Padrão do Japão
+1=Muito bem. Está aberta a sessão.
+4=(Xi. Agora que estou na bancada, fiquei ainda mais nervoso!)
+5=mais rápido que o padrão do Japão(+1) (agora padrão inglês)
+10=mais rápido que o padrão do Japão(+2)
+15=mais lento que o padrão do Japão(-1)
+20=mais lento que o padrão do Japão(-2)
+25=aperte o botão L.

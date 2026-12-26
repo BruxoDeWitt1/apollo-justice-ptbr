@@ -1,0 +1,10 @@
+0=Está bem aqui, Meritíssimo. É o depoimento da filha do Sr. Tenma.
+1=A testemunha, Azarina Tenma, viu um yokai no corredor depois de achar a cena.
+2=Era o demônio [Tenma Taro]...
+3=É dele que vieram as penas e as pegadas!
+8=.........Alguém pode dizer alguma coisa, por favor?
+9=...A defesa explicará a este tribunal exatamente o que quer dizer.
+10=Você... Ousa zombar deste tribunal e da justiça?! Não merece o nome que tem, rapaz!
+11=Vossa Calvície, parece que o nosso advogado delira de exaustão.
+12=Apollo! Pensa em alguma coisa, rápido, antes que te acusem de desacato!
+13=E o que acha que estou tentando fazer?!

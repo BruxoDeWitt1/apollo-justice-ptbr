@@ -1,0 +1,13 @@
+0=Se eu aceito o caderno como representação oficial das lembranças dele...?
+1=Meritíssimo, posso aceitar o caderno do Sr. Engrenelli como...
+2=Nico! Tem certeza disso?!
+3=Hã, na verdade, não. Tipo, já não tô gostando do rumo disto...
+4=Meritíssimo! A defesa pede um tempo!
+5=Não existe "pedir tempo" num tribunal!
+6=Dê-me sua resposta, e sem enrolar!
+7=(Este é um ponto importante. Preciso tomar cuidado com a resposta!)
+12=Um momento, Meritíssimo!
+13=A defesa pede uma chance de examinar o caderno pra ver se ele é confiável!
+14=Hmm... Muito bem. Mas seja rápido.
+16=E aí, como a gente examina ele?
+17=Bom, a gente tem que olhar de todos os ângulos pra ver se tem algo suspeito.

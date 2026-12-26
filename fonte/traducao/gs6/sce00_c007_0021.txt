@@ -1,0 +1,17 @@
+1=Suas alegações ficaram claras, defesa, mas o argumento carece de fundamento.
+2=(Isso não é bom...)
+4=(Qual é a graça, Pahz'amor Ikompre'ensah?)
+5=Mesmo assim, a possibilidade ainda existe!
+6=Não podem negar que a testemunha pode ter matado a vítima no escuro!
+7=Está se esquecendo de uma coisa muito importante.
+10=Parece ter esquecido que o apagão aconteceu por acaso, não foi planejado.
+12=Ah, é verdade... [(Esqueci mesmo...)
+13=A testemunha não planejou o apagão para tirar proveito da escuridão.
+14=E, sem escuridão, seria difícil chegar por trás do Sr. Rul'ya e matá-lo.
+15=Tem razão. Até eu notaria alguém chegando por trás de mim.
+16=E então, defesa? O que tem a dizer sobre isso?
+17=(O que é que eu POSSO dizer sobre isso?)
+18=Sr. Wright, sua alegação não tem o menor mérito...
+19=...a não ser que queira alegar que ele causou o apagão num passe de mágica!
+20=(Bom, talvez não "de mágica", mas...)
+21=(Espera, é isso!)

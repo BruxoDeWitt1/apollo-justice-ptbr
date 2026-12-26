@@ -1,0 +1,12 @@
+0=Aonde pensam que vão?!
+1=(Ah, é. A gente tem que esperar o Dhurke voltar.)
+4=(Não é hora de ficar olhando por aí.)
+5=(Não até o Dhurke voltar.)
+6=(O Dhurke tá lá dentro agora.)
+7=(Tomara que ele esteja bem.)
+8=A Guarda Real de Ga'ran cercou o túmulo.
+9=É, e parece que podem invadir a qualquer momento.
+10=Se Sua Eminência der a ordem, não vão ter escolha a não ser obedecer.
+11=E tenho a sensação de que ela tá prestes a fazer isso.
+12=Só nos resta esperar e torcer, né...
+13=(Espero que o Dhurke e a Srta. Fey saiam dessa inteiros.)

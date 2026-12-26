@@ -1,0 +1,14 @@
+0=A hora estava errada? E o lugar também? E o que acredita que isso prova?
+1=Q-Que a minha cliente é inocente.
+2=E as digitais na adaga? E o tema da Justiceira Emplumada que a vítima ouviu?
+3=Você não tratou dessas duas provas cruciais.
+4=Urk! E-Entendo o seu ponto.
+5=Não era a sua grande chance, Nico?!
+6=Ahh...
+7=Estou torcendo para que a mudança de lugar invalide...
+8=...a arma ou a música-tema como prova contra você.
+9=Olha, acho que dá. Pelo menos pra uma delas.
+12=Diz que pode contradizer nosso argumento sobre uma prova crucial?!
+13=Muito bem, vejamos você tentar!
+14=Nico, olha bem a foto do esconderijo rebelde!
+15=Hmm... Hãã... ...Ah!

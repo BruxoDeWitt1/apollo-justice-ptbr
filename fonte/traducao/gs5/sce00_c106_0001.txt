@@ -1,0 +1,10 @@
+0=Mas tudo isso mudou com o que o Apollo nos disse naquele dia.
+1=Algo que poria à prova a minha confiança em nós.
+2=Data: ???  Hora: ???|Agência Wright
+3=O que aconteceu com você, Apollo?
+4=Desde que passou a usar essa [jaqueta], você mudou.
+6=E agora, não sei por quê, minha cabeça insiste em...
+7=...voltar ao dia em que conheci você.
+8=A gente encarou o nosso primeiro caso juntos, ele e eu, [na primavera passada].
+9=E foi assim que vim a saber quem ele é e como pensa.
+10=Foi um caso bem peculiar, em que [a vítima foi morta por uma criatura mítica]...

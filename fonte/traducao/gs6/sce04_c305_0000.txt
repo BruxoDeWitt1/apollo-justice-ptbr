@@ -1,0 +1,16 @@
+0=Sra. Nayna, compreende por que foi convocada aqui hoje?
+1=........................ Sim, é claro.
+2=Sua Eminência me informou que este homem aqui suspeita que cometi um crime.
+3=(Então esta é a Nayna... Que penteado, hein?)
+4=Mas devo dizer......... Heh heh heh heh heh!
+5=Acho que não estou tão velha quanto pensava...
+6=...se este paspalho de chifres me toma por uma criminosa.
+7=P-Paspalho...?
+8=Esse não é o insulto preferido da Rayfa?
+9=Acho que ela pegou da Nayna, de tanto tempo que passam juntas.
+10=Você aí, jovem Cabeça de Chifre.
+12=Está me acusando de matar o ministro Inga e canalizar o espírito dele, é?
+13=...Que imaginação fértil você tem. Os jovens têm a cabeça tão aberta, que beleza.
+14=Ha ha ha. Valeu. [(Só aceita o elogio, Justice.)
+15=...Pois bem. Pode a testemunha prosseguir com o depoimento?
+16=Este tribunal quer saber se canalizou ou não o ministro Inga nos aposentos dele.

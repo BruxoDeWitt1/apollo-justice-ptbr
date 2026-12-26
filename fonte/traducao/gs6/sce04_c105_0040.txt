@@ -1,0 +1,17 @@
+0=Ah. Ah. P-Pol Ítico, o salvador de Kurain...
+1=E-Eu... Eu não sou bandido. Eu...
+2=Minha carreira política...! Não pode acabar assim!
+3=E-Eu nasci para a grandeza!
+4=Tem algo errado... Isto não é real!
+5=É um sonho! Não, um pesadelo!
+6=Ooooooooooooh.
+7=Hã? O quê? ...Espere? ...Sério?
+9=Ahhhhhh!
+10=Uau, não acreditoooooooo!!!
+11=BANZAI!
+14=BANZAI!!!
+15=...Espere, o quê?
+16=...............Não, por favor.
+17=Espere. Não vá!
+18=Não... Não... Por favor...
+20=Vovôôôôôôôôôôôôôôôôôôôôôôô ôôôôôôôôôôôôôôôôôôôôôôôôôôô!

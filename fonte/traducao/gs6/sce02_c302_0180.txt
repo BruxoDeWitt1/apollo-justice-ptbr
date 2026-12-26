@@ -1,0 +1,7 @@
+0=Achava-se que a vítima tinha sido apunhalada enquanto se curvava em prece.
+1=Mas, na verdade, ela estava de pé, com as mãos na laje de pedra.
+2=Então a pergunta é: de onde veio a sensação de algo pesado?
+3=Hmm. Sim, entendo.
+4=Como a vítima estava de pé, não poderia estar sendo segurada no chão.
+5=Iiiiip!
+6=Então nos diga, Sr. Wright: o que era essa sensação de peso que a vítima teve?

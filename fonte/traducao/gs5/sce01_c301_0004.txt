@@ -1,0 +1,17 @@
+0=Sr. Justice, mostre a prova da verdadeira identidade do falso Tenma Taro.
+1=Hmph. Então, é essa a prova que tem a oferecer?
+2=E como, diga-me, isso nos informa quem entrou na Câmara Proibida?
+3=Ah, hã... boa pergunta.
+4=É o que se chama de entrar num beco sem saída.
+5=O tribunal não precisa de mais perguntas, Sr. Justice.
+6=A defesa apresentará provas que tragam respostas, e só respostas.
+7=Uma penalidade para o nosso questionável advogado!
+8=(Sei que temos algo que prova quem esteve na Câmara Proibida.)
+9=Só o assassino podia ter entrado na Câmara Proibida.
+10=A questão, agora, é simplesmente "quem".
+15=Achamos este creme para as mãos na Câmara Proibida.
+16=E sabemos que o Tenma Taro tirou de lá um dos cajados. Em resumo...
+17=...acredito que o dono deste creme seja o falso yokai que procuramos.
+18=Hmm... Mas, Sr. Justice...
+19=...como propõe identificar o dono do creme?
+20=Que bom que perguntou, Meritíssimo.

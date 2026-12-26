@@ -1,0 +1,15 @@
+0=-- A Refutação da Acusação --
+1=A vítima não pode ter sido morta antes da festa.
+2=A autópsia diz que a hora estimada da morte foi depois da festa.
+3=E essa hora estimada tá certa. Não tem como tá errada.
+4=É claro que o Sr. Lúgubri foi morto depois da festa.
+5=E isso contradiz totalmente o que você afirma!
+6=Hmm......... É, acho que sim.
+7=Diga-me que você ao menos passou os olhos pela autópsia, Sr. Wright.
+8=Parece que enferrujou desde nosso último encontro.
+9=Posso sugerir que volte e revise o básico?
+10=......Claro. Mas devo dizer que você continua metido como sempre, Sr. Edgeworth.
+12=A-Aonde você quer chegar, Sr. Wright?!
+13=Só tô dizendo que volto ao básico, se é isso que o Sr. Edgeworth quer.
+14=Vou provar o quanto ele me subestima com uma boa e velha acareação.
+16=Muito bem. Vejamos se o senhor cumpre o que promete, Sr. Wright.

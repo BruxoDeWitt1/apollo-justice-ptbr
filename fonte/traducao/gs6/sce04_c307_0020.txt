@@ -1,0 +1,12 @@
+1=Este pingente te parece familiar?
+2=Ora, isso é...!
+3=A gente achou ele no túmulo, com sangue do ministro...
+4=...ou seja, ele deve ter caído durante o crime.
+5=E daí? Não vejo a relevância disso para o seu argumento.
+6=Isso não era do acusado?
+7=Também foi o que eu pensei.
+8=Afinal, o próprio Dhurke disse que era.
+9=! Ele... disse isso?
+10=Disse, mas era mentira.
+11=Porque acho que ele tava acobertando alguém.
+12=Acobertando? Como? Quem?

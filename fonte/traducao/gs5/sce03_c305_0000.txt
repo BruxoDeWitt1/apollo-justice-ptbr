@@ -1,0 +1,9 @@
+0=(Já tentei de tudo, mas ainda não consigo provar nada!)
+1=Tsc! Acho que eu... eu admito...
+2=Hm? Não ouvi. Mais alto desta vez.
+3=Ugh... Admito que o Prof. Meyos não saiu do palco.
+4=Gah hah hah hah hah hah! Isso mesmo! Mas por que demorou tanto?!
+5=Estive no palco o tempo todo! Seria impossível eu cometer esse crime!
+6=(Não vou desistir aqui!)
+7=Receio ter de concordar com a testemunha, Srta. Cykes.
+8=E, se não houver mais protestos, darei este assunto por encerrado.

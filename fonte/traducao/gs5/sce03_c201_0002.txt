@@ -1,0 +1,13 @@
+0=Bom, acho que do palco é só isso.
+1=Certo. É melhor a gente olhar a sala de arte agora.
+2=Acho que vou ficar mais um pouco por aqui. Mas me avisem quando acharem, ja?
+3=Acharmos o quê?
+4=O que mais? A faixa dos Gavinners que sumiu do palco.
+5=Nunca se sabe. Talvez tenha ligação com o caso.
+6=(Será? Ou ele só quer a faixa de volta?)
+7=Sss, sss, sss. Não me digam... Então, em resumo, é...
+8=Hm? Ei...
+9=Aquela caixa... Saiu correndo.
+10=Tenho uma boa ideia de quem é, e acho que você também.
+11=Vamos! Não podemos deixar escreverem matérias esquisitas sobre a gente!
+12=A área de manutenção fica para lá. Atrás daquela caixa!

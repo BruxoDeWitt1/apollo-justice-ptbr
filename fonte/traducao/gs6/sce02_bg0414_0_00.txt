@@ -1,0 +1,5 @@
+0=Ei, tira a pata dessas coisas aí.
+1=É tudo coisa cara, mermão. Mais do que cê consegue imaginar, aposto.
+2=(É... É melhor eu manter as mãos longe.)
+3=(Aposto que ele ia ficar uma fera se eu saísse agora.)
+4=(Vou conversar um pouco e ver o que ele sabe.)

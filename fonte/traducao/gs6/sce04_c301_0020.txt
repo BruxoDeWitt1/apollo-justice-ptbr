@@ -1,0 +1,12 @@
+0=Vossa Eminência, infelizmente este julgamento não vai sair bem como a senhora esperava.
+1=Porque eu posso mostrar como podia ter mais alguém naquele túmulo!
+2=...Oh, que fascinante. Prossiga; adoro um bom conto de fadas.
+3=A gente fez um teste de luminol na cena do crime.
+4=E achou uma mancha de sangue que não batia com a do ministro da Justiça.
+5=Lembro que nem o Dhurke nem a Srta. Fey se feriram durante o incidente.
+6=O negócio é que [alguém tinha limpado] essa mancha de sangue.
+7=O que é isto?! M-Mas...
+8=Quem teria feito uma coisa dessas?
+9=Essa é a grande questão, né? [Quem limpou o sangue, e por quê]?
+10=Pensando com lógica...
+11=Deve ser alguém que queria esconder que esteve na cena do crime.

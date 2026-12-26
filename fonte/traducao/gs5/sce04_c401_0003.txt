@@ -1,0 +1,16 @@
+0=O que explicaria o corpo em dois lugares tão diferentes? Eu digo o quê!
+1=O fato de o corpo ter sido visto em dois lugares tão diferentes...
+2=...indica que a ré moveu o corpo!
+3=Hmm... Parece uma explicação plausível.
+4=............ Essa é mesmo a sua resposta final?
+5=Hã...? AH!
+6=(Ele tem razão! Uma criancinha nunca conseguiria mover o corpo de um adulto!)
+7=(E a última coisa que quero é aumentar a suspeita sobre a Athena!)
+8=Sr. Wright...? Sua resposta...?
+9=Hum, dá para esquecer que eu disse isso, Meritíssimo? Por favor...?
+10=Não dá, e não vou. Aliás, aqui está um lembrete para o SENHOR também!
+12=(Ngh...)
+13=(Preciso pensar bem. O que explicaria os dois lugares...?)
+14=Deixe-me tentar de novo, Meritíssimo!
+15=Uma menina de onze anos não moveria o corpo pesado de um adulto.
+16=Então a única explicação é que a própria vítima foi andando até a mesa.

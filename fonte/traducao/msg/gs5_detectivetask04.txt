@@ -1,0 +1,17 @@
+0=Falar com o Sr. Estrela.
+2=Falar com o diretor Cosmos sobre o caso.
+3=Achar a testemunha do crime e falar com ela.
+4=Apresentar a gravação da câmera ao|detetive Brilhante.
+5=Pedir ao Brilhante para checar as digitais.
+6=Pedir à Ponca que mostre o lugar.
+7=Mostrar a autópsia à Ponca.
+8=Pedir ao Brilhante informações do caso.
+9=Contar ao Estrela sobre a investigação.
+10=Falar com a equipe do Centro Espacial.
+11=Descobrir por que trocaram as plataformas|de verdade.
+12=Investigar o caso de sete anos atrás.
+13=Descobrir mais sobre a HAT-1.
+14=Mostrar à Srta. Woods a foto de sete|anos atrás.
+15=Vasculhar o laboratório de robótica.
+16=Ir ver a Athena.
+17=Mostrar a pesquisa da Dra. Cykes à Athena.

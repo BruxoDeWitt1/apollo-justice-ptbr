@@ -1,0 +1,9 @@
+0=Puxa, o senhor tá mesmo cooperando, detetive. Até DEMAIS...
+1=É, bom... Na verdade... eu...
+2=É algo que não pode contar...?
+3=É, mais ou menos isso. Enfim, deixem para lá! Não se preocupem comigo!
+4=B-Bom, já vou indo!
+5=O que foi isso?
+6=Com certeza tem coisa aí. Vou arrancar dele da próxima vez que a gente se ver.
+7=T-Tá bom... [(Mas não sei se ele vai contar.)
+8=Bom, agora temos permissão para investigar. Vamos voltar à sala de embarque.

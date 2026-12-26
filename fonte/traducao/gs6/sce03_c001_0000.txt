@@ -1,0 +1,13 @@
+0=-- O que o Simon Viu --
+1=Fui ao teatro ontem e cheguei... por volta das 16h.
+2=Fui direto ao camarim do Mestre Tornado para cumprimentá-lo.
+3=Depois, o Sarraceno entrou no camarim e, passado um tempo, saiu de lá furioso.
+4=O discípulo caçula do mestre, o [Ventino], entrou logo depois, ao que parece.
+5=Foi então que o Ventino descobriu o corpo do Mestre Tornado.
+6=P-Peraí só um minutinho, promotor Blackquill!
+7=C-Com um depoimento desses...
+8=...você tá praticamente acusando o Sr. Trigo do crime!
+9=Só posso dizer o que vi. Não tenho culpa do que parece.
+10=Mas uma advogada "qualificada e competente" como você dá conta disso, não?
+11=B-Bom, é, dã!
+12=(T-Tá. Acho que é bom começar arrancando dele toda informação que eu puder.)

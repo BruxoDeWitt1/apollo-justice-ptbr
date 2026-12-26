@@ -1,0 +1,7 @@
+0=Há muito, muito tempo, a Raposa de Nove Caudas|derrotou o maligno Tenma Taro
+1=e selou o demônio caído.
+2=Dizem que, até hoje, ele dorme|dentro da Câmara Proibida.
+3=Boa noite, vereador...
+4=Bons sonhos!
+5=Finalmente...
+6=A ressurreição de Tenma Taro está próxima.

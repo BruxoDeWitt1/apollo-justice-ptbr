@@ -1,0 +1,15 @@
+1=ESTÁ BEM. EU CONFESSO.
+2=(Confessa? ...Mas então por que está tão calmo?)
+3=DESTA VEZ, VOU DIZER A VERDADE.
+4=-- A Verdade --
+5=É VERDADE QUE A DETETIVE ARMAS ESCREVEU MEU NÚMERO DE IDENTIFICAÇÃO.
+6=ELA ESCREVEU CLARAMENTE "L10015R". FIQUEI CHOCADO.
+7=MAS NÃO FUI EU QUEM DETONOU A BOMBA.
+8=A DETETIVE ARMAS DEVE TER ME CONFUNDIDO COM O TERRORISTA.
+9=PARA NÃO SER ACUSADO, MOVI O CORPO E ENCOBRI A ESCRITA. FOI MAL.
+10=Entendo. Então o senhor afirma que só moveu o corpo, é isso?
+11=CORRETO. EU NÃO MATEI A DETETIVE ARMAS.
+12=Ah, bom, se foi só isso que fez, então... ............Espere aí!
+13=Isso por si só já é um ato criminoso!
+14=(Que bom que finalmente cruzou a linha de chegada, Meritíssimo!)
+15=Muito bem, então. Sua acareação, por favor, Sr. Wright.

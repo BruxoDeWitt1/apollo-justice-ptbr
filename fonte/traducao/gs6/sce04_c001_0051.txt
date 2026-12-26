@@ -1,0 +1,3 @@
+0=Parece que o orbe não está aqui.
+1=Então o Ehleh pode ser a nossa única pista agora.
+2=A detetive Celestini disse que ele ainda pode estar na aldeia. Vamos procurá-lo.

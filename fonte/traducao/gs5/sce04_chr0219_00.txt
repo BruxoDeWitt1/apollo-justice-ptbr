@@ -1,0 +1,14 @@
+0=Na verdade, não tenho nenhum interesse no espaço.
+1=A única coisa que me interessa é a robótica! Eu amo robôs!
+2=Ah, Srta. Aura! Eu não sabia que sentia isso por mim!
+3=Gaaagh! Ai! Ai! Ai!
+4=Os robôs que quero fazer não são sucatas enferrujadas como você!
+5=Quero criar robôs gigantes! Aliás, estou num projeto já faz um tempo.
+6=(Tremo só de pensar no que ela faria com robôs gigantes...)
+7=Não tenho mais nada a dizer a você.
+8=(Tá bom. Acho que ela não tem mais nada a me dizer.)
+9=Peço desculpas pela Srta. Aura.
+10=Tudo bem, Clonco. Você não tem por que se desculpar.
+11=Pode me dizer alguma coisa sobre esta prova?
+12=Mesmo que pudesse, não diria a um advogado imundo como você.
+13=Que resposta... agradável.

@@ -1,0 +1,6 @@
+0=Alguém tentou assassinar a Rainha Amara|ateando fogo à residência dela.
+1=O pai do Cabeça de Chifre apareceu por acaso|e foi nocauteado pelo assassino.
+2=As digitais do Dhurke foram descobertas no|isqueiro achado na cena do crime.
+3=Foi assim que se concluiu que ele era o|assassino.
+4=O pai do Cabeça de Chifre tentou salvar o|filho, mas, infelizmente, morreu na tentativa.
+5=Mas, se alguém pôs as digitais dele no isqueiro|depois do crime, não sabemos de quem ele é.

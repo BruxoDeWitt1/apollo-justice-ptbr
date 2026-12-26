@@ -1,0 +1,9 @@
+0=17 de abril|Mansão Kyubi - Jardim
+1=Ainda bem que o outro homem vai ficar bem. Parece que só estava inconsciente.
+2=Será que a Azarina vai ficar bem?
+3=Com certeza ela logo volta a ser como era.
+4=Pelo menos está calma o bastante para a polícia interrogá-la.
+5=(E eu adoraria saber que bicho maluco deixou aquelas penas e pegadas...)
+6=Ah, olha, aí vem a Azarina.
+7=...Oi, Trucy. ...Oi, Sr. Demônio Advogado.
+8=Oi... Está melhor? ...Será que você pode nos contar o que aconteceu...?

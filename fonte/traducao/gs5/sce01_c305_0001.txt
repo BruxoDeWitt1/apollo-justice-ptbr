@@ -1,0 +1,6 @@
+0=Apollo! Nem pensa em desistir agora!
+1=E-Eu sei, eu sei.
+3=As declarações do Sr. L'Beleza pedem uma acareação completa!
+4=Afinal, a identidade do Incrível Nove-Caudas é a base deste caso!
+5=Hmm... Nisso o senhor tem razão.
+6=Responda ao tribunal, Sr. L'Beleza: o réu é ou não o Incrível Nove-Caudas?

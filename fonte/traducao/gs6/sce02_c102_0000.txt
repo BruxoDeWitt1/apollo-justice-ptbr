@@ -1,0 +1,14 @@
+0=(É ele de novo!)
+1=Ora, ora... Deve ser a testemunha mais peluda em que já pus os olhos.
+2=Por favor, diga seu nome e ocupação.
+3=Ah, hmm... Eu sou, sabe, aquele fulano, o como é que chama mesmo!
+4=A'nohn Imoh ASD[! Pelo menos é assim que tão me chamando!
+5="ASD"? De "[a ser definido]"? Não pode nos dizer seu nome verdadeiro?
+6=A testemunha levou uma pancada na cabeça e ficou com amnésia. Por isso...
+7=...pus "A'nohn Imoh (ASD)" no relatório, mas ele acha que "ASD" faz parte do nome.
+8=Vocês vão deixar um amnésico testemunhar?!
+9=Não tema. Já o interroguei longamente.
+10=É verdade que esqueceu por completo o nome e o passado...
+11=...mas a memória do que presenciou continua bem intacta.
+12=Dada a escassez de informações, qualquer novidade pode ajudar.
+13=Permito, portanto, o depoimento. Agora, Sr. Imoh, diga-nos o que viu.

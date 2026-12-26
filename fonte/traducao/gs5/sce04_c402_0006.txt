@@ -1,0 +1,13 @@
+0=(Muito bem, por onde começo desta vez?)
+1=Acho que pode haver uma contradição no depoimento do promotor Blackquill!
+2=Tá. Então vamos verificar a fundo!
+3=Tá. Então vamos olhar bem as emoções!
+10=Se não tiver problema nas reações dele, dá para tentar o depoimento.
+11=Acho que vou continuar procurando algo nas emoções dele.
+12=O senhor é quem manda! Mas, se quiser trocar, é só me falar!
+14=...Ponca me atacou! Revidei e a fiz em pedaços.
+26=Se não tiver problema no depoimento, dá para tentar as emoções.
+29=Cobrir mentiras com mais mentiras nunca é a solução, promotor Blackquill.
+31=Hmm... É a foto do suposto "momento do assassinato", não é?
+32=Quantas vezes mais terei de ver aquilo que me condenou por meu pecado?
+33=O irônico é que, agora, acho que esta foto vai ser a sua salvação.

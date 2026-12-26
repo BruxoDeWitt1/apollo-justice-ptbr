@@ -1,0 +1,9 @@
+1=Olha ele ali. Ei, Lucca!
+2=O-Opa, e aí, amigão! Que coincidência te ver aqui!
+3=Não tem coincidência nenhuma. A gente só te seguiu.
+4=Então me diz, Lucca. Por que você fugiu daquele jeito?
+5=Hã? Eu? ...Não sei do que cê tá falando.
+6=É que bateu a inspiração pro meu novo livro ilustrado, e eu tive que correr.
+7=Foi tipo uma "Cupifania"! Sacou?
+8=Seeeei...
+9=Ele vai continuar se fazendo de bobo, né, Nico?

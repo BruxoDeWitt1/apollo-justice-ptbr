@@ -1,0 +1,12 @@
+0=-- Não Sou Médium, Filhinho --
+1=Ontem não me sentia bem e resolvi dar um descanso a estes ossos cansados.
+2=Além disso, uma humilde serva como eu jamais poderia ser uma nobre médium.
+3=Aqui em Khura'in, só a família real pode aprender a arte da canalização.
+4=Após a partida da rainha Amara, Sua Eminência, a rainha Ga'ran, é a única médium.
+5=Se acha que a culpada é uma médium, só pode ser aquela mocinha, a Maya Fey.
+6=E aí está. Parece que a convocamos à toa.
+7=Só os de sangue real têm o poder da canalização.
+8=Que uma serva como Nayna possa canalizar espíritos é uma piada sem a menor graça.
+9=(Pelo menos na superfície.)
+10=(Mas o raciocínio levou a gente até aqui: a Nayna canalizou o espírito do Inga.)
+11=Muito bem, a defesa pode inquirir a testemunha.

@@ -1,0 +1,7 @@
+1=Certo, vamos achar o mecanismo secreto que abre a Câmara Proibida.
+2=Uh, que emoção!
+3=Mal posso esperar para ver como funciona!
+4=Mas acha mesmo que o assassino entrou na Câmara Proibida?
+5=Só abrindo para descobrir.
+6=A gente também devia ver se tem algum lugar onde o assassino podia se esconder!
+7=Certo, mãos à obra. ¡Apúrate, Apollo, apúrate!

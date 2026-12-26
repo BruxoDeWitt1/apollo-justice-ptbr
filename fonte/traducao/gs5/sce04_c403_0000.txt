@@ -1,0 +1,11 @@
+0=Para o bem de todos, espero que não esteja só blefando, Sr. Wright.
+1=E então, há ou não há um problema na confissão da Srta. Cykes?
+5=(Com certeza há algo errado na lembrança dela. Eu sinto!)
+6=Se há um problema na confissão dela, prove-o agora a este tribunal.
+7=Hmm... E que contradição essa prova demonstra?
+8=Bom, às vezes é preciso virar a coisa para vê-la de outro jeito, Meritíssimo.
+9=E sugiro que O SENHOR passe a ver as coisas de outro jeito, Sr. Wright!
+10=(Ai. Essa não colou...)
+11=(Hmm... A Athena disse que o sangue "escorreu pelo cabo até os meus dedos"...)
+12=(Algo nisso me incomoda... É melhor olhar as provas de novo.)
+17=Essa não é... a katana que a ré usou para matar a vítima, Sr. Wright?!

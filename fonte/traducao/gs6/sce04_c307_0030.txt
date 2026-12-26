@@ -1,0 +1,15 @@
+0=Tem uma prova que mostra que o pingente não é do Dhurke.
+11=Parece que a força da minha prova te deixou sem palavras, rainha Amara.
+12=Pelo contrário.
+13=Ela só está pasma que você tenha achado isso relevante.
+14=Olha só você. Leva mesmo jeito pra ler a mente da sua mãe, hein?
+16=N-Não, por favor! Tudo menos isso!
+18=Aaaaaaaaaaagh!
+19=E aqui vai um pequeno extra.
+20=...Aaaaaaaaaaaagh! Para! Eu imploro!
+21=Apollo. Dá mais uma boa olhada nas provas.
+22=Com o que a gente sabe agora, alguma coisa tem que ter ganhado outro significado.
+23=Pelo visto...
+24=...o pingente era mesmo do acusado, afinal.
+26=Essa é uma foto do corpo do acusado, não é?
+27=É, sim. E quero chamar a atenção pra um certo ponto dela.

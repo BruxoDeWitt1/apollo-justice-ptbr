@@ -1,0 +1,9 @@
+0=Você tá dizendo que o Dhurke levou a rainha Amara [quinze anos atrás].
+1=Mas é estranho... Porque o Dhurke me contou uma coisa bem diferente.
+2=Ele disse que os dois fugiram juntos [vinte e três anos atrás].
+3=...Isso é impossível.
+4=Sei com certeza que foi há quinze anos.
+5=Bom, eu tenho uma prova que contradiz a sua declaração.
+6=Como você explica esta foto?
+7=O Dhurke disse que foi tirada vinte e três anos atrás.
+8=Ele disse isso...?

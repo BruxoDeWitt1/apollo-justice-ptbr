@@ -1,0 +1,16 @@
+0=-- Não Foi de Propósito, Tô Dizendo --
+1=Gravação foi feita pra ser editada, tô dizendo!
+2=A gente emenda as cenas e corta o que é comprido ou chato.
+3=Toda emissora edita assim! Não foi por maldade nem nada.
+4=Foi só coincidência terem cortado bem aquela cena. Não foi de propósito.
+5=Ou o quê? Você tem prova de que eu tinha segundas intenções na edição?
+6=Entendo. Então o corte da troca de espadas foi uma coincidência.
+7=Isso aí! Pegou o espírito da coisa! E dizem que juiz é lento!
+8=Coincidência?! É conveniente DEMAIS, na minha opinião!
+9=Uuh! Um "Protesto!" Que demais! Ao vivo tem muito mais impacto!
+10=Faz de novo! Quero pegar de outro ângulo. E encolhe a barriga desta vez.
+11=O meu "Protesto!" não é para o seu entretenimento!
+12=Eeee corta! Pronto! Isso aí é ouro!
+13=Sr. Ibopetti, é proibido filmar dentro do tribunal.
+14=Opa. Foi mal, juizão!
+15=E, se a defesa tem alguma questão, pode apontá-la na acareação.

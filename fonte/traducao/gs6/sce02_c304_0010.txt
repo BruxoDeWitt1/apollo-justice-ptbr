@@ -1,0 +1,15 @@
+0=-- Maya Fey É Lady Kee'ra --
+1=A acólita Fey canalizou o espírito de Lady Kee'ra.
+2=É médium e sabe o nome verdadeiro de Lady Kee'ra, logo podia tê-lo feito.
+3=Então foi a verdadeira Lady Kee'ra que voltou para extirpar os rebeldes.
+4=Ela me atacou e me matou com força muito além da de uma mulher mortal.
+7=Assassinato por canalização de espíritos explica tudo.
+8=Só assim a acusada poderia ter derrotado um rebelde após o outro!
+9=De fato, sou a prova viva... ou melhor, "morta", desse terrível poder.
+10=Aaaaaaaaaagh!
+11=(O poder da Maya de canalizar espíritos...)
+12=(...se voltou contra ela!)
+13=E então, defesa? Não é hora de se desapegar e seguir em frente?
+14=Não, nunca! Eu nunca vou desistir!
+15=(E agora? Pensa, pensa...!)
+16=(Como provo que a Maya não poderia ter canalizado Lady Kee'ra?!)

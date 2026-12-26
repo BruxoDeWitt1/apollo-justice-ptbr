@@ -1,0 +1,14 @@
+0=-- Eu Tenho um Álibi --
+1=Tenho um álibi de ferro para a hora em que ocorreu o assassinato.
+2=Pouco depois do meio-dia, na véspera do rito, recebia convidados em minha casa.
+3=E creio que meus convidados podem confirmá-lo.
+4=O senhor tinha convidados?
+5=(Pouco depois do meio-dia... É bem [a hora em que o Fer'vohr foi morto]!)
+7=Exatamente.
+8=(Pensando bem, a Rayfa me falou da memória dos espíritos...)
+9=A memória de um espírito é interrompida no instante da morte.
+10=Então mesmo um espírito trazido de volta séculos depois não percebe intervalo...
+11=...entre o momento da morte e o da canalização?
+12=Sim, e no entanto se lembra com clareza de tudo o que viveu.
+13=(O sumo sacerdote parece saber exatamente do que está falando.)
+14=(Então a pergunta é: por qual ângulo é melhor atacar?)

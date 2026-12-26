@@ -1,0 +1,15 @@
+0=(Ah, aqui está a bolsa da Maya.)
+1=Hm? O que é esse emblema estranho na bolsa dela?
+2=É o [Samurai de Aço]. É o herói de uma série de ação do meu país.
+3=É a série favorita da Maya. Ela tem tudo quanto é bugiganga dela.
+4=Entendo... É impressionante a semelhança com a Justiceira Emplumada.
+5=São parecidos, mas... [(...com certeza o Samurai de Aço veio primeiro.)
+6=Entendo... Que interessante...
+7=(A Rayfa parece mesmo intrigada.)
+8=(Os fãs da Justiceira e os do Samurai de Aço devem ter algo em comum.)
+9=(Pensando bem...)
+10=(...a Maya não falou algo sobre uma troca com um fã da Justiceira Emplumada?)
+11=(Mas estou divagando... É melhor achar logo o que ela me pediu e ir embora.)
+12=Vejamos...
+13=Este deve ser o tal Tomo dos Segredos de que a Maya falou.
+14=Tomo dos Segredos anexado ao Processo.

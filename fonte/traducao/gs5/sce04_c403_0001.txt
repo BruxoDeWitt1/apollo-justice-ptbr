@@ -1,0 +1,16 @@
+0=Discordo com todo o respeito e toda a veemência, Meritíssimo!
+1=Mas eu me lembro! Lembro de segurar a arma e do sangue nos meus dedos!
+2=É exatamente aí que quero chegar. Se o sangue escorreu mesmo nos seus dedos...
+3=...devia haver sangue no [cabo].
+4=Mas olhem o cabo desta espada. Não há nem um traço de sangue nele.
+5=Portanto... isso contradiz claramente os fatos!
+6=É... É verdade...
+7=M-Minha nossaaaaaaaaaaa!
+8=Hmph. A ré deve ter apenas confundido parte das lembranças.
+9=Ela mesma disse que estavam confusas. Não podemos nos deter em cada detalhe...
+10=Mas também disse: "Não tenho dúvida de que me lembro". Não dá para ignorar!
+11=Nesse caso, por que VOCÊ não explica o que essa contradição significa?
+12=C-Com prazer! [(Só me dê um segundo para pensar em alguma coisa...)
+13=(Quero dizer que a Athena não golpeou ninguém...)
+14=(...mas ela mesma disse que lembra da sensação de golpear...)
+15=(Pense, Phoenix. Pense!)

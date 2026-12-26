@@ -1,0 +1,9 @@
+1=Nahyuta, dá pra parar um pouco?!
+2=.........O que você quer?
+3=É sobre o Dhurke. Dá pra me ouvir, por favor?
+4=...Não vejo por que deveria. Agora, se me dá licença...
+5=Nahyuta! ...Você tá com medo do que eu posso ter pra dizer?
+6=Se não tá, então não faz mal nenhum ouvir, né?
+7=.........Muito bem. Fale.
+8=Mas seja breve. Tenho muito a fazer.
+9=(Por que tudo tem que ser tão difícil com você?)

@@ -1,0 +1,15 @@
+0=Autópsia do Lúgubri
+1=Hora da morte: 20 de set., 22h - 1h||Causa da morte: hemorragia cerebral por|golpe forte na cabeça. Havia uma contusão|na parte de trás da cabeça e outra na|lateral. Os golpes foram causados pela|mesma arma.
+2=Resumo da Reportagem
+3=Um acidente de carro em 8 de março causou|a morte da irmã mais velha do Ícaro. Ele|também estava no carro e ficou gravemente|ferido. Era o Lúgubri quem dirigia.
+4=Um acidente de carro em 8 de março causou|a morte da irmã mais velha do Ícaro. Ele|também estava no carro e ficou gravemente|ferido. Foi divulgado que o motorista era|o Lúgubri, mas, na verdade, era o Ícaro|quem estava ao volante.
+6=O corpo da vítima foi achado caído dentro|de uma das lanternas de Pegatouro. Em|volta dele havia pétalas de flores, um|bilhete e pedaços quebrados da lanterna.|As pétalas eram de flores que não havia|no salão de festas.
+8=O amor está sempre no ar na Capela|Voadora, o único local de casamentos que|faz seus sonhos decolarem! Depois da|cerimônia no mirante, os majestosos|Pegamus, mascotes da Aviação|Engrenelli, vão iluminar o casal feliz|dos dois lados da mesa dos noivos.
+10=Quando a Ellen foi atacada pelo Lúgubri|no mirante, ela viu, atordoada, um vulto|golpear o Lúgubri por trás. Desmaiou logo|em seguida e, por isso, não conseguiu ver|direito quem era.
+12=Uma grande quantidade de gelo-seco foi|colocada na máquina de neblina para criar|uma névoa densa durante a festa.
+14=O Ícaro só escrevia aqui ideias para suas|invenções até 8 de março do ano passado,|quando de repente passou a registrar cada|dia nos mínimos detalhes. Porém, uma|mancha de sangue deixou ilegíveis os|detalhes do dia do assassinato.
+15=Uma das páginas do caderno do Ícaro foi|arrancada de um jeito bruto que não|combina com ele. Nela estava escrito: "Eu|golpeei e matei o Dumas".
+17=Irmã mais velha do Ícaro. De aparência|segura e competente, seus traços lembram|um pouco os do Ícaro. Era muito querida|pela família e pelos funcionários.
+18=Irmã mais velha do Ícaro. De aparência|segura e competente, seus traços lembram|um pouco os do Ícaro. Era muito querida|pela família e pelos funcionários, mas|faleceu após um acidente há um ano.
+19=O cirurgião que cuidou da Selena no|hospital era o noivo dela. O trauma de|perder a prometida o levou a abandonar a|profissão.
+21=Entrada n.º 34: Dumas Lúgubri|Entrada n.º 35: Pierce Nichody|Entrada n.º 36: Ellen de Branco

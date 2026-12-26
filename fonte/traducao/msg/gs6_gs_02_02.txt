@@ -1,0 +1,9 @@
+0=|Agora, abandone seus planos malignos!
+1=|Hã?
+2=|Aqui!
+4=Venha, Mr. Hat!|Ofereça a vida da garota ao Mr. Ério
+5=|e traga-o de volta à vida!
+6=|O-O quê?!
+7=- Whaaahaha!|- Uau!
+8=Quando e como foi que|ela fez a troca?!
+9=|Você não vai reviver ninguém hoje!

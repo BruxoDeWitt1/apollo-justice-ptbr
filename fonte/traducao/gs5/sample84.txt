@@ -1,0 +1,13 @@
+10=Eu podia jurar que ouvi a sua voz falhar por um segundo.
+15=Por falar em aço, como você tá? Aquela explosão te acertou em cheio...
+16=É. A bomba explodiu bem no meio do meu julgamento...
+17=...então não posso fingir que não tenho nada a ver com este caso.
+20=É isso aí! Não vou descansar até a Junie ficar livre de toda a suspeita!
+23=(Vou fazer de tudo para defender a Junie!)
+24=Apollo, Thena... Obrigada... por fazerem isto por mim.
+32=(O noticiário não para de chamar a Junie de "suspeita do atentado"...)
+48=(Esse tempo todo ele tentava parecer forte, mas tava exagerando demais.)
+56=(A única outra opção que me vem à cabeça numa hora dessas...)
+62=S-Sim, senhorita?
+75=Para falar a verdade, também tô bem nervosa. Meu coração parece que vai pular do peito!
+87=(Não vou quebrar a promessa que fiz há tantos anos!)

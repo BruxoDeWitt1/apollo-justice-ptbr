@@ -1,0 +1,11 @@
+0=*piu*... *piu, piu, piu!*
+1=Hã? Macacos me mordam. Já está com fome de novo?
+2=E aquela mãe pinguim boba sumiu outra vez...
+3=*piu* *piu, piu, piu!*
+4=Gaaaaagh! Dá para parar de piar no meu ouvido?!
+5=Pelo walkie-talkie, a Rifle está perto do Aquatúnel.
+6=Se a virem, podem trazê-la para mim?
+7=Tenho que examinar outros animais...
+8=Moleza! E desta vez vou fazer ela gostar de mim!
+9=(A Rifle fugiu de novo? Ela é o Houdini dos pinguins, por acaso?)
+10=Não é garantido que a achemos logo, mas vamos ao Aquatúnel.

@@ -1,0 +1,8 @@
+0=Certo, equipe, vamos dar o nosso melhor! Juntos, vamos salvar a Sasha.
+1=É tão bom fazer parte de um grupo legal assim!
+2=Só quero dizer que amo trabalhar aqui, com todos vocês, que são maravilhosos.
+3=Obrigada por me trazer para a equipe, Chefe!
+4=E-Eu é que agradeço, Athena. [(Ela é tão sincera que até fico vermelho.)
+5=Certo! Todo mundo correndo para o aquário!
+6=Tomara que eu possa ajudar com o kit de períssia!
+7=E-Ei, vocês duas, me esperem! [(Foram sem mim...)

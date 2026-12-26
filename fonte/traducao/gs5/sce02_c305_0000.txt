@@ -1,0 +1,13 @@
+0=Se a [orca pode receber ordens] com vídeos de um celular...
+1=...então Marlon Rimas poderia ter manipulado a criatura!
+2=Arrrrrrrrrr!
+3=Sr. Rimas! Agora não tem mais como escapar na conversa!
+4=Hmph............ Tenho que elogiá-lo. Foi uma prova muito boa.
+5=Reconheço que Marlon Rimas poderia ter manipulado a orca.
+6=Mas a ré também não poderia?
+7=Bastava usar o apito, que ela conhece tão bem.
+8=E nem precisaria dos vídeos... Admite que é uma possibilidade?
+9=Ela poderia facilmente mostrar o canto e o salva-vidas a Norma de Pluma!
+10=(Então ele diz que era tão possível para a Sasha quanto para o Rimas, é?)
+11=(Mas será verdade? Deixe-me pensar um pouco...)
+15=(O culpado fez a Srta. De Pluma ouvir a [música] e ver o [salva-vidas].)

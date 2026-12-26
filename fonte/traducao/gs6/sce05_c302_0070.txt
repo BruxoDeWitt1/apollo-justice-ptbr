@@ -1,0 +1,11 @@
+0=Parece que uma página foi arrancada daqui.
+1=Sr. Engrenelli, você sabe o que tava escrito nela?
+2=Ah, isso?
+3=Eu sempre arranco uma página quando escrevo um bilhete pra alguém.
+4=Devo ter escrito algo pra alguém, arrancado e entregado.
+5=Ah, é...!
+6=Está resolvido, então.
+7=Peraí!
+8=Não dá pra ignorar que podia ter algo importante escrito naquela página!
+9=Mas, agora que a página foi arrancada...
+10=...como podemos saber o que estava escrito ali?

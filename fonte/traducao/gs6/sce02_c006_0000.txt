@@ -1,0 +1,12 @@
+1=Ah, é você, Nico!
+2=Maya, você está bem? Não pegaram pesado no interrogatório, né?
+3=Não, eu tô bem. E você? Algum avanço?
+4=Bom, não achei nenhuma prova conclusiva da sua inocência...
+5=...mas tenho uma pistazinha.
+7=Só que agora eu queria te perguntar sobre o sumo sacerdote.
+8=Claro, manda ver.
+9=...Aliás, o que a princesa ainda tá fazendo com você, Nico?
+10=Ela não tem nada melhor pra fazer?
+11=Parece que não...
+12=Eu ouvi isso!
+13=Que grosseria! É claro que tenho muitas outras coisas a fazer!

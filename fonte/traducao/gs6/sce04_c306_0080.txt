@@ -1,0 +1,14 @@
+0=O Dhurke... tava falando de você, Apollo.
+1=Ele disse que queria te ver... uma última vez.
+2=Aí me pediu pra voltar pros EUA e canalizar o espírito dele.
+3=...Ele disse isso mesmo?
+4=Aham. Disse também que queria te visitar fazia anos, mas vivia adiando.
+5=E que essa era a última chance dele.
+10=(Dhurke...)
+11=(Você foi mesmo até os EUA porque queria me ver.)
+12=.........Acho que isso quer dizer...
+13=...que foi o Inga que escondeu o corpo no sarcófago depois que a Maya saiu do túmulo.
+14=.........Apollo. Você não pode parar agora.
+15=O Dhurke ia querer que você seguisse em frente.
+16=.....................Eu sei, Srta. Fey.
+17=E eu não vou decepcionar ele.

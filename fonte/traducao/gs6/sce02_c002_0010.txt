@@ -1,0 +1,11 @@
+0=Hmm... com licença.
+1=Ah! É você...!
+2=Sabe ao menos onde está, Cabeça Espetada?
+3=Claro que sei. Posso perguntar por que está aqui, Vossa Benevolência?
+4=Vim rezar pela alma do sumo sacerdote.
+5=Mas o que VOCÊ faz aqui? Este é um dos lugares mais sagrados do khurainismo!
+6=Advogados inescrupulosos como você nada têm a fazer aqui!
+7=Mas eu não sou "inescrupuloso"...
+8=Silêncio!
+9=Você ousou achar defeito em minhas Revelações a cada instante no outro dia!
+10=(Ela AINDA está magoada com aquele julgamento...?)

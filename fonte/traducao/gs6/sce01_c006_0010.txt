@@ -1,0 +1,15 @@
+1=M-Mas o que é isto...?
+2=O que está acontecendo aqui?!
+3=Todos estes adesivos dizem "[PENHORADO]"...
+4=Quem fez isso? Quem é o responsável?!
+5=Opa, opa! Área restrita, campeão! Proibida a entrada!
+6="Proibida"?! Mas este é o nosso escritório!
+7=Quem está invadindo é você!
+8=Baixa a bola, garoto. Não vai me dizer que já esqueceu a dívida?
+9=D-Do que você está falando?!
+10=Tô só cumprindo o contrato.
+11=Se a agência não paga, eu tenho todo o direito de levar os bens. Ou não tenho?
+12=(Assim, sem mais nem menos?! A gente nem teve chance de levar isso à Justiça!)
+13=He he. Se é pra ficar bravinho com alguém, não devia ser com a Trucy?
+14=Eu avisei. Bem feito! Quem manda se meter com aqueles Gramarye?
+15=(Ora, seu miserável, podre...!)

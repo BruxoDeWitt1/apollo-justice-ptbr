@@ -1,0 +1,24 @@
+APOLLO JUSTICE: ACE ATTORNEY TRILOGY EM PORTUGUÊS (PT-BR)
+Tradução de Bruxo DeWitt. Versão de testes. Para o jogo original na Steam (Windows).
+
+INSTALAR
+1. Feche o jogo.
+2. Extraia o .zip inteiro (botão direito > Extrair tudo).
+3. Abra Instalar.bat e espere a mensagem "Pronto!".
+4. Abra o jogo e deixe o idioma do texto em inglês (English).
+   A tradução ocupa o lugar do inglês. As vozes continuam em inglês.
+
+INSTALAR À MÃO
+1. Na Steam, botão direito no jogo > Gerenciar > Ver arquivos locais.
+2. Se já houver na pasta um arquivo re_chunk_000.pak.patch_002.pak,
+   guarde uma cópia dele em outro lugar.
+3. Copie para essa pasta o arquivo re_chunk_000.pak.patch_002.pak,
+   que está dentro da pasta "arquivos".
+
+REMOVER
+Abra Desinstalar.bat, ou apague da pasta do jogo SOMENTE o arquivo
+re_chunk_000.pak.patch_002.pak.
+Nunca apague o re_chunk_000.pak nem o patch_001: eles são do jogo.
+
+Projeto de fãs, gratuito e sem ligação com a Capcom.
+Ace Attorney e seus personagens pertencem à Capcom.

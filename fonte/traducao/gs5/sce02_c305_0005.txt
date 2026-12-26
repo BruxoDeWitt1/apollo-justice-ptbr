@@ -1,0 +1,11 @@
+0=Marlon Rimas tocou a gravação usando isto!
+1=Agora me arrependo do meu espanto...
+2=Como alguém tocaria uma gravação com isso?!
+3=Bom... ele pode ter usado com algum tipo de... coisa, e tocado... de algum jeito...
+4=É esse "algum jeito" que estou pedindo que explique!
+5=A sua resposta ambígua lhe rendeu uma penalidade nada ambígua, Sr. Wright.
+6=(Então de onde ele TOCOU a gravação...? Só há uma resposta...)
+8=Desta vez, vou explicar direito como a gravação foi tocada.
+9=A Srta. De Pluma ouviu a música no corredor dos visitantes da piscina.
+10=Há um [alto-falante] lá, para os visitantes ouvirem os sons da orca.
+11=E afirma que a música saiu desse alto-falante? Como?!

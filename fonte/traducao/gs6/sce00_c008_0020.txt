@@ -1,0 +1,6 @@
+0=Hã? Não abre.
+1=...Hmpf. O-Olha só isso!
+2=O ladrão deve ter quebrado a fechadura quando arrombou o baú!
+3=(Sério...? Porque eu não tenho tanta certeza...)
+5=(De todo modo, é melhor dar mais uma boa olhada.)
+6=(Tenho que achar uma prova de que a vítima segurava este baú!)

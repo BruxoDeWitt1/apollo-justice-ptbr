@@ -1,0 +1,8 @@
+0=Que prova devemos reconsiderar, agora que sabemos que a testemunha é menina?
+1=Esta prova deve ser reconsiderada, porque o Sr. Machado é a Srta. Machado!
+2=Hmm... Queira explicar.
+3=Sim, Meritíssimo. É que, com um olhar atento e a mente aberta...
+4=...dá para descobrir algo novo até nos lugares mais óbvios!
+5=Hmm... Mas a declaração da defesa reflete tudo, menos essas duas virtudes.
+6=Aaai! [(Acho que essa não colou!)
+7=(Mas sei que tem alguma prova que muda conforme o sexo da pessoa.)

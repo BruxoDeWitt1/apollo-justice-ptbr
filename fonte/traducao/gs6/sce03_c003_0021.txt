@@ -1,0 +1,14 @@
+0=O depoimento do Ventino tem uma contradição!
+1=E poderia explicar onde, Srta. Cykes?
+2=Claro, Excelência.
+3=Segundo a autópsia, não acharam nada de incomum nos pulmões da vítima.
+4=Ah, sim. É o que diz mesmo, não é?
+6=Se ele TIVESSE se afogado numa tigela de soba, teria caldo de soba nos pulmões!
+7=Mas, como não tinha...
+8=...quer dizer que a vítima foi asfixiada com outra coisa, não com o caldo de soba!
+9=Piuuuuu!
+11=É esta a contradição que você notou, né, Simon?
+12=Heh. Nada mau. Nada mau mesmo.
+13=He he he. Viu só do que eu sou capaz?!
+15=Mas, se a causa da morte NÃO foi afogamento no caldo de soba...
+16=...então quando enfiaram o rosto da vítima naquela tigela?

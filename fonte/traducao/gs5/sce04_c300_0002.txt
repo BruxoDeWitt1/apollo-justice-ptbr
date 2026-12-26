@@ -1,0 +1,7 @@
+0=20 de dezembro|Centro Espacial Cosmos - Entrada
+1=Diretor Cosmos! O senhor tem um minuto?!
+2=Urgk!
+3=Patinete Galáctico! A todo vapor!
+4=Diretor! [(Ele foi embora rodando...)
+5=A cara dele mudou na hora que viu você, papai!
+6=(É, bom, eu arrastei o nome dele na lama no julgamento de hoje cedo...)

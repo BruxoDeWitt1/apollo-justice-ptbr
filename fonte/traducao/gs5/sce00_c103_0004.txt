@@ -1,0 +1,11 @@
+0=Meritíssimo, o culpado acrescentou as duas linhas para enganar a todos!
+2=A mensagem original da detetive Armas era o número da maleta!
+3=Mas quem agrediu o Apollo alterou a mensagem!
+4=Se o senhor tiver razão, Chefe...
+5=...o que será que a detetive Armas queria dizer para a gente?
+6=(Boa pergunta... O que esse número REPRESENTA...?)
+9=Dessa Armas perdeu a vida na explosão do tribunal.
+10=A última mensagem dela só podia ter um propósito!
+11=N-Não!
+12=Nos dizer o nome [de quem causou a explosão]!
+13=E então? Não faça suspense, Sr. Wright! Diga quem ela tentou apontar!

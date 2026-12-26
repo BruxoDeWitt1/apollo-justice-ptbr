@@ -1,0 +1,10 @@
+0=Isto mostra o que realmente matou a vítima!
+2=Ele foi perfurado por um objeto com formato de adaga...
+3=Foram essas as suas exatas palavras, não foram?!
+4=Não vejo semelhança alguma com a prova apresentada.
+5=Ai... Agora que o senhor falou...
+6=Sua ignorância há de cortá-lo como uma faca, defesa.
+7=Algo com formato de adaga...
+8=É bom eu comparar de novo o formato da adaga com o resto das provas.
+9=Pois bem, que a defesa corte os disparates e dê uma resposta decente desta vez.
+10=O que realmente matou a vítima, se não foi a adaga?

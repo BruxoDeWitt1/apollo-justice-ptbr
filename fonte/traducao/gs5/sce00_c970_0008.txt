@@ -1,0 +1,13 @@
+0=Então dava para ver a contagem no timer da bomba, certo?
+12=Ah, não foi nada. [(Nada menos que incrível, isso sim!)
+13=(Muito bem, estou começando a entrar no ritmo. Eu consigo!)
+14=Impressionante, Sr. Wright. Vejo que o grande "Terror das Reviravoltas" voltou!
+15=Ah, isso me traz lembranças...! Aqueles, sim, eram dias lendários!
+16=Ah, como o senhor arrasava nos julgamentos, com acusações malucas e blefes!
+17=Hã... na verdade, não parece uma lenda muito lisonjeira, Meritíssimo...
+18=Testemunha! Como explica a contradição no seu depoimento?
+22=QUANDO O TIMER DESSE TIPO DE BOMBA É LIGADO, ELE EMITE UM BIPE.
+23=BIP... BIP... BIP... É O SOM DA CONTAGEM REGRESSIVA.
+26=Quê? Não é possível! [(Por que não estou surpreso...?)
+27=A promotoria acredita que é hora de ouvir a própria ré, Meritíssimo.
+28=Muito bem. Traga a ré ao banco das testemunhas.

@@ -1,0 +1,8 @@
+0=(Essa tensão enorme entre nós... Parece que retomamos de onde paramos.)
+1=É meu dever livrar o promotor Blackquill das falsas acusações e pôr fim a esta loucura.
+2=Mas também não pretendo perder a Srta. Cykes, uma advogada tão promissora!
+3=(Não tenho a menor dúvida de que a Athena é inocente...)
+4=(...mas também não acho que foi o promotor Blackquill.)
+9=(O verdadeiro culpado é um espião.)
+10=(Vai ser difícil convencer alguém disso, se nem eu acredito direito...)
+11=(...mas não há outro jeito de salvar a Athena e o Blackquill e expor o espião!)

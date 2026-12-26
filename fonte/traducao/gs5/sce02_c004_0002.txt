@@ -1,0 +1,10 @@
+1=Vocês de novo? Estão virando um belo incômodo.
+2=Se aquele [veterinário] não sair, talvez eu tenha que desistir e ir embora.
+3=Veterinário...? É o "[Dr. Siri]" de quem o Sr. Rimas falou?
+4=Correto. Ele gosta de se trancar naquela sala dos fundos e não sai.
+5=Mas acho que nem está lá hoje, então já estou quase indo para casa.
+6=(Ela parece saber bastante sobre o funcionamento deste aquário.)
+7=(E talvez algo sobre o incidente desta manhã também.)
+8=Sr. Wright! Não é hora de ficar aí parado, pensando com os seus botões!
+9=É hora de usar o poder das Psicotrapas e descobrir o segredo dela!
+10=É "Psicotravas", Athena. "Psicotravas".

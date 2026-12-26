@@ -1,0 +1,11 @@
+0=-- Sobre o Igor --
+1=Nunca conheci nenhuma personalidade chamada "Igor".
+2=O Remendo só ficou falando besteira porque entrou em pânico.
+3=A gente tá sempre consciente, então ia perceber se aparecesse alguém assim!
+4=Como ousa me tratar que nem um criminoso só com base em conjecturas?!
+5=(Uau. Como é que eu vou lidar com o depoimento de três personalidades...?)
+6=A menos que prove a existência do Igor aqui, está tudo acabado.
+7=É melhor criar coragem e atacar o depoimento deles de frente!
+8=T-Tá bom. Vou atacar!
+9=Só para de botar pressão em mim!
+10=(Tenho que arrancar alguma informação, qualquer coisa que faça o Igor aparecer!)

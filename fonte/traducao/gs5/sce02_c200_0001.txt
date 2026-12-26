@@ -1,0 +1,14 @@
+0=21 de julho|Aquário Vento em Popa - Piscina da Orca
+1=Ué? Não tem água na piscina.
+2=Orlaaa! Cadê vocêêê?
+3=...Fuiii...
+4=Dá para ouvi-la no fundo da piscina. Talvez tenha um pouco de água lá.
+5=Ela parece tão triste. Deve tá com saudade da Sasha.
+6=Cuidado aí! Não cheguem tão perto da beira!
+7=Não vão querer acabar como a vítima!
+8=Além disso, a polícia ainda está investigando. Nada de bisbilhotar!
+9=Detetive Brilhante...! Grrr!
+10=Algum problema, Srta. Advogada? Parece brava.
+11=Protesto contra a prisão da Srta. Buccaneri!
+12=Detetive, eu gostaria de fazer umas perguntas sobre o caso, se não se importa.
+13=À vontade!

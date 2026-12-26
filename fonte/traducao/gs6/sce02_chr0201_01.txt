@@ -1,0 +1,11 @@
+0=Notou alguma coisa por aqui?
+1=Não vi o prisioneiro foragido.
+2=Mas notei como o senhor corre devagar.
+3=(É só a altitude. Quando vejo, já estou sem fôlego!)
+4=A polícia disse que o foragido sumiu bem por aqui.
+5=Hmm, não há nenhum bom esconderijo aqui, então para onde ele foi?
+6=Vai ver se misturou à multidão.
+7=É bom tomar cuidado, Vossa Benevolência.
+8=Não precisa me dizer isso!
+9=Não sou criança, afinal!
+10=Tá, tá...

@@ -1,0 +1,3 @@
+0=Desculpe, detetive Celestini...
+1=Mas a polícia deixou passar algo importante na investigação.
+2=Hã?! D-Do que o senhor tá falando?!

@@ -1,0 +1,12 @@
+0=Prefeito Tenma, sua lembrança contradiz esta prova!
+1=Hrmm? Onde está essa contradição de que falais?
+2=(Ops, acho que errei essa.)
+3=O Sr. Justice, ruim de contradições, acaba de ganhar uma penalidade.
+4=Hora de comparar o depoimento com as provas de novo.
+5=A memória dele ainda parece bem confusa.
+6=É que, ao contrário dos dados, as lembranças são coisas vivas.
+7=Preconcepção, ilusão, sobreposição, repressão de memórias...
+8=Nossas lembranças estão ligadas intimamente à nossa psicologia e às emoções.
+9=Então essa contradição foi causada por alguma emoção?
+10=Acho que sim. Tem algum significado mais profundo aqui.
+11=Vamos apresentar uma prova. Quem sabe isso refresca a memória dele!

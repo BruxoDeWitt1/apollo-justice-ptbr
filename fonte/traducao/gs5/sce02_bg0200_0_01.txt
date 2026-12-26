@@ -1,0 +1,8 @@
+0=Certo, vamos repassar por que suspeitam da Orla, sim?
+2=(Não pediram autópsia oficial, mas dá para ver o ferimento na cabeça na foto.)
+3=(Só a vítima e a Orla estavam aqui, e não havia arma de nenhum tipo.)
+4=Acham que a Orla puxou a vítima para a piscina, de uns vinte metros...
+5=...e depois deu cabeçadas nela dentro da água.
+6=Mas a Orla nunca faria uma coisa dessas! Vocês dois acreditam em mim, né?!
+7=Acreditamos. Aceitamos o seu caso e vamos acreditar em você até o fim.
+8=Ótimo! Então tá resolvido. Vamos começar a investigação!

@@ -1,0 +1,16 @@
+0=(É melhor eu me apressar e examinar o caderno...)
+1=Não adianta nada se eu não olhar o que tem dentro. Tenho que abrir.
+2=Com licença, Ícaro... lá vou eu!
+4=Ah, é só a página que a Maya manchou toda.
+5=Mas acho que ela não vai ajudar muito agora. Vou continuar.
+6=Esta é a última página com alguma coisa escrita.
+7=Hmm... Tem algo nesta página que não me cheira bem...
+8=É melhor eu olhar mais de perto.
+9=Preciso olhar bem o caderno do Ícaro agora!
+10=Nada de especial na capa...
+11=Tem umas fórmulas matemáticas escritas aqui.
+12=Parece que ele tava calculando algo sobre distância e tempo...?
+13=Mas não tenho como saber se isto tem a ver com o caso...
+14=Esta página tá em branco.
+16=Arrancaram uma página.
+17=E parece que tinha alguma coisa escrita nela!

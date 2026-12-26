@@ -1,0 +1,7 @@
+0=Desculpe, mas vou tirar uma licença.
+1=Espera, como assim "licença"?!
+2=Pode pelo menos me dar um motivo?
+3=Só posso dizer...
+4=que é algo que preciso resolver sozinho.
+5=Ah, por quê, Apollo...?
+6=Por que você tá se afastando da gente?

@@ -1,0 +1,13 @@
+1=Talvez dê pra ver melhor lá dentro se a gente soltar estas tiras.
+2=Tem um ponto de interrogação na sola desta bota.
+3=O papai mandou fazer sob medida para as escavações dele.
+4=Ele tinha alma de aventureiro.
+5=Esta bota também tinha "sola" de aventureiro.
+6=Tem alguma coisa brilhando de leve dentro desta bota.
+7=Mas tá escuro demais pra ver o que é.
+8=Parece algum tipo de musgo brilhante.
+9=Pode ter vindo do lugar aonde o doutor foi ontem à noite.
+10=Deve ter entrado junto com um pouco daquela lama.
+11=Pode valer a pena investigar...
+12=...se ajudar a gente a descobrir onde o doutor escondeu o orbe.
+13=Musgo Brilhante anexado ao Processo.

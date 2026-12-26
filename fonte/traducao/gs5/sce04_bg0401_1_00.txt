@@ -1,0 +1,3 @@
+0=20 de dezembro|Centro Espacial Cosmos - Museu Espacial
+1=Uau... Está cheio de policiais.
+2=Pelo visto, agora não dá para investigar nada aqui. Vamos voltar mais tarde.

@@ -1,0 +1,5 @@
+1=O que é? O que vocês dois estão aprontando aí?
+2=Estamos descobrindo o que o senhor fazia quando a detetive Armas o achou.
+3=E a resposta está bem aqui, neste vídeo.
+4=Basta [compará-lo com a foto] tirada na investigação.
+5=Não seja ridículo! Se tivesse mesmo a resposta, já a teria apontado!

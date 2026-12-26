@@ -1,0 +1,17 @@
+0=23 de setembro|Tribunal Distrital - Sala de Audiências nº 6
+1=A sessão está reaberta.
+2=......Testemunha, queira se apresentar.
+4=Meu nome é Pierce Nichody.
+6=Vamos direto ao ponto, Sr. Nichody.
+7=Alguém arrancou uma página do caderno do Ícaro pra manipular as lembranças dele.
+8=E esse alguém foi você... não foi?
+9=......Correto. E o que tem isso?
+10=(Bom, essa foi fácil!)
+11=Então por que você fez isso?!
+12=Por que mexeu no caderno do Sr. Engrenelli?!
+13=Permita-me explicar.
+14=Dói-me fazer isto, mas direi a verdade.
+15=Dói...?
+16=...Correto.
+17=Pois meu depoimento irá contra a vontade do jovem mestre Ícaro.
+18=(Contra a vontade do Ícaro? Do que ele tá falando?)

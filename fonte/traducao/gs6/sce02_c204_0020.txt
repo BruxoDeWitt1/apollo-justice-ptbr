@@ -1,0 +1,8 @@
+0=...Bom, acho que já vi tudo por aqui.
+1=Sr. Wright! O senhor não podia ter entrado aqui antes da polícia!
+2=Desculpa, mas eu estava com pressa. Não fiz nada que não devia.
+3=Sua Benevolência pode confirmar.
+4=A culpa é sua por ser tão lerda. Espero mais rapidez e eficiência da polícia!
+5=Desculpa...
+6=E então, Cabeça Espetada? Já não viu o bastante?
+7=Acho que já é hora de voltar ao templo e repassar tudo o que descobri.

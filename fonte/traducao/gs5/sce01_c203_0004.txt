@@ -1,0 +1,9 @@
+0=Apollo! Vamos olhar as duas estátuas!
+1=Certo! Me ajude a virar as duas uma para a outra, como no biombo.
+2=Olhe!
+3=Apareceu uma fechadura!
+4=Agora a gente pode usar aquela chave!
+5=Certo, lá vai!
+6=...Funcionou!
+7=Hora de descobrir por que esta câmara é tão proibida!
+8=Que segredos será que ela guarda...?

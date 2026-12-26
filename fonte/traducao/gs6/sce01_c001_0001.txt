@@ -1,0 +1,14 @@
+1=Depressa, Apollo! Já vai começar! Quero ver qual é o próximo truque da Trucy!
+2=Você está bem elétrica hoje, hein... Que tal sentar e tentar relaxar?
+3=Opa! Olha! Tem uma repórter de TV ali!
+4=Com câmera de TV e tudo!
+5=É isso aí, gente!
+6=Athena, senta! Você está tapando a visão dos outros! Affe, parece que sou babá...
+7=Olá, pessoal! Estou falando direto do belíssimo Teatro Penrose...
+8=...onde "Trucy na Terra dos Gramarye" estreia para o público em apenas dois dias!
+9=Mas hoje eles tiveram a gentileza de nos deixar ver uma prévia!
+10=Não é emocionante?!
+11=Apollo! Será que eu apareci na TV agora?!
+12=Sei lá. Mas, se apareceu, com certeza envergonhou a agência inteira.
+13=E-Ei! Que história é essa?!
+14=Opa! Vai começar!

@@ -1,0 +1,14 @@
+1=(A Aura nos deixou aqui e avisou para não tocarmos em nada até ela voltar...)
+2=Por que será que está demorando tanto? Mas ainda não podemos investigar, né?
+3=Mesmo que pudéssemos, nesta bagunça não dá para saber como era há sete anos.
+4=Sr. Wright?
+5=Ai! É a sequestradora!
+6=Voltei ao meu normal. Vocês, porém, continuam sendo vigiados.
+7=Mas, mais importante... chegou um convidado importante.
+8=U-Um convidado?
+9=Edgeworth! O que faz aqui...?
+10=(Este é Miles Edgeworth. Somos amigos desde crianças.)
+11=(Nós nos enfrentamos várias vezes no tribunal, quando ele era promotor, mas agora...)
+12=Olá, promotor Edgeworth... Ah! Mas o senhor não é mais "promotor", é? Hum...
+13=Ele agora é [promotor-chefe]. Logo vai fazer um ano, certo?
+14=Um título não passa de um título. Não temos assuntos mais urgentes?

@@ -1,0 +1,17 @@
+0=Quando tentei|  entrar na sala...  |
+1=   ...o verdadeiro assassino   |||    atirou |      em mim!
+2=Eu me escondi    ||||   dos tiros...|
+3=|  ...mas, quando tentei |olhar de novo, ||ele tinha sumido |   no ar!
+4=Eu estava perto||     da porta do elevador...
+5= E, bem,||a porta da Plataforma 1...
+6=               ...e a porta da |Sala de Controle|| deviam estar |   fechadas para ele...
+7=    Depois que ele         |            sumiu,|||   eu entrei |na sala...|
+8=   ...mas foi aí que|||a detetive Armas|surgiu pela| porta do elevador!
+9=           E aí,    |||a detetive         |   atirou em mim!
+10=Ou seja, |          o assassino só || podia ter fugido para|       a plataforma, né?
+11=      Não tive escolha|    senão soltar|     a trava de segurança.
+12=    Temi que |      houvesse mais |    explosões...
+13=   ...então tive que |  soltar a |   plataforma.
+14= Com certeza, a única |      saída do assassino    ||    era pela|             Plataforma 1.
+15=Mas aquela área||   era um mar de fumaça...
+16=   Maldição!||  Para onde raios|     ele pode ter ido?!

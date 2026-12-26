@@ -1,0 +1,7 @@
+3=Cuidado, ou o buquê da desgraça vai te amaldiçoar.
+4=Ah, qual é, Maya. Até parece que eu vou acreditar numa lenda que você inventou agora.
+5=Arrá! Voltaram para ouvir mais sobre a minha câmera?
+6=D-Desculpa, mas agora eu tô muito ocupado mesmo.
+7=Oh. Que pena.
+8=Bem, se um dia quiserem falar de câmeras, venham me ver a qualquer hora.
+9=(Parece que nem a própria família dele quer ouvir...)

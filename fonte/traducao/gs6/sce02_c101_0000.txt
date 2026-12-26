@@ -1,0 +1,13 @@
+0=É a princesa Rayfa! Oh, como Sua|Benevolência está linda hoje também!
+1=Glória à Santa Mãe|por este dia abençoado!
+2=(Popular como sempre, pelo visto.)
+3=Fiquem tranquilos, bom povo de Khura'in. Derrotarei esta assassina e seu cúmplice.
+4=Hoje eles não escaparão em seu [Expresso da Liberdade]!
+5=Que alegria ter a sacerdotisa real de volta ao tribunal!
+6=Que a Santa Mãe nos conceda seu divino favor! Ur dihara Khura'in!
+9=(Ela parece bem satisfeita consigo mesma...)
+10=(Ainda mais para quem até ontem não sabia o que era um "Expresso da Liberdade".)
+11=Hm? Há algo grudado em meu rosto, Cabeça Espetada?
+12=N-Não, nada, Vossa Benevolência.
+13=Pois bem, Vossa Benevolência, a [Sessão Divinatória], por gentileza.
+14=Muito bem... Nayna, meu manto...

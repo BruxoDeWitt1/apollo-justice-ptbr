@@ -1,0 +1,9 @@
+0=(Hmm............ A detetive Armas deu dois tiros de advertência...)
+1=(Um acertou a tela holográfica, e o outro, o tanque de oxigênio...)
+2=(Será que isso esclarece mesmo tudo o que houve no local?)
+3=Não, Meritíssimo, não esclarece!
+4=Sim, acho que esclarece, Meritíssimo.
+5=(Pelo menos, acho que sim... Mas ainda tem alguma coisa me incomodando...)
+6=Hum, na verdade... posso mudar de ideia, Meritíssimo...?
+7=............Pode, mas só depois de se responsabilizar pela primeira escolha.
+8=(É melhor eu pensar melhor nisso...)

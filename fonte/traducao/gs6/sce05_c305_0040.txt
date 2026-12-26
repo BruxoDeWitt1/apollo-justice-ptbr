@@ -1,0 +1,15 @@
+0=Acho que não é aqui. É melhor tentar em outro lugar...
+1=Este buraco parece bom. Vou tentar encaixar o pingente aqui...
+2=Encaixou! Deve ser aqui mesmo! Agora tenho que achar onde pôr a chave...
+3=É uma hélice.
+4=Foi feita pra parecer os ponteiros de um relógio.
+5=Mas acho que não tem nada a ver com ativar o Guardião do Tempo.
+6=Este buraco no meio do pingente... Será que é aqui?!
+7=Funcionou! O Guardião do Tempo foi ativado!
+8=Agora só falta achar a prova de que o crime foi cometido durante a festa!
+9=O revestimento de fora é de metal.
+10=Eu é que não ia querer levar uma pancada com uma coisa dessas!
+11=Já ativei o Guardião do Tempo.
+12=Agora só preciso procurar a prova!
+13=(A-Acho que encontrei...!)
+14=(A prova definitiva de que o crime foi cometido durante a festa!)

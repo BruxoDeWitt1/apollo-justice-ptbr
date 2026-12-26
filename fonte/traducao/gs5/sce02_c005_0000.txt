@@ -1,0 +1,15 @@
+0=Na justiça nós confiamos! Então a Srta. De Pluma já contou o que viu?
+1=D-Detetive Brilhante! O senhor também já ouviu, então?
+2=Já, quando colhemos o depoimento dela.
+3=Como ouviram, infelizmente, só pode ter sido [morte acidental].
+4=Sim! E não se pode deixar uma criatura perigosa dessas ferir mais ninguém!
+5=M-Mas ela não é perigosa!
+6=Desculpem, mas a Promotoria disse que o caso não tem mérito para ir a julgamento.
+7=Se bem que um promotor demonstrou interesse pelo caso...
+8=Sério?! Então esse promotor pode dar uma olhada nos relatórios da investigação?
+9=Infelizmente, duvido que até ele aja sem provas de homicídio...
+10=Olhe, entendo como se sente, Sr. Advogado, mas não é melhor desistir deste?
+11=Nem pensar. Vamos reexaminar a cena do crime e reforçar o nosso caso.
+12=Bom, se essa é a sua versão da justiça, não vou impedir.
+13=Não vamos sossegar até provar que não foi "morte acidental", detetive!
+14=Vamos, Sr. Wright! Hora de examinar aquela cena do crime mais uma vez!

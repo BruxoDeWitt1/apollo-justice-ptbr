@@ -1,0 +1,14 @@
+0=(Eu diria que a prova de que o crime aconteceu no cantinho do café...)
+1=Obviamente, não tem nenhuma!
+2=Foi o que eu pensei.
+3=Então, se nada aponta de forma conclusiva pro cantinho do café...
+4=...a teoriazinha da defesa não dá em nada!
+5=Hmm... O Sr. Wright está certo, é claro.
+6=Urk! ...Hã...
+7=Não fica aí parado, Apollo!
+8=Se não fizer alguma coisa logo, a gente vai perder o orbe E aquele nojento junto!
+9=Tô pensando, tô pensando... Ah! [(Peraí...)
+10=(TEM uma prova de que o doutor foi morto no cantinho do café!)
+11=Então essa prova nunca existiu, pra começo de conversa, né?
+12=A prova existe, sim, e eu vou mostrar.
+13=V-Vai?

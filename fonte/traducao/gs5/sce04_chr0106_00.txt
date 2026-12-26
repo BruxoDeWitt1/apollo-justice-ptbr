@@ -1,0 +1,7 @@
+0=...Como pode se dizer advogado, se não protege nem a própria subordinada?
+2=Juro que vou conseguir a absolvição dela! Você vai ver!
+3=Sua mente deve ser tão densa quanto o cabelo em sua cabeça.
+4=Crê mesmo que será tão fácil?
+5=(Sei muito bem como vai ser difícil, muito obrigado!)
+7=............Então............ o que acha?
+9=(Pelo visto, não mereceu nem um "Hmph" de desprezo...)

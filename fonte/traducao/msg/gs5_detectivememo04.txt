@@ -1,0 +1,6 @@
+0=Assassinato de um Astronauta
+3=Argilo Terran
+5=- O atentado ao foguete foi|pouco antes do assassinato.|- O atentado ao tribunal foi|durante o julgamento.
+8=- Digitais da Athena no isqueiro|que o assassino deixou para trás.
+9=O Incidente UR-1
+14=- O réu foi acusado injustamente|há sete anos?|- O verdadeiro culpado também é|o assassino do caso atual?

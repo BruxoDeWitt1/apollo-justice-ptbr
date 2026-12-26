@@ -1,0 +1,7 @@
+0=Hmm... Não tô vendo nenhuma emoção que pareça fora do lugar.
+1=E você, Simon?
+2=Quantas vezes ainda vai vir correndo até mim?
+3=Não, é... Eu só tava querendo... uma segunda opinião!
+4=Tsc. Bem, dê outra boa olhada no fluxo das emoções.
+5=Não busque só contradições simples. Veja também a intensidade das emoções dele.
+6=Entendi... Valeu, Simon!

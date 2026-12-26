@@ -1,0 +1,17 @@
+0=Agora SIM, este é o Apollo que eu conheço!
+1=Bem-vindo de volta, Apollo!
+2=O julgamento vai recomeçar, mas parece que está tudo sob controle.
+3=Está.
+4=Preciso voltar à Promotoria.
+5=Mas por quê?
+6=Quero averiguar algumas coisas. A saber...
+7=...[os primeiros a chegar ao local] há sete anos, os [dados faciais do robô]...
+8=...e [o passado do detetive Brilhante].
+9=Parece ótimo, Edgeworth. Obrigado.
+10=Espero que me pague com uma vitória, Wright. Agora, com licença.
+11=Certo, vocês dois estão prontos?
+12=Pode apostar que sim!
+14=(É agora, a batalha final!)
+15=(O assassinato do amigo do Apollo, o atentado ao tribunal...)
+16=(...e o caso que deu início à era das trevas da lei, há sete anos...)
+17=(O destino nos chamou para levar hoje à justiça o responsável por tudo!)

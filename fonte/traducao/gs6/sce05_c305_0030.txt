@@ -1,0 +1,16 @@
+0=O símbolo do amor da noiva, necessário pra ativar o Guardião do Tempo, é...
+1=É só encaixar isto que dá pra ativar o Guardião do Tempo!
+2=Encaixar onde? Não parece caber em lugar nenhum...
+3=...O senhor acha que não?
+4=Nem se a gente meio que... enfiar à força?
+5=Sr. Wright, sabe o que vem agora, não sabe?
+6=Uma punição, Meritíssimo...?
+7=Que bom que entende. Isso nos poupará tempo.
+9=(Tá. É melhor olhar bem de novo o que eu tenho aqui...)
+14=O pingente da Srta. de Branco...
+15=...é o símbolo do amor da noiva que ativa o Guardião do Tempo!
+17=Quer dizer que pode dar a partida com o pingente da Srta. de Branco?
+18=...Acredito que sim, Meritíssimo!
+20=Muito bem. Tente agora, por favor, Sr. Wright.
+21=Tá, lá vou eu.
+22=(Mas, primeiro, tenho que descobrir onde o pingente encaixa...)

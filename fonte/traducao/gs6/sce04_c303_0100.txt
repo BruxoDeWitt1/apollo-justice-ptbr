@@ -1,0 +1,11 @@
+0=(Ela tem razão... Será que é importante saber de onde vinha a ligação?)
+8=(Não é importante. ...Peraí, o que eu tô pensando?)
+9=(Considerando o que aconteceu no bazar...)
+10=Na verdade, é muito importante!
+11=Se a pessoa do outro lado da linha tava no bazar...
+12=...então aquele estrondo pode não ter sido um tiro!
+13=M-M-Mas...!
+14=Não me ocorre mais nada por ali que faça um barulho desses.
+15=Vai, Apollo. Conta pra ela.
+16=Conta pra Rayfa de onde vinha aquele som de verdade.
+17=Pode deixar.

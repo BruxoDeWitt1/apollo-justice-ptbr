@@ -1,0 +1,17 @@
+0=...Ah, quase esqueci.
+1=Tenho uma coisa que pode te interessar.
+2=Peguei no caminho para cá. Será que tem a ver com o nosso caso?
+3=Uma edição especial sobre o nosso caso? Que rapidez.
+4=Edição especial é para isso, né? Dar o furo primeiro! ¡Rápido!
+5=Certo... Vejamos o que diz aqui... [(Qual é a do espanhol?)
+6=O Tenma Taro foi visto... o quê? Foi visto voando pelo céu?!
+7=É, alguém tirou essa foto por acaso perto do Vale das Nove Caudas.
+8=E a matéria diz que pode ter ligação com o nosso caso.
+9=Parece que a foto foi tirada logo depois do assassinato.
+10=Bom, havia penas pretas e pegadas estranhas na cena do crime.
+11=Não me espanta que o povo daqui ache que um yokai está envolvido.
+12=Peraí... Yokai, tipo um daqueles monstros japoneses?
+13=Mein Gott! Você não acha mesmo que foi um crime sobrenatural, acha?
+14=Ha ha ha, c-claro que não. [(Agora alemão? Por que não fala normal?)
+15=Jornal em Edição Especial anexado ao Processo.
+16=¡Ándale, Apollo! Vamos logo para essa cena do crime!

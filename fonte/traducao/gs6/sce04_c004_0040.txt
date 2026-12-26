@@ -1,0 +1,17 @@
+0=Parece que esta caixa usa uma trava de combinação com figuras.
+1=Teremos que alinhar as figuras de cada lado na sequência certa.
+2=Vamos ver... Tem o dragão lutando com o tigre, a borboleta com a mitamah...
+3=...E várias outras figuras também.
+4=Dhurke, eu tava pensando...
+5=Talvez a gente devesse checar as provas que já juntou.
+6=Acho que tem alguma coisa ali que pode ajudar a abrir.
+7=Você leu meu pensamento, filho.
+8=Acho que isto vai ajudar a abrir a caixa-enigma.
+9=Não vejo como isso ajudaria.
+10=Sério? [(Acho que não era isso.)
+11=Há um dragão e um tigre lutando, e uma borboleta khurainense com uma mitamah.
+12=Devemos ter algo relacionado a essas coisas, não?
+14=As anotações do Dr. Lógico falam da Canção da Cerimônia.
+15=Vai ver a letra e as figuras da caixa se correspondem de algum jeito.
+16=Acho que você está no caminho certo, filho.
+17=Tá, vamos tentar.

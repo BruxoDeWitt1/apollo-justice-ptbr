@@ -1,0 +1,8 @@
+0=.........Mãe!
+1=Cansei de deixar que tudo seja do seu jeito!
+2=.........Rayfa, você se rebelaria contra mim? Sua mãe e rainha?
+3=Embora eu tenha medo de ver a morte do meu pai...
+4=...devo enfrentar esse medo!
+5=Isso... foi o que o Cabeça de Chifre me ensinou aqui hoje.
+7=Eu sou a Sacerdotisa Real, Rayfa Padma Khura'in!
+8=E estou pronta para encarar a morte do meu pai!

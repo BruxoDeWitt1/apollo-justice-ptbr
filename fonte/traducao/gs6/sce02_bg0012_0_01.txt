@@ -1,0 +1,7 @@
+0=(Há coisas mais urgentes do que esta prova para conversarmos.)
+1=(Devo perguntar o máximo que puder à Maya enquanto a princesa Rayfa não está.)
+2=(Não há outro lugar em que eu precise estar agora.)
+6=Se você tocar esse sino aí, um guarda vem correndo.
+7=É mesmo? Vamos testar, então?
+9=Ah, mas eles ficaram uma fera da última vez em que toquei à toa.
+10=Podia ter me contado isso antes de eu tocar!

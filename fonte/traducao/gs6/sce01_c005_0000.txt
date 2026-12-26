@@ -1,0 +1,14 @@
+0=De todo modo, por ora é melhor cuidarmos desse contrato.
+1=A Trucy assinou no camarim dela, né?
+2=Então é melhor investigarmos um pouco mais por lá.
+3=Desculpa mesmo fazer vocês dois passarem por tudo isso...
+4=Não se preocupe, vamos esclarecer isso. Tem que haver algum engano.
+5=Se for preciso, estou disposta a tomar medidas drásticas!
+6=Com a minha mágica!
+7=...V-Você não está pensando em tirar "dinheiro mágico" daí, está?
+8=Não. Minha calcinha mágica é muito melhor em fazer sumir do que em fazer aparecer!
+9=(...S-Será que eu QUERO saber o que ela planeja fazer sumir?)
+10=Apollo! Temos que fazer alguma coisa, qualquer coisa, para resolver isso!
+11=Concordo. Para começar, vamos ver o camarim de novo.
+12=Tá. E finalmente temos que ver aquela [passagem do porão] também.
+13=O Abismo? Então vocês têm que passar pelos [bastidores]. Cuidado lá embaixo!

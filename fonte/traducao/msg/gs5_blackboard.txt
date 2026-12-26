@@ -1,0 +1,13 @@
+0=Atenção:|eu não estava|na escola!
+1=Sala de aula|26 de outubro
+2=Ponto principal:|a Juniper é a|assassina.|Sou inocente!
+3=O assassinato|ocorreu na|sala de arte!
+4=O corpo com|certeza seria|encontrado.
+5="Os fins justificam|os meios" é uma|pérola da|sabedoria jurídica!
+6=O broche da|Athena Cykes é|só de enfeite!
+7=A alegre e radiante|era das trevas da lei,|em que os fins|justificam os meios.
+8=Qual o problema|de um veredito|"inocente"?!
+9=Proibido animais|no tribunal!
+10=Eu disse: proibido|animais!
+11=Ninguém fala|além de mim!
+12=Todos reprovados,|menos eu!

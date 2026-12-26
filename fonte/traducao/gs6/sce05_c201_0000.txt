@@ -1,0 +1,12 @@
+0=22 de setembro|Parque Engrenelli - Doca de Atracação
+1=E aí, por onde a gente começa?
+2=Hmm.... Vejamos. Tem algum lugar que a gente ainda não examinou?
+3=A gente já investigou o salão de festas e a Mansão Engrenelli...
+4=...Já sei! A gente ainda não viu o mirante nem o porão de carga!
+5=Ei, é mesmo! Ainda faltam uns lugares bem importantes, né?!
+6=O mirante é a verdadeira cena do crime, né?
+7=E a lanterna com o corpo ficou guardada no porão.
+8=Acho que tem uma boa chance de achar pistas importantes nesses lugares.
+9=A gente sabe como chegar no porão?
+11=Acho que tava indicado no diagrama do dirigível, neste panfleto.
+12=Olha aqui!

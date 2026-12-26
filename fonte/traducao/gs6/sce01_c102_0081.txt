@@ -1,0 +1,10 @@
+0=Que truque incrível! De repente, a testemunha se dividiu em duas pessoas!
+1=Não é truque! E também não tem artifício!
+2=Nós somos simplesmente... gêmeas!
+3=O QUÊÊÊÊÊ?!
+4=Gêmeas?!
+5=Então é assim que o truque do teletransporte funciona...
+6=Desde a nossa estreia, eu tive que me esconder ou fingir que era a Bonny.
+7=Toda meiga, fofinha e boazinha... Vocês não fazem ideia do estresse!
+8=Mas agora não preciso mais me esconder!
+9=É isso aí! Acabou essa vida de andar às escondidas!

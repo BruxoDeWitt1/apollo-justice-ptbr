@@ -1,0 +1,15 @@
+2=(Quem diria que haveria um esconderijo rebelde nos fundos do Santuário Interno?)
+3=(Se bem que o santuário não é aberto ao público.)
+4=(Que lugar melhor para se esconder dos curiosos?)
+5=Ei, está faltando este olho.
+6=O que está fazendo? Não deve tocar nisso sem motivo!
+8=Mas esse formato... Hmm, será que...
+9=Isto talvez encaixe nesta cavidade.
+10=Cahrambohlka! O-O que está fazendo?!
+11=Seu... cabeça de bagre! Tire a mão daí neste instante!
+12=D-Desculpe! Só achei que isto podia encaixar ali.
+13=Você é cego?! Os formatos são totalmente diferentes!
+14=(É, foi um tiro no escuro.)
+15=(Mesmo assim, sinto que tenho algo que encaixaria ali.)
+16=Não me deixe flagrá-lo tocando na estátua à toa outra vez!
+17=T-Tá bom, já entendi...

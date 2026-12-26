@@ -1,0 +1,7 @@
+0=Então, terminamos? Receio que eu precise ir.
+1=Será que você podia só me contar...
+2=...um pouco mais sobre o Ícaro?
+3=Não há mais nada a contar.
+4=(Só com perguntas, não consigo arrancar nenhuma resposta de verdade dele.)
+5=(Mas TEM aquela prova sobre a qual eu ainda não sei muita coisa...)
+6=(Talvez ele possa me dizer algo sobre ela.)

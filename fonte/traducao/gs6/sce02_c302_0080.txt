@@ -1,0 +1,7 @@
+12=Nico, já achou alguma contradição?
+13=Hmm... Estou fazendo o possível, mas...
+14=Eu não notei nada de errado nas sensações que apareceram.
+15=Então é bom nos concentrarmos [no que a vítima viu] nos momentos finais.
+16=Rever as [Revelações atualizadas] também pode ajudar.
+17=A mudança do dia e da hora do crime pode ter criado uma contradição.
+18=Certo. Vamos rever a [visão da Sessão] e compará-la com as Revelações.

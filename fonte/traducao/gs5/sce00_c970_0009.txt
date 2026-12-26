@@ -1,0 +1,7 @@
+1=Eu... Eu não lembro direito... da hora em que a bomba explodiu...
+2=Eu... acho que deve ter sido... o choque...
+3=Hmph! Que desculpa conveniente!
+6=Mas isso é tão doloroso para a Junie!
+8=(Parece que a Athena captou algo com a audição apurada dela...)
+9=(E, desta vez, parece ser a dor na voz da Srta. Woods.)
+10=Srta. Woods, por favor, deponha sobre o momento em que a bomba explodiu.

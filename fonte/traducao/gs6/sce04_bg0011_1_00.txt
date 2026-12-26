@@ -1,0 +1,14 @@
+0=Apollo.
+1=Sei que aqui te traz lembranças, mas dá pra deixar pra depois? O tempo tá acabando!
+2=Você tem razão. A gente tem que achar a Srta. Fey antes que seja tarde.
+5=Parece que o Sr. Wright se hospedou lá o tempo todo que ficou aqui.
+6=Por que ele ia ficar num templo, e não num hotel?
+7=Ele diz que ajudou a economizar. Hotel por muito tempo pesa no bolso, sabe.
+8=Mas teve que dormir no chão com um monte de estranhos. E nem tinha chuveiro.
+9=Uau, é pior que albergue de mochileiro.
+10=(Tem mesmo um monte de templos por aqui.)
+11=(Aliás, quase todos os prédios daqui parecem ligados ao khurainismo.)
+12=(Dizem que esta é uma fonte sagrada, um caminho para as almas seguirem.)
+13=(O povo de Khura'in acredita que a fonte atrai as almas ao templo...)
+14=(...e que a verdade obtida no tribunal mais adiante as homenageia.)
+15=(Parece que julgamentos e ritos fúnebres são inseparáveis neste país.)

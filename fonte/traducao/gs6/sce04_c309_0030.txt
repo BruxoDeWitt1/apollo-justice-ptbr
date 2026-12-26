@@ -1,0 +1,7 @@
+0=O espírito da vítima nos abriu uma janela para seus momentos finais.
+1=Parece que a Sessão Divinatória foi um sucesso.
+3=(Então esses foram os momentos finais do meu pai...)
+4=O bebê que a gente viu devia ser você, Apollo.
+6=Agora decifrarei a experiência do falecido. Está pronto, Cabeça de Chifre?
+7=...Tô. Pode prosseguir.
+8=Muito bem. Estas são minhas interpretações dos fatos, extraídas da visão da Sessão.

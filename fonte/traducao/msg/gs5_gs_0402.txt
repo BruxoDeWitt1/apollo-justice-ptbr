@@ -1,0 +1,6 @@
+0=Calma lá! Eu me recuso a acreditar|que ela é a assassina!
+1=...Junie!
+2=Já decidi...
+3=Eu vou te defender!|Vou lutar com tudo o que tenho!
+4=Th-Thena...!
+5=Junie! É tão bom ouvir você|me chamar assim de novo.

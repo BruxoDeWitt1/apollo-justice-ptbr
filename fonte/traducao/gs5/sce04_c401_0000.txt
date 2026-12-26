@@ -1,0 +1,17 @@
+1=Meu nome não é "testemunha"! Meu nome é Ponca!
+2=Sim, eu sei. Mas, no banco das testemunhas, você é a "testemunha".
+3=Não sou, não! Eu sou a Ponca! Repita comigo! "Ponca"!
+4=Que robozinho mais inflexível!
+5=(Você é a última pessoa que pode chamar alguém de "inflexível"...)
+6=Ha ha! Lembra o meu netinho, que acabou de aprender o próprio nome. Que gracinha!
+7=Está bem, Ponca... Vou lhe fazer algumas perguntas.
+8=Perguntas? Tem perguntas? Oba! Quais são as perguntas?
+9=Quero saber se você estava no local do assassinato de Metis Cykes.
+10=Foi há sete anos, em 7 de outubro, por volta das 14h, no laboratório de robótica.
+11=Claro! Só um momento! Buscando dados............ Busca concluída!
+12=Sim, eu estava lá no laboratório de robótica!
+13=Parece que o depoimento deste robô é mesmo necessário ao caso.
+14=(Que ótimo! Eu SABIA que a Ponca tinha visto alguma coisa importante!)
+15=Um assassinato bem diante dos olhos desta pobre menininha! É imperdoável!
+16=(O juiz parece pronto para adotar a Ponca como mais uma netinha...)
+17=Então, pequena Ponca, acha que pode nos dar seu depoimento hoje...?

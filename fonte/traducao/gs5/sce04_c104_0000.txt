@@ -1,0 +1,13 @@
+1=Haaaaaaaaaaaaaaaangh... Meus advogados chegaram. Só pode ser notícia ruim.
+2=(Ei, não necessariamente!)
+3=Achamos uma nova testemunha.
+4=Uma pesquisadora viu o assassinato pela janela da sala enquanto fugia.
+5=Sério?! Então vão me soltar?
+6=Infelizmente... estava escuro, e ela não conseguiu identificar a pessoa.
+7=Haaaaaaaaaaaaaaangh... Eu devia saber... Os astros nunca se alinham para mim...
+8=Mas a gente também tem uma pista, Sr. Estrela!
+9=O assassino tinha um isqueiro com um emblema da Terra!
+10=Um isqueiro com um emblema da Terra? ............Ooooohhhh!
+11=O s-senhor lembrou de alguma coisa?
+12=Lembrei, sim! Mas só um pouquinho.
+13=Qualquer coisa já ajuda, então nos conte o que lembrou!

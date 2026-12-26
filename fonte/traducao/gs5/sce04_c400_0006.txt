@@ -1,0 +1,10 @@
+0=O que o promotor Blackquill levou do local do assassinato?
+1=Ele levou isto!
+2=...Receio nunca ter ouvido falar que isso foi levado do local do crime...
+3=............ [(Ele não caiu nessa!)
+4=Diga que tem algo mais substancial que isso, Wright!
+5=Bem, eu tenho algo mais substancial para ele: uma penalidade.
+6=(É melhor eu comparar as duas fotos de novo.)
+7=(Certo, nesta foto, vejo...)
+8=(...a mesa de operação, a katana, um carrinho... e as coisas em cima dele...)
+9=(Alguma dessas coisas está diferente na foto tirada depois do incidente?)

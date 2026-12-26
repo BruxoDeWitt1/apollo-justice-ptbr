@@ -1,0 +1,17 @@
+0=Bom, a gente já vai indo, mas obrigado por toda a ajuda, Pérola.
+1=De nada, Sr. Apollo. Cuide-se, por favor.
+2=O que acha de irmos procurar aquela caverna, filho?
+3=Sinto que o orbe pode enfim estar ao nosso alcance.
+4=Essa caça ao tesouro tá ficando séria.
+5=Hah hah hah. Faz o sangue ferver, não faz?!
+6=Bem, o que estamos esperando? Vamos!
+7=16 de maio|Monte Mitama - Entrada da Caverna
+8=Ufa, tô sem fôlego.
+9=Ah, vamos, isso não foi nada.
+10=E você é tão mais novo que eu.
+11=É que, hã... *arf* *arf* ...não costumo fazer tanto exercício... *cof* *cof*
+12=Precisa descansar?
+13=N-Não, tô bem. *arf* *arf*
+14=Dhurke! Olha! Tem musgo de Mitama crescendo naquela caverna ali.
+15=Deve ser aqui que o doutor esteve ontem à noite.
+16=Vamos dar uma olhada lá dentro.

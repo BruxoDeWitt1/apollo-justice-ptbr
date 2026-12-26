@@ -1,0 +1,11 @@
+2=Nada de novo aqui.
+3=Vamos olhar em outro lugar.
+4=A mala do Ehleh...
+5=Vai ver o passaporte dele tá aí dentro.
+6=Annggh! Não dá. Tá bem trancada.
+7=A gente devia ter pedido a chave pra ele.
+8=O que é isto? Um helicóptero de brinquedo?
+9=Você não sabe de nada, Apollo? É um drone! Tão na moda agora.
+10=Aposto que é do filho do doutor.
+11=Precisamos perguntar a ele onde está o orbe.
+12=É, mas atrair pra fora alguém que vive trancado no quarto não vai ser fácil.

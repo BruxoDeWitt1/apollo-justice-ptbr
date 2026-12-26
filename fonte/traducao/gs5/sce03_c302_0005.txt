@@ -1,0 +1,9 @@
+0=(Além da Junie, a única outra pessoa sem álibi durante a simulação é...!)
+1=Esta é a única outra pessoa sem álibi durante a simulação!
+2=O-O quêêê?!
+3=Chocante, não é, Meritíssimo?
+4=Sim, chocantemente fora do reino do possível!
+5=Aiiii! [(Não é hora de cometer erros!)
+6=(O último depoimento do Heitor é verdade. Se eu partir disso...!)
+7=O lugar da galeria tava vazio. Isso É verdade, não é, Sr. Matto?
+8=Isso mesmo. Quantas vezes mais vou ter que dizer?!

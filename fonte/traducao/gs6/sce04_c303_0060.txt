@@ -1,0 +1,16 @@
+0=Apollo, a gente não tem nada que possa revelar o dono da voz misteriosa?
+1=...Sabe que eu acho que tem?
+2=Uma coisa que tava com o Inga enquanto ele esperava o Dhurke.
+3=Com ela, talvez dê pra descobrir de quem era a voz.
+4=Acho que, com isto, dá pra identificar a voz de homem que o ministro ouviu.
+5=Hmm...?
+6=Tem certeza de que isso vai ajudar mesmo?
+7=Tenho! Tão certo quanto o sol nascer no leste!
+8=...Q-Quanta confiança.
+9=No entanto, não vejo ligação alguma.
+10=Ao contrário do sol, parece que a defesa não conseguiu brilhar.
+11=Ngah...! [(Acho que essa saiu meio no escuro.)
+12=(Mas sei que tem alguma coisa que ajude a identificar a voz.)
+20=E-Essa é... do meu pai...
+21=Sei que deve ser difícil pra você, mas pode olhar esta foto, por favor?
+22=Tem uma coisa aqui que pode mostrar de quem era a voz.

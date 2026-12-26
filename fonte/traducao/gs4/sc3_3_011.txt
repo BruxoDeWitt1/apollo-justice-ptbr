@@ -1,0 +1,6 @@
+0=...Bem-vindo ao tribunal.
+1=Sete anos^...^ que levam^ a um só veredito.
+2=Um veredito que você deve decidir.
+3=A ré,/ Vera Falsetti, é[1] inocente[0]...^ ou [1]culpada[0]?
+4=As portas do tribunal estão se abrindo... o julgamento espera.
+5=Está pronto para começar?

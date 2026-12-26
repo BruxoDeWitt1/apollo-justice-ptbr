@@ -1,0 +1,15 @@
+0=O assassino não poderia ter cravado a adaga na vítima depois que a laje caiu.
+1=Mas e se a arma do crime não fosse a que pensávamos?
+2=Bem, HAVIA outras armas no esconderijo rebelde.
+3=Mas a entrada do esconderijo fica bem ao lado da laje.
+4=Não há espaço entre as duas para usar qualquer das armas de lá.
+5=É... Não tem muito espaço perto da entrada, né...
+6=(Então qual foi a verdadeira arma do crime? É bom eu pensar em algo!)
+7=Se a arma do crime não foi a adaga...
+8=...então ela foi cravada na vítima depois que ele já tava morto.
+9=Aí teriam sido pelo menos duas facadas, mas a autópsia não fala disso.
+10=Então ele foi perfurado no mesmo ponto por [algo com o formato da adaga].
+11=A defesa pretende dar uma explicação ainda neste século?
+12=(Espera, não havia algo parecido com uma adaga perto da cena do crime?)
+13=(...Algo com um formato parecido com o da Adaga do Av'guerra?)
+14=Apresente sua prova agora, Sr. Wright.

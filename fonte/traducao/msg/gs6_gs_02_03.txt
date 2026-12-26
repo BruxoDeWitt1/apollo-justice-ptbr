@@ -1,0 +1,6 @@
+0=|Ó inquieta alma errante dos mortos...
+1=|Promotor Sahdmadhi.
+2=|Desculpe incomodar, mas...
+3=Achei melhor avisar...|o advogado principal já foi escolhido.
+4=|É... Apollo Justice.
+5=|Apollo... Justice.

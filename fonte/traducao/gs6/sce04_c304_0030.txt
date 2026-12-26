@@ -1,0 +1,13 @@
+1=A testemunha nega ter canalizado espíritos. Continuar a inquirição é inútil.
+2=Parece que sua ficçãozinha foi totalmente desmascarada.
+3=...Você devia ouvir ela, Apollo.
+4=Nem sei por que você desconfiou de mim, pra começo de conversa.
+5=Tipo, você não tem nenhuma prova de que canalizei o ministro Inga, tem?
+6=Ah, hã... [(Prova, é?)
+7=Nem adianta pensar nisso, na verdade.
+8=Não uso nada de especial pra canalizar, então não ia sobrar nenhum vestígio.
+9=É verdade...
+10=Igual a quando canalizou o sumo sacerdote: a Maya só precisa do próprio corpo.
+11=Se a defesa não tem provas a oferecer, terei de encerrar esta acareação.
+12=(E agora? Mesmo que ela não use nada de especial pra canalizar...)
+13=(...ALGUMA coisa devia ser necessária pra completar a farsa.)

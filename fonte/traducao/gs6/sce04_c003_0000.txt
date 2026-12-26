@@ -1,0 +1,17 @@
+1=Argh.
+2=Parece que tem alguém me olhando, e isso me dá arrepios.
+3=Ah, são só os cartazes de campanha do Pol Ítico.
+4=Quando foi que ele colou isto?
+5=(Deixa pra lá. Tenho coisa mais importante pra prestar atenção.)
+6=Que tempo maravilhoso! Levanta mesmo o astral.
+7=Já sei! Depois da nossa caça ao tesouro, que tal irmos caçar, filho?
+8=Caçar? A gente fazia muito isso antes... né?
+9=Olhe só aquela montanha. Aposto que tem uns javalis bem bravos lá em cima!
+10=Acho que... eu passo... mas obrigado.
+11=Ah, então nada de caçada.
+12=Hã, bem... Acho que o ensopado de javali vai ter que esperar, então.
+13=.........Hm?
+14=Apollo, tem algo diferente da última vez que estivemos aqui.
+15=Hã... Você diz os cartazes?
+16=Não, não são eles.
+17=(Do que ele tá falando...? Acho que vou dar uma olhada em volta.)

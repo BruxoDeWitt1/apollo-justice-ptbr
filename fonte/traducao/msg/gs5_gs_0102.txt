@@ -1,0 +1,3 @@
+0=Cadê você, Apollo?!|O julgamento acabou por hoooje!
+1=Vai, eu sei que você tá...?
+2=N-Não...

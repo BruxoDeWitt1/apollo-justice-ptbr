@@ -1,0 +1,7 @@
+0=27 de abril|Teatro Penrose - Porão do Palco
+1=Como é escuro e empoeirado aqui embaixo.
+2="O Abismo", o submundo mágico. E olha! Eis um habitante do Abismo!
+3=Uma fera terrível, de presas longas e afiadas, pronta para devorar almas incautas...!
+4=Hã? Do que você...? Ah, você quer dizer aquele ratinho ali?
+5=Não. Quero dizer aquela "fera terrível" ali!
+6=Já vi que você não gosta de roedores.

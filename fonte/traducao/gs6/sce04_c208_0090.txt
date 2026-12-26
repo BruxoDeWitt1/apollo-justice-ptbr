@@ -1,0 +1,11 @@
+1=...Ah, vocês voltaram.
+2=Obrigada por tomar conta do lugar, promotor-chefe Edgeworth.
+3=Desculpa a demora. Tomara que não tenha ficado muito entediado.
+4=...Vi "Justiceira Emplumada: Guerreira do Novo Reino Crepuscular" enquanto esperava.
+5=E o meu veredito é... um ultraje! Principalmente a música de abertura.
+6=Pior: o povo daqui acha que é uma série original de Khura'in. Dá para acreditar?!
+7=Já conversei longamente sobre isso com o Sr. Reb'eldi, e ele...
+8=(Não sei bem do que ele tá falando, mas pelo menos não parece ter ficado entediado.)
+9=Voltando ao que importa de verdade...
+10=Já juntamos praticamente toda informação e prova possível sobre este caso.
+11=Acho que é hora de repassar tudo o que descobrimos até agora.

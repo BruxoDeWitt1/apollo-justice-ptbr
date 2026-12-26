@@ -1,0 +1,13 @@
+0=São tempos... sombrios...|em que a lei foi reduzida a escombros.
+1=E cabe a nós devolver a ela|sua antiga glória.
+2=É... Sei o que você quer dizer.
+3=Parece que o seu alvo finalmente|resolveu agir.
+4=Não se preocupe.|Tenho uma parceira nova e de confiança.
+5=Pronto!
+6=Vamos?
+7=Claro! Vamos nessa!
+8=Ela está com a gente há meio ano...|Nem dá para acreditar.
+9=Enfim... o poder dela será a nossa maior arma.
+10=Você está bem, senhorita?
+11=Estou... Foi por este motivo que eu voltei.
+12=Hora de pôr um fim nisso.

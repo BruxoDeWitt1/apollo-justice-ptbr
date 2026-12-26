@@ -1,0 +1,14 @@
+0=Srta. Woods, sei que este julgamento tem sido muito difícil para você.
+1=Mas já pode relaxar. Você é, sem a menor dúvida, inocente.
+2=Sr. Wright! Que afirmação absurda é essa agora?!
+3=A minha "afirmação absurda" é simples: os dois bichos de pelúcia foram confundidos.
+4=O rabo em que acharam as digitais da ré não era do Fraudefante.
+5=Era do companheiro dela na galeria, o Rinocentado!
+6=Quê?! Que disparate é esse?!
+7=Admito que ambos são bichos de pelúcia, mas são personagens bem diferentes!
+8=Um elefante e um rinoceronte. Tão distintos quanto um advogado e um promotor!
+9=Mas eles são mesmo tão diferentes?
+10=Tanto advogados quanto promotores buscam proteger a paz por meio da lei.
+11=Até elefantes e rinocerontes têm coisas em comum.
+12=Os dois são cinza, por exemplo!
+13=Enfim, só preciso deste pôster para provar o que digo.

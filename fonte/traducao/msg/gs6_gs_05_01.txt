@@ -1,0 +1,15 @@
+0=|Hihihihihahaha!
+1=|Aaah!
+2=|Por que eu?!
+3=|Mwahahahaha! É hora da revolução!
+4=|Não! Me solte!
+5=|Já chega!
+6=|Quem está aí?!
+7=Sou eu, a Justiceira Emplumada:|Guerreira do Novo Reino Crepuscular!
+8=Bom povo de Khura'in, não podemos|deixar que as coisas continuem assim.
+9=A Lei da Cumplicidade da Defesa só fez|produzir incontáveis vítimas de
+10=|condenações injustas.
+11=A hora de agir é agora. Pois nós, os Dragões|Rebeldes, obtivemos a arma definitiva:
+12=|o Orbe da Fundadora!
+13=E, ao regime de Ga'ran: não se|enganem. Eu mesmo vou destroná-los!
+14=Um dragão nunca se rende. Nem descansa|até concluir a sua revolução.

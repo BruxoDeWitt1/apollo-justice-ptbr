@@ -1,0 +1,8 @@
+0=Nove-Caudas ao|Resgate!
+1=O Incrível Nove-Caudas impediu|o Vale das Nove Caudas de virar|uma cidade-fantasma! A vila agora|é um destino turístico e tanto|graças à febre dos yokais!
+2=Aparição de Tenma Taro (Resumo)
+3=Após sair do local e ligar para a|polícia, ela cruzou com ele numa curva|do corredor, a caminho do vestíbulo.|Ele levava uma espécie de cajado que|tilintava. Ela não pôde pedir socorro|porque não havia mais ninguém ali.
+4=Sobre a Estátua
+5=A estátua tem vestígios de sangue|do réu, Damião Tenma. Ao que tudo|indica, foi embrulhada num pano|grande, também com sangue do réu.|Nenhuma digital pôde ser tirada|do pano.
+7=- Não olhe para Tenma Taro.|- Não conte a ninguém se o vir.|- Ignorar as superstições vai lhe custar|  a alma. Só há um jeito de salvá-la:|  partir imediatamente|  da vila.|-- Libertá-lo trará a ruína à vila. --
+9=Se dá valor à vida de quem ama,|fundirá o Vale das Nove Caudas|com a Cidade Tenma.||Não conte a ninguém sobre esta|ameaça. Se contar, considere|morta a pessoa amada.|

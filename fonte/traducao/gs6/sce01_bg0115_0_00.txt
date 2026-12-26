@@ -1,0 +1,3 @@
+0=Esses adesivos idiotas estão por toda parte!
+1=Ora, olha só! Esqueci de colar adesivo numa coisa!
+2=Ei! Não cola em mim!

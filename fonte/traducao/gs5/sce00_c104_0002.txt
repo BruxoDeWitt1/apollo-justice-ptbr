@@ -1,0 +1,16 @@
+0=-- Depois da Explosão --
+1=ADMITO QUE FUI O PRIMEIRO NO LOCAL DEPOIS DA EXPLOSÃO.
+2=MAS NÃO HAVIA NENHUMA ESCRITA DE SANGUE LÁ NAQUELE MOMENTO.
+3=ENFIM, É IMPOSSÍVEL QUE A DETETIVE ARMAS A TENHA ESCRITO.
+4=ELA BATEU A CABEÇA NO ENTULHO E MORREU PERTO DA ENTRADA DO TRIBUNAL.
+5=ELA ESTAVA LONGE DEMAIS DE ONDE ACHARAM A MENSAGEM DE SANGUE.
+6=Então diz que o corpo da vítima não estava nem perto da escrita?
+7=EXATO. É CLARO COMO O DIA QUE ELA NÃO PODE TER ESCRITO AQUILO.
+8=É verdade que o corpo foi achado perto da entrada do tribunal.
+9=Por favor, olhem esta foto da cena do crime.
+10=Como podem ver, há sangue no entulho perto do corpo da vítima.
+11=Ela deve ter morrido depois de bater a cabeça ali.
+12=Foto da Explosão do Tribunal anexada ao Processo.
+13=Hmm... Entendo.
+14=Muito bem, Sr. Wright. Pode acarear a testemunha.
+15=SERÁ QUE CONSEGUE DESMONTAR O MEU DEPOIMENTO INFALÍVEL?

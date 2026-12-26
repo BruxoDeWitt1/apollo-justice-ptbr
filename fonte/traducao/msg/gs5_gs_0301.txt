@@ -1,0 +1,5 @@
+0=Capitã Orla! Chegou bem na hora!
+1=♪ Ó, somos piratas,|amamos navegar os sete mares. ♪
+2=♪ Um bando de patifes,|tão livres quanto os ares. ♪
+3=♪ Cruzamos tormentas e ondas,|pois você vai ver ♪
+4=♪ Tesouros e aventuras|estão a me querer! ♪

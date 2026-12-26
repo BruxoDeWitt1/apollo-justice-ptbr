@@ -1,0 +1,4 @@
+0=...Bom, isso muda tudo.
+1=Vamos rever os detalhes da Revelação da Rayfa.
+2=...Tá!
+3=(Acho que já peguei o jeito. Hora de achar outra contradição!)

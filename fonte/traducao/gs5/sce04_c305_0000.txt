@@ -1,0 +1,15 @@
+1=(Poucas horas atrás, ela estava bem ao meu lado...)
+2=(...mas parece que faz séculos que não a vejo...)
+3=Ah! Sr. Wright!
+4=E a Perolinha também!
+5=Eu sabia que o senhor vinha. Afinal, o primeiro passo é falar com o réu.
+6=E também porque você é minha amiga, e eu estava preocupado.
+7=He he. Valeu, Chefe.
+8=E não sou o único preocupado.
+9=Sério? Quem mais?
+10=Vi a Srta. Woods hoje. Estava tão aflita que veio me procurar.
+11=Ela me contou que você morava no Centro Espacial Cosmos.
+12=Por isso você sabia tanto sobre o lugar!
+13=Ah... Então o senhor já sabe, né? D-Desculpa não ter contado.
+14=Tudo bem. Mas... há outras coisas que eu queria perguntar.
+15=Claro, pode perguntar o que quiser. Prometo não guardar mais segredo do senhor!

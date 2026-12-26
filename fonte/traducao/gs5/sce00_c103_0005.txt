@@ -1,0 +1,13 @@
+0=O culpado que a vítima tentou identificar é ninguém menos que...
+1=...Esta pessoa...?
+2=............E como chegou a essa conclusão?
+3=Preciso mesmo explicar? Acho que a resposta é óbvia...
+4=Lá vai ele de novo com a famosa tática do "chute".
+5=Meritíssimo, o Sr. Wright merece uma penalidade por fazer o tribunal perder tempo.
+6=Sr. Wright, peço que não use palpites para atribuir um crime a alguém.
+7=Senão, o meu "palpite" é que o senhor ganhará uma penalidade.
+8=...Droga! [(Pelo visto, chutei errado...)
+9=Heh heh heh. Meu irmão Euclides me alertou muitas vezes sobre o senhor.
+10="Cuidado com o advogado duvidoso de azul e os chutes dele", dizia.
+11=(Bom, isso não foi nada gentil.)
+12=D-Deixe-me tentar de novo, por favor, Meritíssimo!

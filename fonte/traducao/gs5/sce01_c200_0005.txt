@@ -1,0 +1,16 @@
+0=18 de abril|Agência Wright
+1=Acho que eu vou... reler uns casos antigos...
+2=E eu vou... pesquisar sobre exorcismos...
+3=Ei, o que vocês têm?
+4=Parecem desanimados.
+5=Como eu explico? É como se a gente estivesse à beira do abismo, sem saída.
+6=Ou seja, o de sempre, né?
+7=É, acho que sim.
+8=Só que, desta vez, parece que estamos amarrados e amordaçados também.
+9=Não esquece de vendados e com os ouvidos tapados...
+10=Uh, e com monstros em cada esquina, né? Parece difícil...
+11=Oi, Apollo. Ah, a Athena também está aqui.
+12=Sr. Wright.
+13=Como anda a investigação, Apollo, Athena?
+14=Dá para dizer que a coisa ficou mais feia do que antes.
+15=É mesmo? O que aconteceu?

@@ -1,0 +1,17 @@
+0=E que "prova decisiva" é essa?! Não esconde da gente, detetive Brilhante!
+1=Sinto muito, mas não posso passar informações confidenciais à defesa.
+2=Ainda mais [a gravação do momento em que a orca atacou a vítima]!
+3=Sim, eu mesmo vou cuidar desta belezinha! Ela nunca sairá do meu lado!
+4=Com licença, detetive. Telefone para o senhor.
+5=Já vou! Desculpem, pessoal, sabem como é!
+6=Bom, ele não disse que ELE não sairia do lado DELA... Agora, vamos espiar!
+8=Isto é para ser [o momento em que a Orla atacou a vítima]...?
+9=Vídeo de Segurança anexado ao Processo.
+10=Esse pedacinho de gravação não prova nada!
+11=Concordo. Eu acredito na Orla e na Sasha. Vamos continuar a investigação.
+12=Boa ideia! ...Hã?
+13=Tem um adesivo na câmera: "[Devolver à Taverna do Perigo]".
+14=Será que alguém de lá cuida das câmeras? Vamos conferir depois.
+15=Desculpem a demora. O promotor Blackquill ligou para me lembrar de alimentar o Taka.
+16=Onde estávamos...? Ah, sim! Mais alguma pergunta para mim?
+17=Não, é só isso. Obrigado. [(Por vazar toda a sua informação!)

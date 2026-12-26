@@ -1,0 +1,17 @@
+0=I-I-Isso não tá indo longe demais?!
+1=Por que a Guarda Real de Ga'ran--?!
+2=Heh heh heh. Estavam de prontidão contra um ataque de terroristas tolos e otimistas.
+3=Agora, se continuarem a se opor a mim, a própria encarnação da lei...
+4=...então, por minha autoridade real, serão todos executados!
+5=Haaaa ha ha ha ha ha ha!
+6=Ah, fala sério! Isso é loucura até pra senhora!
+7=A s-senhora não vai se safar de uma coisa dessas!
+8=Isto é um tribunal! Não dá pra mandar executar a gente sem o devido processo!
+9=Olha, Apollo! A verdade e o devido processo são importantes, claro...
+10=...mas a sua vida também é! Então pensa antes de falar de novo!
+12=P-Por favor, Apollo... Não piore ainda mais as coisas...
+13=Não posso perder você também para o Reino Crepuscular...
+14=(Argh! O que é que eu faço?!)
+15=(Como ganhar de uma adversária que reescreve a lei quando bem entende?!)
+16=(Como é que eu vou levar ela à justiça?!)
+17=(É assim mesmo... que tudo acaba...?)

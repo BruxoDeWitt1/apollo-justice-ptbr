@@ -1,0 +1,10 @@
+0=25 de outubro|Academia Jurídica Têmis - Auditório, 3º Andar
+1=Olha ela ali! Robin! Ei, Robin!
+2=Ah, Athena, Apollo!
+3=O que está vendo aí?
+4=Heh heh... Ah, por acaso é um vídeo da simulação de julgamento.
+5=Tive que coagir alguém para conseguir, mas os fins justificam os meios, né?
+6=(De novo. O Prof. Meyos tem mesmo muita influência por aqui.)
+7=Querem descobrir comigo a verdadeira ligação entre o crime e a simulação?
+8=Ótimo, mas a gente pode te fazer umas perguntas antes?
+9=Eh heh heh. Claro, conto tudo o que vocês Q-U-I-S-E-R-E-M.

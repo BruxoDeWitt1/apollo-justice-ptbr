@@ -1,0 +1,7 @@
+0=Tem certeza de que tudo bem|ele ficar, chefe?
+1=Aham. Eu sempre soube que ele|deixaria o ninho um dia.
+2=|Ah, acho que estão chegando!
+3=|Só mais um pouco... Peguei! ...Hã?
+4=|Uaaaah!
+5=|Ai...
+6=|Vamos lá dar uma olhada, AJ!

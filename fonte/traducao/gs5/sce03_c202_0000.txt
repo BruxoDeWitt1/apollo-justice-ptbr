@@ -1,0 +1,16 @@
+0=25 de outubro|Academia Jurídica Têmis - Área de Manutenção
+1=...Miriam, se ficar por aqui, vai acabar no caminhão do lixo.
+2=Sou só uma caixa vazia. E é isso que se faz com elas: joga-se fora.
+3=Ei, você trocou de caixa? Gostei do visual novo.
+4=Que importa agora?! Fui um fracasso completo no tribunal hoje!
+5=Meu trabalho, meu orgulho, meus sonhos, tudo pelo que batalhei... Acabou!
+12=Pensando bem, chamá-la de repórter fracassada talvez tenha sido demais.
+13=Nngh...
+14=Sss, sss, sss! Sss, sss, sss, sss, sss, sss!
+15=Briguem comigo! Desprezem-me! Guardem-me onde eu nunca mais veja a luz!
+16=Fui jogada fora, para virar um monte de papel machê encharcado!
+17=(Me sinto meio culpada por isso, mas...)
+18=Essa é a chance de arrancar informação enquanto ela está vulnerável!
+19=Aposto que é isso que você acabou de pensar.
+20=Que tipo de pessoa você acha que eu sou?
+21=(Ele leu a minha mente...)

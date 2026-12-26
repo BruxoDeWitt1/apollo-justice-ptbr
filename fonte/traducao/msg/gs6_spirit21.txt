@@ -1,0 +1,10 @@
+0=A vítima oferecia suas orações...
+1=Era a noite do rito. Embora esteja escuro,|via-se o desenho no chão da praça.
+2=Então, havia alguém ali... e o tema da|"Justiceira Emplumada" encheu o ar...
+3=A acusada segurou a vítima indefesa|e cravou a faca em seu pescoço.
+4=A lâmina acertou em cheio e, naquele|instante, ele partiu deste mundo...
+5=Era a tarde da véspera do rito. Embora esteja|escuro, via-se o desenho no chão da praça.
+6=A vítima estava de pé, com as mãos na|laje de pedra do esconderijo.
+7=Era a tarde da véspera do rito.
+8=A acusada cravou a faca no pescoço|da vítima indefesa.
+9=A acusada cravou a faca no pescoço|da vítima indefesa.

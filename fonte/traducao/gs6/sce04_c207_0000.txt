@@ -1,0 +1,7 @@
+1=Olá, filho. Veio ver o seu velho de novo?
+2=Oi, Dhurke. Acho que o interrogatório acabou, né?
+3=Sim... Era de se esperar que o Nahyuta aliviasse para o velho dele, mas não.
+4=Ele pegou pesado comigo. Parecem ansiosos para recuperar o Orbe da Fundadora.
+5=Quando me recusei a dizer onde estava, ele confiscou o pouco que me restava.
+6=(...Peraí, o Dhurke tá sem o broche de advogado.)
+7=(Tiraram até ISSO dele? *suspiro*)

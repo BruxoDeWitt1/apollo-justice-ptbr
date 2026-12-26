@@ -1,0 +1,11 @@
+0=Seu j-j-jantar está pronto, Vossa Malevolência!
+1=Ah, uma oferenda ao Rei Demônio. Podeis deixá-la ali.
+2=A equipe da cozinha pôs o coração e a alma no preparo.
+3=Pôs, foi? Almas são das minhas favoritas. Mas, da próxima, dispensai o coração!
+4=Crá crá-crá-crá!
+5=S-Sim, Vossa Malevolência! Vou me lembrar disso!
+6=(Até quando ele pretende manter essa farsa de yokai?)
+7=Bom, já falamos com o Sr. Furtado e o prefeito Tenma, então...
+8=Por que não vamos ver o Florent L'Beleza? Agora que sabemos a verdade...
+9=...ele não vai mais poder dizer que o Tenma Taro era a Azarina ou o prefeito!
+10=Mas a questão é: como a gente vai fazer ele admitir que foi ele?

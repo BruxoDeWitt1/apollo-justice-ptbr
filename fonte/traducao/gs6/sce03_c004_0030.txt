@@ -1,0 +1,6 @@
+0=(Tem uma emoção que não combina com o que o Ventino fez e falou.)
+1=(Por que será que ele sentiu essa emoção logo nessa hora?)
+2=Se notou alguma coisa, ande logo e aponte.
+3=Eu sei! Só tô tentando ser cuidadosa, só isso!
+5=Para mim, pareceu que você só estava sendo medrosa.
+6=Não tava, não! Fica só vendo eu localizar essa emoção dele!

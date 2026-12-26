@@ -1,0 +1,14 @@
+0=-- A Alergia da Ráfaga a Trigo-Sarraceno --
+1=Se eu encosto só um tiquinho em trigo-sarraceno, tenho uma reação alérgica.
+2=E, com tanta farinha de soba no ar, aquela sala podia me matar de verdade!
+3=Olha a minha mão! Só de encostar no corpo do Shisho, ficou esse estrago todo.
+4=Devia ter caldo de soba na roupa dele.
+5=Então eu nunca ia conseguir cometer aquele assassinato no camarim!
+6=Ainda não acredito. Ninguém me contou que ela tinha alergia a soba...
+7=Você sabia, Simon?
+8=Hmpf. Tenho cara de quem sabia?
+9="Proteger a privacidade da testemunha", pois sim! Que truque sujo!
+10=E-E agora, o que a gente faz...?
+11=Só HÁ uma coisa a fazer.
+12=Humilhe o promotor Monge Tristonho com a sua acareação!
+14=Pode ser bem pequenininha, mas vou achar uma brecha e derrubar o depoimento!

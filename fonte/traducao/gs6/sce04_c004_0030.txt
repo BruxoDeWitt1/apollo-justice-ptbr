@@ -1,0 +1,9 @@
+1=Tem um botão grande aqui.
+2=...Hã. Não aconteceu nada.
+3=Esta coisa tá coberta de figuras.
+4=E, ei! Cada parte também gira!
+5=Dê uma olhada nisto, filho.
+6=Está vendo a [figura de um dragão lutando com um tigre]?
+7=E esta verde e roxa...
+8=...é de uma [borboleta khurainense com uma mitamah].
+9=...Será que são pistas pra descobrir como se abre a caixa?

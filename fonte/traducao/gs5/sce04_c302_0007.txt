@@ -1,0 +1,10 @@
+0=...Ah, com licença! Parece que tenho uma ligação.
+1=Brilhante falando. O quê? O que houve?! SÓ PODE SER BRINCADEIRA!
+2=(Que reação. Aposto que está fazendo o maior escândalo lá.)
+3=S-S-Sr. Advogado! Os robôs...! Os robôs estão...!
+4=Detetive Brilhante, controle-se. Algum robô com defeito?
+5=Defeito, não. É uma [revolta]! As máquinas estão se rebelando contra os humanos!
+6=Eles se trancaram no Centro Espacial e fizeram os visitantes de reféns!
+7=Eles fizeram O QUÊÊÊÊÊÊÊÊÊ?!
+8=(Não... Trucy!)
+9=Temos que ir para lá agora! Vai ser uma batalha daquelas!

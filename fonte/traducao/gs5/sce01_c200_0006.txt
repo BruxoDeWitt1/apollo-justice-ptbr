@@ -1,0 +1,8 @@
+0=Beleza! Fiquei animadíssima depois de falar com o senhor, Sr. Wright!
+1=É como o senhor disse: nas piores horas, o advogado tem que dar o maior sorriso!
+2=E não esqueçam de voltar ao básico sempre que empacarem.
+3=(Continuar acreditando no cliente. Certo!)
+4=Hã, Sr. Wright?
+6=Eu... Eu vou visitar nosso cliente de novo!
+7=Acho uma boa ideia.
+8=(Certo, hora de ver as novidades no Centro de Detenção!)

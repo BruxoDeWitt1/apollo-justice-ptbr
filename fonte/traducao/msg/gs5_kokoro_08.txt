@@ -1,0 +1,16 @@
+0=                          Eu fui|                          ao Centro|                        Espacial|            com a intenção de|               matar a Dra. Cykes.
+1=|| Mas, |no laboratório          | de robótica, só achei |     a Athena.
+2=   Nada me faria |||             desistir do meu | objetivo, então esperei|   a Dra. Cykes voltar.
+3=  E então |cometi |o ato.  | Ah, como |    foi catártico!
+4= Quando achei | a Athena no |laboratório, |   fiquei aliviado.
+5=   Mas nada me faria |||             desistir do meu | objetivo, então esperei|   a Dra. Cykes voltar.
+6=   E, quando voltou,      |||cravei    |   a katana nela!
+7=Ouvi um choro |||             na sala ao lado.|Claro que me preocupei.|
+8=||Corri até lá|  e abri a porta   | do laboratório.
+9=   Mas, antes que eu|||tirasse a Athena            |dali, maldita sorte,|  a Dra. Cykes entrou!
+10=    Eu me recusei a |entregar a Athena,|||  então só me restou      |      matar minha mentora!
+11=     Com um mau |                        pressentimento, ||                         abri |    a porta do laboratório.|        Foi então...
+12=     ...que a Ponca | me atacou!               |Revidei |e a cortei em|  pedaços.       ||
+13=       Segui |                          o som |                           do choro||      e abri a porta.|           E então...|
+14=|Eu vi!|  Aquela cena terrível!
+15=|||| Só me restou |      matar minha mentora!

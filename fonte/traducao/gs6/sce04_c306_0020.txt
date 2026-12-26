@@ -1,0 +1,17 @@
+0=............ [(Não acredito que tô apresentando isto...)
+1=(...mas prova que teve outra vítima.)
+2=(Só que as únicas pessoas na cena do crime eram...)
+3=(N-Não! Não pode ser...!)
+4=A defesa gostaria de compartilhar algo conosco?
+5=............Rainha Amara.
+6=Você sabia, não sabia?
+7=Do que está falando?
+8=...Se você não contar pra este tribunal, eu conto.
+9=Bem, não nos deixe esperando.
+10=......Neste caso... tem uma segunda vítima.
+11=Uma das duas pessoas achadas vivas no túmulo depois da morte do ministro...
+12=...na verdade, já tava [morta].
+13=Mas... uma segunda vítima, Apollo...?
+14=Rainha Amara, depois de canalizar o ministro e ir pro túmulo...
+15=...você sumiu da cena do crime canalizando a outra vítima.
+16=É por isso que ninguém te achou depois que descobriram o assassinato!

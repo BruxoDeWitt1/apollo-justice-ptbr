@@ -1,0 +1,11 @@
+0=Pobre garoto. Está absolutamente apavorado com alguma coisa.
+1=Seja o que for, deve ser a causa das emoções descontroladas dele.
+2=(É bom eu olhar as imagens de novo com atenção...)
+3=Igor, foi por causa DISTO que você ficou tão triste?!
+4=*s-snif* Buááááááááááááá!
+5=Não pode ser um pouco mais delicada com ele? É só um menino de cinco anos.
+6=Vamos, pequenino. Foi isto que o deixou tão triste?
+7=Uuuuuuh... Buááááááááááááá!
+8=Como se você fizesse melhor, Simon!
+9=......Culpe sua resposta capenga, não a mim!
+10=Iiiiik! Tá, tá bom! Na próxima eu acerto!

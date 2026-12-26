@@ -1,0 +1,6 @@
+0=A arma do crime com as digitais da acusada é prova incontestável.
+1=Agora corrigirei minha Revelação para abarcar esta nova verdade.
+2=Corrigida a hora da morte, minha Revelação é infalível.
+3=Nico!
+4=Uma mudança na hora da morte tem que causar alguma contradição!
+5=(Se eu tivesse algo que mostrasse como foi aquele dia, ajudaria muito.)

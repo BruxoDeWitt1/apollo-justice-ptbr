@@ -1,0 +1,11 @@
+0=A prova de que foi a Sra. Em'mim quem matou o acólito Fer'vohr é esta!
+1=Estão vendo esta prova?!
+2=Que fã ou fanático do Samurai de Aço não morreria de alegria com um destes?!
+3=Não somos nem fãs nem fanáticos do Samurai de Aço.
+4=Não estaria usando esse disparate para nos confundir, estaria?
+5=...Percebeu na hora, né?
+7=Já o avisei antes. Continue assim, e eu REALMENTE mandarei lhe arrancar a língua!
+15=Está bem aqui nesta foto da família!
+16=A prova de que a Sra. Em'mim e a Srta. Fey trocaram itens dos seus heróis!
+17=Uma foto da família?!
+18=E para o que, exatamente, devemos olhar aqui?

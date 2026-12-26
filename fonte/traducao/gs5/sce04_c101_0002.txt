@@ -1,0 +1,5 @@
+0=Bem, vou-me indo. Como veem, sou um homem muito ocupado e muito importante!
+1=Patinete Galáctico! Motor principal! Velocidade máxima de combate! E... acionar!
+2=(Essa coisa é surpreendentemente rápida.)
+3=Acho melhor a gente ir também.
+4=Pode crer! Avante!

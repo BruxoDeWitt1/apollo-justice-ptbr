@@ -1,0 +1,17 @@
+0=Bom, divirtam-se, garotada! Mal posso esperar para ver vocês amanhã!
+1=Espera, detetive Brilhante. Queria perguntar uma coisa.
+2=Hã... Por que o senhor tá descalço?
+3=Não parece o tipo de lugar em que se tira os sapatos...
+5=Ah! Ahhhhhh! Eu nem tinha percebido.
+6=Por que EU estou descalço?
+7=(Ele realmente não tinha percebido até agora?!)
+8=.........Espera aí. Aqueles sapatos que achamos...
+9=Com licença, detetive Brilhante.
+10=Por acaso estes sapatos não são seus?
+11=Sim! São, sim! E são os meus favoritos!
+12=Obrigado por trazê-los. Vocês devem mesmo estar do lado da justiça!
+13=(Não me diga que o Sr. Furtado roubou um detetive?)
+14=Roubar os sapatos direto do pé de alguém... É impressionante.
+15=Acho mais impressionante o detetive Brilhante não ter notado.
+16=(Bom, já arrancamos tudo o que dava do detetive, então vejamos...)
+17=(Talvez seja hora de falar com o Sr. Furtado. Quero saber qual é o "álibi" dele.)

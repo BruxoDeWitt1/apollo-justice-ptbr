@@ -1,0 +1,7 @@
+0=Apesar de alguns percalços, essa é a verdade do que aconteceu.
+2=(Não vou a lugar nenhum enquanto não eliminar a adaga.)
+3=Impressionante, Vossa Benevolência.
+4=Não vejo contradição alguma na argumentação da acusação.
+5=Não, há uma!
+6=O que é isso?! Ainda alega haver uma contradição?!
+7=Hmpf. Por mais que tente, o resultado será sempre o mesmo.

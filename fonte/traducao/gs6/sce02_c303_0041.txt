@@ -1,0 +1,3 @@
+0=Como vês, meu álibi é inabalável.
+1=Ou ainda crês que eu pudesse ter matado o acólito Fer'vohr?
+2=Argh...! [(Sua Magistratura é testemunha?!)

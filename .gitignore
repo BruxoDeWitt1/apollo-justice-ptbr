@@ -1,0 +1,17 @@
+# arquivos do jogo e gerados: nunca enviar
+/fonte/original/
+/fonte/textos/
+/fonte/fontes/
+/fonte/trabalho/
+/fonte/mod/
+/fonte/ref_*/
+/fonte/imagens/
+/fonte/folhas/
+/fonte/traducao/imagens/
+/fonte/ferramentas/AJT-Tools/
+/fonte/ferramentas/venv/
+/fonte/ferramentas/inventario.tsv
+*.pak
+*.pkl
+*.zip
+__pycache__/

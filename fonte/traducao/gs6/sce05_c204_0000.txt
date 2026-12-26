@@ -1,0 +1,17 @@
+0=22 de setembro|Capela Voadora - Salão de Festas
+1=Parece que a polícia já terminou a investigação aqui.
+2=Será que a gente pode dar uma olhada agora?
+3=Ah, oi, Sr. Wright.
+4=Oi, Ema.
+5=Tudo bem se a gente investigar este salão agora?
+6=Tudo. A polícia já terminou, então fiquem à vontade.
+7=Ah, lembra daquela lanterna quebrada? Restaurei ela com perfeição!
+8=Modéstia à parte, é um dos meus melhores trabalhos!
+9=(Pelo jeito, o conserto foi um sucesso estrondoso...)
+10=Valeu, Ema. A gente vai dar uma boa olhada nela também.
+11=Bom, tenho que voltar pra delegacia...
+12=Tentem não bagunçar a cena do crime, se der.
+13=A gente toma cuidado.
+14=Até mais!
+15=Tchau, Ema! E obrigada!
+16=Bom, vamos começar?

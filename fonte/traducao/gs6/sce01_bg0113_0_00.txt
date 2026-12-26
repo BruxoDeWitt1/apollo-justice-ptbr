@@ -1,0 +1,3 @@
+0=(Acho melhor não mexer em nada com a Trucy por perto.)
+1=E você também não devia mexer em nada quando eu NÃO estou por perto!
+2=(Ela leu a minha mente...)

@@ -1,0 +1,9 @@
+0=Vejamos. O que mais falta fazer neste palco?
+1=Ema, você achou alguma [digital] no [caixão]?
+2=Na verdade, ainda não verifiquei. Ia deixar para o final.
+3=Gosto de guardar o melhor para o fim!
+4=Hã, a gente não está falando de sobremesa.
+5=Ah, está, sim! Querem provar da minha deliciosa sobremesa? Eu divido.
+6=Ah, sim, por favor! Sempre cabe uma sobremesa, né?!
+7=Tá bom... Acho que vou acompanhar vocês duas.
+8=Então, mostra para a gente como se procuram digitais, Ema?

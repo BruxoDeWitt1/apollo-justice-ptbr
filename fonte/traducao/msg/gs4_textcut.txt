@@ -1,0 +1,11 @@
+0=■Nome da vítima|Umbro Silva (Idade: ??), masc.|■Hora estimada da morte|17 de abril|Entre 1h45 e 2h15.|■Causa da morte|Hemorragia cerebral causada|por golpe contundente na testa.
+1=■Nome da vítima|Errasmo Médici (46 anos), masc.|■Hora estimada da morte|14 de junho|Entre 22h15 e 22h45.|■Causa da morte|Lesão cerebral causada por|ferimento de bala.|■Pontos de interesse|Entrada: têmpora direita.
+2=■Nome do paciente|Lóki Kitaki (19 anos), masc.|■Data do registro|14 de junho|■Observações|Objeto metálico achado perto|do coração. Exame urgente.
+3=■Nome da vítima|Romano D'Alfacce (35 anos), masc.|■Hora da morte|7 de julho|Entre 21h e 21h30.|■Causa da morte|Perda de sangue por tiro de|calibre 45. Tempo entre o|disparo e a morte ainda em|análise.
+4=■Pedido de Investigação■
+5=Para garantir a eficiência e|o sigilo da investigação, o|portador fica proibido de|falar sobre qualquer detalhe|do caso com pessoas alheias|à investigação.||         Chefe de Polícia do Distrito
+6=■ Nome da vítima|Magnifi Gramarye (67 anos) masc.|■Hora estimada da morte|13 de abril|Entre 23h e 23h30.|■Causa da morte|Perda de sangue por ferimento|de bala.|Nota: tumor maligno achado|no fígado da vítima.
+7=■ Nome do paciente|Magnifi Gramarye (67 anos) masc.|■Observações|Tumor maligno no fígado em|estágio final, sem esperança|de recuperação. O paciente|tem três meses de vida.|Diabético crônico, precisa de|insulina regularmente.
+8=Relatório do soro
+9= Trinta minutos necessários| para aplicar todo o soro.| Pela quantidade restante,| o soro parou dez minutos| após o início.
+10=■Nome da vítima|Trácio Falsetti (52 anos) masc.|■Hora da morte|6 de outubro|Entre 21h e 21h30.|■Causa da morte|Envenenamento por atroquinina.

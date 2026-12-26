@@ -1,0 +1,10 @@
+0=Não me diga... que você já descobriu tudo?!
+1=...Acho que sim.
+2=Se conseguirmos enxergar além do [último desvio de atenção] do Ibopetti...
+3=...devemos, enfim, ver a verdade de fato.
+4=(A vítima deve ter sido puxada para a passarela, como o Mr. Hat...)
+5=(...e batido na almofada lá de cima com bastante força.)
+6=(Só preciso descobrir o que mais aconteceu lá em cima naquela hora!)
+7=Está pronto para se explicar, Sr. Justice?
+8=Sim, Meritíssimo. Estou pronto.
+9=Nesse caso, responda-me o seguinte:

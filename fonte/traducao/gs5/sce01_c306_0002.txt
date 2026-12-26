@@ -1,0 +1,17 @@
+0=E então, Sr. Justice? Tem alguma prova decisiva para apresentar?
+1=Claro que tenho! Observem esta máscara, por favor.
+2=Essa máscara? Como isso é uma prova decisiva?
+3=Não é a máscara em si, mas o cabelo branco dentro dela.
+4=Antes, achávamos que era do vereador Rex Kyubi.
+5=Sim, mas agora sabemos que o Incrível Nove-Caudas é o prefeito, então...
+6=Correto. A questão, então, é: de quem seria este cabelo?
+7=E a resposta é: da última pessoa que a usou antes de ela ser jogada fora.
+8=Ou seja, o senhor, Sr. Florent L'Beleza!
+9=Do QUE está falando?! EU nunca tive um cabelo branco horroroso desses!
+10=Parece que o seu golpe de misericórdia errou o alvo.
+11=Este janota bizarro não é do tipo de cabelo branco.
+12=Vive ocupado sendo de uma cor berrante ou de outra.
+13=Não, promotor Blackquill, foi o senhor quem cometeu um erro fatal.
+15=Lembra onde esta máscara foi achada?
+16=Na beira do rio, trazida pela água.
+17=Com isso em mente...

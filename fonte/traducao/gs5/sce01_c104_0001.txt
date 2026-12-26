@@ -1,0 +1,3 @@
+0=T-Tem certeza, Apollo? Consegue mesmo explicar o que aconteceu?
+1=E-Estou ótimo!
+2=É só repensar do começo essa história de fugir de uma sala trancada!

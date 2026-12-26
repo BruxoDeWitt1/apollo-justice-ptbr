@@ -1,0 +1,11 @@
+0=A defesa pode invalidar esta prova!
+1=A adaga com as digitais da minha cliente.
+2=Ela contradiz os fatos que vieram à luz!
+3=Não vejo como possa contradizer o fato de que as digitais dela estavam na arma.
+4=Não vemos com bons olhos essa enrolação aqui no tribunal.
+5=Argh, desculpe...
+6=(Acho que não há nada de errado com a arma do crime.)
+7=(Então só sobra...)
+8=Não encontrou contradição alguma nas provas!
+9=Mas o crime não ter ocorrido na praça AFETA as provas, sim!
+10=Isso contradiz o tema da Justiceira Emplumada que a vítima ouviu!

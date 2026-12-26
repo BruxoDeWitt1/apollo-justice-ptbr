@@ -1,0 +1,11 @@
+1=...E esse é o resumo da nossa investigação.
+2=Entendo. Muito interessante. Trabalhou como uma formiguinha hoje.
+3=Obrigada por todo o seu esforço, Athena.
+4=Bom, meu tempo está acabando. E logo vai escurecer, então...
+6=Você deve estar cansada de andar o dia todo. É melhor ir para casa e...
+7=Não, espera! Você tem que me ouvir!
+8=Eu não... Eu não quero ouvir mais nada.
+9=Sei o que você vai dizer, Athena.
+10=Junie, você prometeu.
+16=Então, por favor. Só escuta o que eu tenho a dizer.
+17=Depois de me ouvir, você decide o que fazer.

@@ -1,0 +1,3 @@
+1=Ah, voltaram! Como vai a investigação?
+2=Vai bem, mas ainda há coisas que precisam de resposta.
+3=Se eu puder ajudar em algo, é só falar!

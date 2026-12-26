@@ -1,0 +1,13 @@
+0=Vamos repassar este caso desde o começo.
+1=Quem da plateia foi chamado ao palco na hora do incidente?
+2=Resposta errada
+3=É, fui eu que subi no palco.
+4=Aí joguei a moeda que me deram pra escolher quem seria a vítima. Deu cara.
+5=Mas e se a moeda de ouro tivesse algum truque?
+6=Qual é o truque da moeda de ouro pra sempre dar cara?
+7=Resposta errada (Havia duas moedas)
+8=Resposta errada (A moeda era folheada a ouro)
+9=É isso! Só podia ser uma moeda com duas caras.
+10=Por isso ela ia dar cara, não importa quem jogasse!
+11=E foi ela quem levou aquela moeda de ouro pra casa!
+12=E eu tenho a prova definitiva.

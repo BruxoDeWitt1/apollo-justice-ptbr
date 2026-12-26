@@ -1,0 +1,14 @@
+0=Hmm... Uma mancha de sangue misteriosa num candelabro com as digitais da vítima...
+1=Pode ser bem o que confirma que a Ellen viu mesmo uma terceira pessoa.
+2=Agora, o salão de festas. Pode valer a pena dar mais uma olhada lá.
+3=O salão de festas? A perícia tá investigando lá agora.
+4=Ah, tá?
+5=Bom, a gente não tem tempo pra ficar parado, então vamos ver outra coisa!
+6=Boa ideia. A gente podia ir interrogar umas pessoas.
+7=(Principalmente o Ícaro. Tenho muitas perguntas pra ele.)
+8=Por mim, beleza, Nico!
+9=Vão bater perna, então?
+10=Vamos. Pensei em ir pra casa do Ícaro, pra começar.
+11=Mais cedo ele tava aqui acompanhando a investigação da polícia, mas...
+12=...já deve tá em casa.
+13=Ótimo, obrigado. Até mais, Ema.

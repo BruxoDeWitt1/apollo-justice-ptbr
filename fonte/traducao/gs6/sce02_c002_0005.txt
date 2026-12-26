@@ -1,0 +1,4 @@
+0=Brrrr... É-É muito alto e muito, muito f-f-frio. O que foi que eu fiz para merecer isto?
+1=Pelo menos cheguei. É melhor começar enquanto ainda sinto os dedos.
+2=(...Hm? Quem é aquela?)
+3=(Está meio parecida com...)

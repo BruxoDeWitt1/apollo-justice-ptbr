@@ -1,0 +1,13 @@
+0=-- Na Sala da Raposa --
+1=Entrei, SIM, na Sala da Raposa depois do assassinato.
+2=Mas SÓ entrei DEPOIS que a Azarina ouviu a confissão e saiu.
+3=OUVI o prefeito gemer e me escondi atrás do biombo.
+4=O que vi ali, de perto... Foi absolutamente HORRÍVEL!
+5=Então, VEEM, eu ESTAVA lá, mas só observando de trás do biombo.
+6=De trás do biombo? Ora, sim, creio que ali ninguém o veria.
+7=Exato. Podia ver tudo sem ser notado pela vítima nem pelo tanuki.
+8=Ou seja, foi mera testemunha dos fatos, e não uma terceira pessoa.
+9=......... [(Esse cara é mais liso que sabonete.)
+10=Apollo, acha que ele tá dizendo a verdade?
+11=Bom, ele ESTAVA na Sala da Raposa, então pelo menos isso deve ser verdade.
+12=A defesa pode acarear a nossa testemunha levemente bisbilhoteira.

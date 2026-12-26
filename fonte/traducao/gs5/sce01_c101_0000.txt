@@ -1,0 +1,16 @@
+0=Testemunha, diga seu nome e sua profissão, por favor.
+1=Sou o detetive designado para este caso, Bobby Brilhante!
+2=Ah, e também vou ficar de olho no velho Blackquill aqui.
+3=Também soube que o senhor daria proteção, se chegasse a tanto.
+4=............Hmph. Parece que fui gravemente subestimado.
+5=(Espera, quem protege quem do quê?)
+6=Mesmo assim, acredito que qualquer um pode mudar de vida, até o velho Blackquill!
+7=Bobo Brilhante! Guarde os clichês para enterros. Faça logo o seu depoimento.
+8=Ha ha ha! É assim que se fala! A justiça tem que ser rápida! Vejo isso nos seus olhos!
+9=AINDA há esperança de você se regenerar e voltar à sociedade!
+10=Nunca vou desistir de você!
+11=O promotor Blackquill não parece intimidar o detetive Brilhante.
+12=Bom, é como dizem: a ignorância é uma bênção.
+13=Ah, por isso puseram ele para vigiar o Blackquill. Ele não percebe nada!
+14=Agora, seu primeiro depoimento, detetive Brilhante.
+15=É para já! Mas, antes, quero dizer à defesa que a justiça sempre triunfa!

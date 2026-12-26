@@ -1,0 +1,14 @@
+0=O fato novo que surge, se o Sr. Imoh viu mesmo aquelas sombras, é...
+1=Ele não viu o assassinato!
+2=Mas eu acabei de falar que VI as silhuetas na cortina!
+3=Se cê acha que eu não vi o crime, então prova!
+4=Provar mesmo eu não consigo, mas a minha intuição de advogado diz que não viu!
+5=Sr. Wright, terá que fazer melhor que isso. A não ser que queira mais destas.
+6=(Ele diz que viu as sombras do Monte Poniponi, o que mostrei ser impossível.)
+7=(Nesse caso...)
+8=Vossa Magistratura. Se o Sr. Imoh viu mesmo as sombras, só há uma explicação.
+16=Ele não estava onde diz que estava na hora do crime!
+17=T-Tchu ru ruuuu...
+18=Oh? Então onde supõe que a testemunha estava?
+19=Num lugar de onde pudesse ver as sombras[, é claro!
+20=Espera! Quer dizer que...

@@ -1,0 +1,13 @@
+0=Ah! Sobre onde tá o orbe...
+1=Vai ver o filho do doutor sabe de alguma coisa!
+2=O doutor tem um filho?
+3=Tem... Só que vive trancado em casa.
+4=O próprio quarto virou tipo uma prisão, mas por vontade própria, coitado.
+5=Vive trancado? Acho que só puxar conversa já vai ser um desafio.
+6=Hora do seu interrogatório. Venha comigo.
+7=Deve ser a hora do almoço. Hoje é frango frito, se não me engano!
+8=Você vai ganhar o almoço SE se comportar.
+9=Dhurke, AJ. A gente se vê por aí!
+10=Nossa única pista agora é o filho do Dr. Lógico.
+11=Mas atrair para fora alguém que vive trancado...
+12=...Não vai ser fácil. Eu sei.

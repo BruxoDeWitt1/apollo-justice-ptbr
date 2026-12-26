@@ -1,0 +1,9 @@
+0=(Não é hora de ficar examinando isto!)
+1=Cápsula Misteriosa anexada ao Processo.
+2=Não é hora de papo! Vá logo com essa maca!
+3=Os dois hemisférios do cérebro da Orla estão completamente adormecidos!
+4=Ela vai se afogar se não fizermos nada!
+5=Como é mesmo a maca?
+6=É um pano preto com uma caveira e ossos cruzados. Parece bandeira pirata.
+7=Com a maca pronta, aperte o botão do painel para mover o guindaste!
+8=E depressa! Tenho que voltar a prepará-la!

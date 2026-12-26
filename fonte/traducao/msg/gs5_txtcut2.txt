@@ -1,0 +1,9 @@
+0=Teste
+1=Anotação no Calendário
+2=20 de julho|Encontrar o capitão na|piscina da orca às 7h.
+4=Causa da morte: contusão por trauma|na cabeça. Hematomas por todo o corpo.|Acredita-se que foi um ataque de|orca.|Hora estimada da morte: em|investigação.
+5=Hora estimada da morte: da 0h às|10h do dia 20 de julho.|Causa: contusão por trauma na cabeça.|Provável queda de 20 m na piscina.|Hematomas por todo o corpo. Do teto|ao fundo são 30 m. O golpe na cabeça|foi após a morte.
+6=Registro de Uso
+7=Só há registro na entrada.|20 de julho, 03:00 - Cartão de Sasha Buccaneri
+8=Descrição dos Vídeos
+9=Há vários vídeos no celular do Rimas,|enviados pela Marinho. Neles, ela faz|a orca executar truques como|"salva-vidas" e "cantar". A música|do vídeo é diferente da que toca no|show de agora. ("Próximo" para ver)

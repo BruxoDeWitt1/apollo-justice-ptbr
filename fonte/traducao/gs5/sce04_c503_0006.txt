@@ -1,0 +1,13 @@
+0=Que prova enfim demonstrará a identidade do Fantasma?
+2=E o que é isso, se posso perguntar?
+3=É o último fragmento de esperança que me resta.
+4=É o que nos dará forças para seguir em frente!
+5=............Entendo.
+6=(Não era bem a reação que eu esperava...)
+7=Sr. Wright, pelo seu bem, vou fingir que não vi essa cena constrangedora.
+8=Da próxima vez, tente acertar, por favor.
+10=Infelizmente, ainda vai lhe custar caro.
+11=(Argh! Será que a rocha lunar sumiu mesmo por completo?)
+12=(Não, eu me recuso a acreditar que não há mais esperança!)
+13=Hmm? Não é a [bomba] que explodiu o tribunal... e a rocha lunar junto com ele?
+14=Está dizendo que isto vai revelar a identidade do Fantasma?

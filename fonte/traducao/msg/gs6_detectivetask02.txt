@@ -1,0 +1,14 @@
+1=Avisar a Ema que terminei de investigar.
+2=Falar com a Maya no centro de detenção.
+3=Procurar alguém que saiba algo|sobre Lady Kee'ra.
+4=Falar com a viúva do sumo sacerdote.
+5=Encontrar a família real na sala|de audiências.
+6=Investigar o segundo assassinato.
+7=Falar com a Kreya sobre a foto da família.
+8=Falar com os envolvidos no incidente.
+9=Pegar o Tomo dos Segredos na casa do|sumo sacerdote.
+10=Procurar o prisioneiro foragido.
+11=Mostrar ao Sehgui algo sobre o|prisioneiro foragido.
+12=Investigar o refúgio.
+13=Encontrar o esconderijo rebelde secreto.
+14=Investigar o esconderijo rebelde secreto.

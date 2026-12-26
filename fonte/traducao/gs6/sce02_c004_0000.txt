@@ -1,0 +1,4 @@
+0=10 de maio|Casa do Sumo Sacerdote
+1=(Então era aqui que o sumo sacerdote morava.)
+2=(Espera aí. Foi para cá que me trouxeram quando as costas travaram.)
+3=(E a mulher em frente àquele altar... Deve ser a esposa do sumo sacerdote...)

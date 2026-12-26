@@ -1,0 +1,10 @@
+0=.........Prossiga, Cykes-dono.
+1=Certo. Na verdade, o crime aconteceu aqui!
+2=O crime aconteceu aqui!
+3=Poderia explicar como cheguei lá e como movi o corpo?
+4=Claro. Mas a gente vai ter que pensar nisso todo mundo junto!
+5=...Não, essa tarefa é só sua, assim como esta penalidade.
+7=E-Então é um lugar em que nem o professor nem o corpo precisavam sair dali...
+8=Hmm... Mas existe mesmo tal lugar?
+9=O maior enigma deste caso era como tiraram o corpo da sala de arte.
+10=Mas, se o crime aconteceu no palco, então o corpo nunca saiu do lugar.

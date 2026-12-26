@@ -1,0 +1,11 @@
+0=24 de outubro, 14:15|Academia Têmis - Sala de Espera, 1º Andar
+1=(E nada da professora Corte... Já faz mais de trinta minutos.)
+2=(E o Sr. Wright tá cochilando no sofá.)
+3=(Que tédio. Eu devia ter me escondido no auditório para espiar a simulação.)
+4=*crash*
+5=Ai! O-O que foi isso?!
+6=24 de outubro|Academia Têmis - Corredor do 1º Andar
+7=*uaaah* ...Athena. Juro que ouvi alguma coisa cair e quebrar.
+8=Se você sair correndo agora, vão achar que foi você.
+9=B-Bom, não fui eu. Acho que veio lá de fora.
+10=Ah. Bom, é melhor irmos ver, já que todo mundo está no auditório.

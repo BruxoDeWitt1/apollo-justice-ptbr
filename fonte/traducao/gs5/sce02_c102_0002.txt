@@ -1,0 +1,17 @@
+0=No vídeo, vemos...!
+1=Esta é a coisa importante que o vídeo mostra!
+2=Hmm? E o que há de tão vital nesse ponto, Sr. Wright?
+3=Coisas diferentes importam para pessoas diferentes. "Importância" é subjetiva!
+4=Sim, assim como a minha decisão de dar uma penalidade é "subjetiva".
+5=Urk. [(Espere aí...)
+6=(E se algo que DEVERIA estar no vídeo não estiver...?)
+7=U-Um momento, Meritíssimo! Hum... Aquele vídeo...
+8=Não vemos nada de importante no vídeo.
+9=Hmph. Como eu pensava.
+10=Ha ha ha! Tem toda a razão! Aquele trecho era totalmente inútil!
+11=Não mostra nada. Por isso não o entreguei como prova!
+12=Não. É justamente o [contrário].
+14=Nesses dez minutos, algo importante que DEVERIA aparecer não aparece!
+15=Detetive Brilhante, esse vídeo deveria ter sido entregue como prova.
+16=O quê? Está questionando o modo como cumpro meu dever com a justiça?!
+17=Sr. Wright! Explique-se, por favor!

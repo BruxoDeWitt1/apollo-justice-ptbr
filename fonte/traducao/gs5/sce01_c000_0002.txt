@@ -1,0 +1,13 @@
+0=17 de abril, 13:30|Vale das Nove Caudas - Viela dos Yokais
+1=Ufa... Então, o que viemos fazer aqui no alto das montanhas?
+2=Este é o Vale das Nove Caudas. Todo mundo anda falando da febre dos yokais daqui.
+3=Yokais? Ah, os monstros japoneses? Isso explica essas coisas esquisitas...
+4=Aliás, o Vale das Nove Caudas não foi fundado por imigrantes japoneses?
+5=Foi. Vai ter um festival para atrair turistas na mansão do vereador.
+6=Minha amiga que trabalha lá convidou a gente. Por isso viemos!
+7=Ou seja, sou seu acompanhante porque o seu pai estava ocupado.
+8=O papai disse que, com esses seus chifres, você combinaria com o festival.
+9=Você é igualzinho a um demônio japonês! O papai não é atencioso, Polly?!
+10=Eu dispenso esse tipo de atenção.
+11=Ah, está quase na hora! Vem, Polly! O festival é por aqui.
+12=(Certo, acho que é hora de [ir] para "Mansão Kyubi - Jardim"...)

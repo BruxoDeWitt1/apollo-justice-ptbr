@@ -1,0 +1,11 @@
+0=O Edgeworth e eu já revistamos este quarto.
+1=Ah, tá. [(Será que apareceu alguma coisa interessante?)
+3=A gente já investigou isso, Apollo.
+5="Je suis L'Beleza! AMOSTRA"...
+6=ESSA marca eu conheço bem...
+7=.........É... Eu também.
+8=Vamos ver o que diz atrás.
+9="A sensação capilar que faz as celebridades DELIRAREM!"
+10="Garantido: você vai QUERER proclamar 'Je suis L'Beleza!' para o mundo!"
+11="Este produto NÃO ESTÁ À VENDA. NUNCA. Nem se você gostar muito, PLEBEU."
+12=Continuo SEM entender a estratégia de vendas dele...

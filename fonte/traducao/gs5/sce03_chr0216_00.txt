@@ -1,0 +1,7 @@
+0=Que técnica magnífica de apresentação! Tempo e velocidade impecáveis.
+1=Velocidade?! Quer dizer que ela também importa na hora de apresentar provas?
+2=Com certeza! Os teoremas da velocidade e do ângulo são a primeira coisa que ensinamos!
+3=Creio que o Sr. Wright e outros como ele já fazem amplo uso deles.
+4=O senhor faz, Chefe?!
+5=Bom... até certo ponto, acho que sim, ah ha ha.
+6=Isso nunca me passou pela cabeça. [(Advogar é mais profundo do que eu pensava!)

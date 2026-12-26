@@ -1,0 +1,9 @@
+0=...Ha!
+1=Suponho que agora dirá que o assassino criou asas e voou rumo ao pôr do sol?
+2=(Aí o assassino seria mesmo um yokai...)
+3=...Se pelo menos a gente tivesse uma prova que indicasse um assassino voador.
+4=E quem disse que não temos? [(Por mais absurdo que pareça...)
+5=QUÊÊÊ?! Tá dizendo que consegue provar que o assassino voava?!
+6=Nossa! E eu achando que quem tinha as Cordas de Aço era eu!
+7=Ah, mal posso esperar para ouvir essa.
+8=Hã, Meritíssimo...?

@@ -1,0 +1,9 @@
+0=Portanto, este vídeo não é mais uma prova decisiva contra a minha cliente!
+1=Hmph. Mas ninguém mais poderia ter matado a vítima.
+2=Não necessariamente. A defesa acredita que o culpado pode ter sido humano.
+3=E também temos uma prova que sustenta a nossa teoria!
+4=Ah, é? Eu teria grande interesse em ver essa prova.
+5=(O trunfo da defesa: aquilo que achamos na investigação de ontem...)
+6=(Eu não chegaria a chamar de "decisivo", mas...)
+7=(...agora é a hora de jogá-lo!)
+8=Muito bem, Sr. Wright. Apresente a sua prova.

@@ -1,0 +1,6 @@
+0=Certo./ Pronto?/ É ^moleza!
+1=É só apertar^ para borrifar uma área.
+2=Aqui!/ Tente você!
+3=(.../O tribunal^ inteiro tá olhando pra mim!)
+4=Apollo!/ A sua mão tá tremendo!
+5=(Ai...^ Grrrah!/ Vamos nessa!)

@@ -1,0 +1,10 @@
+0=Hmm... Parece que os fatos mudaram um pouco.
+1=Pelo visto, o Sr. Ítico-Tibbio emprestou a relíquia da família ao Dr. Lógico.
+2=Sr. Justice. Como a defesa gostaria de prosseguir?
+3=Ah, hã... [(Tá, e agora?)
+4=Apollo, vamos ouvir o que eles sabem desse tal "Cristal de Ami Fey".
+5=Vai ver a gente acha alguma contradição no que eles dizem.
+7=Então tá, Sr. Wright. Se o objeto é mesmo uma relíquia da família Ítico...
+8=...então vamos ouvir tudo o que o seu cliente sabe sobre ele.
+9=...Claro. Sr. Ítico-Tibbio?
+10=Por favor, conte à defesa tudo o que sabe sobre a origem do cristal.

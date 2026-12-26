@@ -1,0 +1,17 @@
+0=Sr. Furtado! Foi aqui que se livrou da fantasia?
+1=Já lhe disse. Cada canto da mansão foi revistado.
+2=Nenhuma fantasia foi achada.
+3=Que a defesa se lembre de prestar atenção de agora em diante!
+4=Ack.
+5=(Se não estava na mansão, talvez a fantasia tenha sido jogada fora.)
+10=O senhor a jogou pela janela?
+11=Porque isso explicaria por que não a acharam dentro da mansão!
+12=Acha que eu joguei pela janela?! Aquela fantasia me custou os zóio da cara!
+13=Pra que eu ia fazer uma coisa dessa?!
+14=(Consigo pensar em alguns motivos...)
+15=Alguma ideia brilhante, Apollo?
+16=Bom, supondo que a fantasia tenha mesmo sido jogada pela janela...
+17=...a próxima pergunta é: o que aconteceu com ela depois?
+18=(E, se eu estiver certo, talvez tenha a prova do que aconteceu com ela.)
+19=Flávio Furtado......... Tenho a prova certa para o senhor!
+20=Tem, é?

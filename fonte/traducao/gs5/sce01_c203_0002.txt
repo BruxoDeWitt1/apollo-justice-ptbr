@@ -1,0 +1,7 @@
+0=Bom, não me ocorre mais nenhum lugar para olhar. Achou algo, Apollo?
+1=Desse jeito, nunca vamos achar a fechadura da Câmara Proibida.
+2=Tem alguma coisa naquele biombo.
+3=Sabe as estátuas de raposa que se mexem, na frente da Câmara Proibida?
+4=Aquele biombo pode ser uma pista de como devemos posicioná-las.
+5=Ei, aposto que você tem razão!
+6=Vamos passar o pente-fino naquele biombo!

@@ -1,0 +1,7 @@
+0=|Mwahahahaha! Contemplem o meu poder!
+1=|Ahhh!
+2=|Que vergonha, Mr. Ério!
+3=|Não!
+4=|Usar a mágica para o mal!
+5=|Rrrrgh?!
+6=|Nnnrrooogh!

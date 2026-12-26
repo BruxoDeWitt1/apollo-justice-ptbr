@@ -1,0 +1,14 @@
+0=-- Eu Ouvi Tudo --
+1=Eu recebia Sua Magistratura e a família quando o crime ocorreu.
+2=Ao ouvir a fita mais tarde, escutei um homem e uma mulher discutindo.
+3=Parecia uma altercação entre o acólito Fer'vohr e a acólita Fey.
+4=Depois disso, houve um barulho forte, seguido de um silêncio perturbador.
+5=(Tenho que achar um jeito de atacar o álibi dele.)
+6=(Se ao menos a Maya estivesse aqui...)
+7=(Ela sempre me deixa mais tranquilo.)
+8=(Mas vê-la assim só está me dando arrepios!)
+9=Embora rebelde, o sumo sacerdote ainda era um homem santo do khurainismo.
+10=Portanto, cuidado com suas perguntas, para não atrair a ira do nosso povo.
+11=Como ousa suspeitar do sacerdote?!|Que a Santa Mãe o deixe cego!
+12=(Como se já não fosse difícil o bastante...)
+13=Boa tentativa, mas nada me impede de buscar a verdade!

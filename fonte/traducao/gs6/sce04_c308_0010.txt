@@ -1,0 +1,14 @@
+0=-- A Confissão do Nahyuta --
+1=Não pude me calar enquanto Sua Eminência era suspeita deste crime.
+2=Fui eu quem assassinou o ministro da Justiça Inga.
+3=Ele precisava morrer pelo futuro de Khura'in.
+4=Considero isso um castigo divino ao demônio que quis assassinar nossa soberana.
+5=Minha mãe só me acobertava. Envergonho-me de tê-la deixado ir tão longe por mim.
+6=.........Você ENTENDE o que tá fazendo, né, Nahyuta?
+7=Se te considerarem culpado, você tá se condenando à morte.
+8=...Se esse for o veredito do tribunal, que seja.
+9=Devo obedecer à lei acima de tudo.
+10=À lei, Nahyuta? Ou à rainha?
+11=Basta. Essa tagarelice nada tem a ver com o depoimento da testemunha.
+12=Trate de qualquer problema durante a acareação, defesa.
+13=(Ah, vou tratar! Vou fazer esse depoimento em pedacinhos!)

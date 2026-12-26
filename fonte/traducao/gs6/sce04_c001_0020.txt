@@ -1,0 +1,12 @@
+0=Então, como é essa relíquia sagrada que vocês tão procurando?
+1=É que tem muita coisa velha com cara de relíquia aqui.
+2=De fato. Infelizmente, não faço ideia de como ele é.
+3=Então como é que a gente vai achar?
+4=Isso eu também não sei.
+5=Teremos que ver as opções uma por uma.
+6=Belo plano de ataque, Dhurke.
+7=Bom, Ema, se importa se a gente der uma geral nesta sala?
+8=...Acho que não.
+9=Mas, em troca, vocês vão me ajudar com a investigação.
+10=Claro. Mal não faz.
+11=Uuh, não vejo a hora de começar! Vai ser que nem caça ao tesouro!

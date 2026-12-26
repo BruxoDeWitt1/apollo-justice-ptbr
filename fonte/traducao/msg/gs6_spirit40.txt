@@ -1,0 +1,13 @@
+0=Por volta das 15h, meu pai esperava no|túmulo para fazer a troca da refém.
+1=Ele bebia suco de uva enquanto contemplava|o quadro da Santa Mãe.
+2=Aguardava, vigilante, quando, de repente,|ouviu a voz do Dhurke.
+3=No momento seguinte, foi esfaqueado nas|costas e caiu.
+4=Meu pai tentou atirar no agressor, mas|errou, e o agressor soltou uma gargalhada.
+5=Depois, meu pai atendeu a ligação de um|subordinado no palácio.
+6=Por volta das 15h, meu pai esperava no|túmulo para fazer a troca da refém.
+7=Ele bebia suco de uva enquanto|contemplava o quadro da Santa Mãe.
+8=No momento seguinte, foi esfaqueado|nas costas e caiu.
+9=Depois, meu pai atendeu a ligação de|um subordinado no bazar.
+10=A verdadeira origem daquele estrondo|foi a bombinha que o Ehleh jogou.
+11=E aquela gargalhada final era do|próprio Ehleh, e de mais ninguém.
+12=A verdadeira origem daquele estrondo|foi uma bombinha que o Ehleh jogou.

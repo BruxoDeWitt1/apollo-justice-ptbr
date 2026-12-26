@@ -1,0 +1,12 @@
+0=21 de setembro|Capela Voadora - Salão de Festas
+1=Então este é o salão de festas...
+2=Segundo o panfleto, a gente tá bem aqui!
+3=(Eita. A gente tá bem no alto... Mas, aqui dentro, até que não parece tão ruim.)
+4=Ah, olha, Nico! É a Ema!
+5=Ei, Ema! Aqui!
+6=Sr. Wright, Maya.
+7=Isso quer dizer que você pegou o caso?
+8=É, foi meio que no que deu.
+9=Então, se importa se a gente der uma olhada?
+10=Fiquem à vontade. A gente já praticamente terminou a investigação. Podem ir.
+11=(Também é uma boa chance de descobrir mais sobre o caso com a Ema.)

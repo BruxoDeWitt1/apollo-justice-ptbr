@@ -1,0 +1,15 @@
+0=(Acho que já perguntei tudo o que dava por enquanto.)
+1=Limpinho, limpinho! Brilhando, brilhando!
+2=Hã, Ellen? O que você tá fazendo?
+3=Quero deixar tudo limpo e bonito para quando o Ícaro vier!
+4=Não posso deixar meu futuro maridinho entrar numa sala suja, posso?
+5=Tem que ficar sem uma manchinha, igual a este vestido branco!
+7=Tomara que a gente também limpe logo toda suspeita sobre você.
+8=Nico, é melhor a gente ir pra cena do crime agora mesmo!
+9=O quê, você também vem?
+10=Claro que eu vou!
+11=Se eu resolver o crime e revelar o assassino com o meu superfaro de detetive...
+12=...a Elly pode mudar de ideia sobre mim, sacou?
+13=Você nunca se toca, né, Lucca?
+14=Próxima parada: a doca de atracação do Parque Engrenelli.
+15=Vamos, Nico! Partiu!

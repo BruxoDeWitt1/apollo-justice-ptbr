@@ -1,0 +1,7 @@
+0=(Achei que a esta altura eu já teria avançado mais.)
+1=(Mas nem aqui encontrei alguma informação reveladora.)
+2=Parece decepcionado.
+3=Sra. Em'mim, tem mais alguma coisa que possa me contar?
+4=Perdoe-me. Mas, se eu continuar pensando nos dois...
+6=Sim, eu entendo.
+7=Obrigado pela ajuda. Desculpe o incômodo.

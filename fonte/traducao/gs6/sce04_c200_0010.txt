@@ -1,0 +1,14 @@
+0=18 de maio, 14h30|Templo Tehm'plu
+1=Que voo comprido. Já são duas e meia da tarde.
+2=Tamos em cima da hora.
+3=............ [(O Reino de Khura'in...)
+4=(Não é hora de ficar com saudade, mas...)
+5=(...tenho que admitir, este lugar traz mesmo muitas lembranças.)
+6=Anda logo, Apollo!
+7=Tô indo!
+8=O Túmulo da Amara fica no pátio do Palácio de Ga'ran.
+9=Deve dar tempo de chegar lá, mas em cima da hora.
+10=Então vamos correndo! Será que você acompanha, Apollo?
+11=C-Claro, moleza!
+12=Vou contatar a família real e a polícia local para informar a nossa chegada.
+13=Obrigado, Edgeworth.

@@ -1,0 +1,16 @@
+0=-- O Que Houve no Porão --
+1=É verdade. Eu tinha o que fazer no porão, por causa do truque seguinte.
+2=Era o truque do fogo, né? O que o Mr. Ério ia fazer?
+3=Isso. É um truque muito perigoso, então eu tinha que ver se tava tudo preparado.
+4=T-Tava no roteiro... e eu queria tanto ver... mas não deu, por causa do acidente.
+5=Cala a boca! Você vai entregar tudo! ...Enfim, eu tava ocupadona.
+6=É... Ocupada demais pra ter chance de matar o Mr. Ério...
+7=............ [(Bom, isso foi... diferente.)
+8=Ki hi hi! Que tal ESSE depoimento e esse álibi impecáveis?!
+9=Nossa mágica é de verdade! Sem truque nem artifício!
+10=O-Oh, minha nossa! Ela está flutuando!
+11=............Hã, Meritíssimo...
+12=Dá para ver que alguém está segurando ela por baixo...
+13=Era para você fingir que não viu isso. Chama-se "etiqueta".
+15=(Não consigo evitar! Quando vejo uma contradição, eu TENHO que apontar!)
+16=Pois bem. A defesa pode começar a acareação.

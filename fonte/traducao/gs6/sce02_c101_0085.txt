@@ -1,0 +1,17 @@
+1=Como sabemos que o Rito da Purificação foi realizado exatamente como deveria?
+2=Hmpf. Isso é fácil.
+3=Os costumes do rito são muito claros, e o abade Em'mim os teria seguido à risca.
+4=Pois isso é estranho.
+5=Sr. Wright! Poderia explicar o que é tão estranho?
+6=Claro. Peço que considerem o som dos [passos da vítima].
+7=O [som de sinos] muda para [som de água] num certo momento.
+9=É simples. A vítima deve ter pisado na água.
+11=Sim. E a única fonte de água no Santuário Interno... é a [fonte].
+12=...E é aí que está a contradição!
+13=Q-Que contradição?
+14=Acredito que o rito tenha começado como deveria.
+15=A vítima estava de costas para a fonte, e a acusada, bem na frente dela.
+16=Mas agora sabemos que a vítima depois entrou na fonte.
+17=C-Cahrambohlka! Que absurdo!
+18=Ou seja, a acusada não estava onde indica a Revelação de Sua Benevolência!
+19=...Aaaungh!

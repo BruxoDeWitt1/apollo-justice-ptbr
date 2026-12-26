@@ -1,0 +1,8 @@
+0=E-Então, onde a acusada estaria depois de vestir o manto de Lady Kee'ra?
+1=(Pelo som dos passos da vítima, acho que a Maya estava aqui.)
+2=Acredita mesmo que a acusada estava aí?
+3=Hmm... Não quando o senhor fala desse jeito, Vossa Magistratura...
+4=Continue com afirmações descuidadas assim, Sr. Wright, e lhe corto a língua!
+5=Por favor... T-Tudo menos o corta-corta...
+6=Então nos dê uma resposta de verdade.
+7=Onde acredita que a acusada estava?

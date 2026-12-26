@@ -1,0 +1,15 @@
+0=FURTADINHO! Acorde, seu preguiçoso!
+1=Hã? O quê? Eu tava dormindo? *uaaah*
+2=Deve ter sido esse seu perfume doce, Sr. L'Beleza. Me deu um sono danado.
+3=Pois está na HORA da sua LIÇÃO sobre o que fazer e dizer amanhã.
+4=Ah, eu imploro! Outra lição, não! Num levo jeito pra pensar e lembrar das coisa!
+5=Arrrrrrrrrrrrrrrgh! Bem no meio do narigão!
+6=Fique quieto e faça EXATAMENTE o que eu digo!
+7=Nãããããão! Por favoooor! Tudo, menos outra liçãããããããão!
+8=Lá se vão eles...
+9=Perdemos a chance de arrancar a verdade dele.
+10=É, mas amanhã, no tribunal, conseguiremos a prova, de um jeito ou de outro!
+11=(Agora só falta aquela [mentira] que a Azarina contou.)
+12=(É melhor esclarecer isso antes de amanhã.)
+13=Será que já acabaram de interrogar a Azarina?
+14=Talvez. Vamos ver se ela está na Viela dos Yokais comprando mais talismãs.

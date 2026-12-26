@@ -1,0 +1,10 @@
+1=A vítima oferecia suas preces...
+2=Era a noite do rito. Embora escuro, via-se o desenho no chão da praça.
+3=Então havia alguém ali... e o tema de "A Justiceira Emplumada" tomou o ar...
+4=A acusada segurou a vítima indefesa e lhe cravou a adaga no pescoço.
+5=A lâmina foi certeira e, naquele instante, ele partiu deste mundo...
+6=Isso é tudo o que o falecido vivenciou em seus momentos finais.
+7=As Revelações de Sua Benevolência pintam um retrato minucioso, vívido e fiel.
+8=(Não notei nenhum furo ali.)
+9=(Do jeito que estão, as Revelações pesam muito contra nós.)
+10=(Vou ter que examinar cada sensação do falecido com todo o cuidado.)

@@ -1,0 +1,8 @@
+0=Autópsia de Tufan Tornado
+1=Hora da morte: 12 de maio, 14h - 17h||Causa da morte: asfixia. Nada foi|encontrado nos pulmões.
+3=O envelope continha um ingresso para o|show e uma carta da vítima. A carta|trazia uma simples saudação e a|programação do show. A Ráfaga faria seu|número de balões, depois o Ventino faria|"O Glutão de Soba" e, por fim, o Mestre|Tornado apresentaria "Hora da Soba".
+6=O Mestre Tornado foi visto vivo às 16h.|O Sarraceno Trigo entrou na sala às|16h10 e saiu às 16h20.
+7=O Ventino achou o corpo da vítima ao|entrar na sala depois que o Sarraceno|saiu.
+8=Antes de o Sarraceno chegar ao teatro, a|Ráfaga estava lá fora dando bolinhos ao|cachorro dela. O cachorro enterrou as|sobras no quintal.
+10=- A vítima fazia macarrão soba do zero|  no camarim.|- A sala está coberta de farinha de|  soba.|- Há duas latas de bebida na geladeira.
+11=- A vítima fazia macarrão soba do zero|  no camarim.|- A sala está coberta de farinha de|  soba.|- Há duas latas de bebida na geladeira.|- A TV do camarim serve para acompanhar|  o palco.

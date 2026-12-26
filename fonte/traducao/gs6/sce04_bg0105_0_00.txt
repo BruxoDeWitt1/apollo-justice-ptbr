@@ -1,0 +1,15 @@
+2=Odeio essa sensação de tá sendo vigiado o tempo todo.
+3=De fato. Na minha situação atual, quanto menos me virem, melhor.
+4=Bom, não é como se tivesse um mandado de prisão internacional contra você.
+5=É, mas parece que fiz sucesso no mundo todo com aquele sequestro de avião.
+6=Dei um monte de autógrafos e tirei uma penca de selfies até chegar ao seu escritório.
+7=Peraí, o quê?
+8=Talvez achassem que o sequestro era propaganda de algum filme.
+9=Ele não tá nem aí pra gente.
+10=Por mim, tudo bem. Se me reconhecerem, só vai complicar as coisas.
+11=É... Você é conhecido como um terrorista assustador que fugiu de Khura'in.
+12=Se bem que ninguém ia acreditar que você é o lendário Dhurke de verdade.
+13=Dhurke, por que você tá segurando esse microfone?
+14=Sinto uma vontade estranha de discursar sempre que há um microfone à minha frente.
+15=Nós, os Dragões Rebeldes, haveremos--!
+16=Não, para! Para...!!!

@@ -1,0 +1,7 @@
+0=(Hmm... É meio difícil me concentrar nas [Revelações] com a visão da Sessão rolando.)
+1=(Vou tentar usar "[Pausar]" (§) para parar a visão por um tempo.)
+2=(Pronto! Pausei a visão!)
+3=(Acho que posso usar § e § para pular para outras partes da visão.)
+4=(Vou tentar levar a marca da mitamah até o painel vermelho que está piscando.)
+5=(Certo, agora que sei me movimentar nas visões da Sessão...)
+6=(...é hora de achar contradições entre as Revelações e a visão!)

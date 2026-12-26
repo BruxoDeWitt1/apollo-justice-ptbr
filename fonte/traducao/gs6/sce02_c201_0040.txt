@@ -1,0 +1,8 @@
+1=Olá? Tem alguém em casa?
+2=Sem resposta... A Sra. Em'mim deve ter saído.
+3=Bom, vou só pegar o que vim buscar.
+4=Estou de olho em você como um av'guerra, Cabeça Espetada! Nada de furtos!
+5=Eu nunca faria uma coisa dessas!
+6=Só vim buscar o que a Maya pediu!
+7=Então ande logo com isso.
+8=Eu andaria, se você parasse de me interromper...

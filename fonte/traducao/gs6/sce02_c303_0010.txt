@@ -1,0 +1,17 @@
+1=Recebemos aprovação oficial para que a acusada canalize um espírito aqui hoje.
+2=Agora, por gentileza, Srta. Fey, prossiga.
+3=...Sim, Vossa Magistratura.
+4=Não acredito nisso! Só a rainha|deve canalizar espíritos!
+5=Executem-nos! Matem os dois agora mesmo!
+7=(Vamos, Maya! Conto com você!)
+9=Estou estudando aqui em Khura'in há dois anos...
+10=...para um dia ser a mestra de [Kurain], uma aldeia de médiuns do meu país.
+11=Mas, primeiro, vou mostrar a todos os frutos do meu treinamento neste reino.
+12=(Uau, ela parece bem confiante.)
+14=Uma neófita como você jamais conseguiria canalizar um espírito.
+15=Tá, Vossa Benevolência, que tal o seguinte?
+16=Se eu conseguir, a senhora para de me chamar de neófita?
+17=Muito bem. ...SE conseguir.
+18=Ah, eu vou. Espera só pra ver!
+19=Ó espírito de Kohnfi Em'mim, que dormes no Reino Crepuscular...
+20=Retorna agora... ao mundo dos vivos!

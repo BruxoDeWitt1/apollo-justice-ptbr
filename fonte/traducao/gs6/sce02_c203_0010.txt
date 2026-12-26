@@ -1,0 +1,8 @@
+0=11 de maio|Santuário Interno
+1=Cabeça Espetada. Você já não vasculhou aqui?
+2=Ah, hmm... Pensei em dar outra olhada. Sabe, caso tenha deixado passar algo?
+3=(Melhor não contar que procuro o esconderijo secreto dos rebeldes.)
+4=Temos uma expressão lá em casa: "[Fazer um pente-fino.]"
+5=Hmm? ...Ah, sim.
+6=Você não me pega. Essa eu conheço.
+7=(Na verdade, está escrito "não faço a menor ideia" na sua cara...)

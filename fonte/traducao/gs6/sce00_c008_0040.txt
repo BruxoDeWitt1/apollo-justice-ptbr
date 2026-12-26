@@ -1,0 +1,15 @@
+0=Que prova mostra que o contorno no baú é da mão da vítima?
+1=Vossa Magistratura, dê uma olhada nesta prova!
+2=He he he. Que ligação isso tem com a mão da vítima?
+3=...B-Bem, não podemos afirmar com certeza que NÃO tem ligação... podemos?
+5=Meirinho! Traga a tesoura!
+6=N-Não! Espere! Por favor, me dê outra chance!
+7=...*suspiro* Muito bem.
+8=Mas traga a tesoura mesmo assim, meirinho. Por via das dúvidas.
+9=(É melhor eu arranjar uma prova... e rápido!)
+17=(Já sei! Esta é a prova que vai salvar a minha querida língua!)
+18=Sr. Graça, apesar do que diz sobre a minha "língua bífida"...
+19=...acontece que tenho a prova que o senhor exige.
+20=Tem?!
+21=Está bem aqui, nesta foto do crime.
+22=Está? Onde? Defesa, por favor, aponte!

@@ -1,0 +1,7 @@
+0=Seja qual for a situação, pretendo|questionar a ré com tudo o que tenho.
+1=Pois ISSO faz parte do meu credo.
+2=Então é melhor vir com tudo.
+3=Se vocês dois estiverem prontos...
+4=Está aberta a sessão...|para o julgamento de Athena Cykes.
+5=Meritíssimo...!|A defesa nasceu pronta!
+6=Tsc, tsc...|A promotoria... também está pronta.

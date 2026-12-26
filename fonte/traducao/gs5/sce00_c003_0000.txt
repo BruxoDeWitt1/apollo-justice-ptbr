@@ -1,0 +1,27 @@
+0=É simples, Meritíssimo: o Sr. Tonador estava lá quando aconteceu.
+1=Ele estava presente quando a ré rearmou a bomba.
+2=O que disse?!
+3=FOI ANTES DE O JULGAMENTO COMEÇAR.
+4=QUANDO A DETETIVE ARMAS E EU TRANSPORTÁVAMOS A BOMBA.
+5=LEVAMOS A BOMBA AO SAGUÃO PARA A DEFESA.
+6=BOMBA = PROVA. O ADVOGADO QUERIA VÊ-LA ANTES DO JULGAMENTO.
+7=Atrás de uma chance de chegar à bomba, a Srta. Woods já estava no saguão.
+8=O objetivo dela, com certeza, era rearmar a bomba e roubar o [detonador remoto].
+9=O detonador remoto?
+10=SIM. O BOTÃO QUE CONTROLA A BOMBA À DISTÂNCIA. DÃ.
+11=ESTÁ DESAPARECIDO DESDE O INCIDENTE.
+12=Detonador Desaparecido anexado ao Processo.
+13=EU TENHO PARTE DA CULPA.
+14=DEIXEI A BOMBA E O DETONADOR EM CIMA DA MALETA...
+15=...E FORAM REARMADA E ROUBADO ENQUANTO EU FALAVA COM O ADVOGADO.
+16=A ré então usou o detonador dentro do tribunal para iniciar a contagem.
+17=Como pode afirmar com tanta certeza que a bomba foi rearmada no saguão?!
+18=A bomba estava bem guardada na [maleta de transporte].
+19=A única vez que ficou fora da maleta foi naquele saguão.
+20=Logo, aquela foi a única oportunidade de alguém mexer nela.
+21=Outra pessoa, que não o Sr. Tonador, pode ter aberto a maleta e tirado a bomba.
+22=IMPOSSÍVEL. A MALETA É DE USO EXCLUSIVO MEU.
+23=ESTÁ VENDO ESTE NÚMERO AQUI?
+24=É O MEU NÚMERO DE IDENTIFICAÇÃO.
+25=E SÓ EU TENHO A CHAVE QUE ABRE A MALETA.
+26=Maleta da Bomba anexada ao Processo.

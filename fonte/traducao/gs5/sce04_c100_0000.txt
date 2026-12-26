@@ -1,0 +1,7 @@
+0=No meio do julgamento do atentado ao Centro Espacial, houve outra bomba.
+1=Ela destruiu o Tribunal n.º 4.
+2=E o Apollo ficou muito ferido, porque estava lá quando a bomba explodiu.
+3=Infelizmente, Juniper Woods foi apontada como a autora do atentado ao tribunal.
+4=A Athena e eu sabíamos que ela só podia ser inocente, então aceitamos o caso.
+5=Conseguimos limpar o nome da Srta. Woods...
+6=...mas o Apollo se feriu ainda mais ao ser agredido por Ted Tonador.

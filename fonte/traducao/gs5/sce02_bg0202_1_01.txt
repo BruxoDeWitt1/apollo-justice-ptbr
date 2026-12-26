@@ -1,0 +1,14 @@
+0=Então, conte-me dessa sua grande descoberta.
+1=Bom, não sei se é uma "grande" descoberta, mas...
+2=...achei umas digitais estranhas na [escada da piscina] ali.
+3=Certo... E o que elas têm de tão estranho?
+4=Bom, elas estão do [lado esquerdo] da escada, mas são da [mão direita].
+5=Uma pessoa não seguraria o lado esquerdo com a mão esquerda?
+6=E acho que quem deixou segurou a escada por cima, com a mão direita.
+7=Hmm... Agora que falou, é estranho MESMO. De quem será que são?
+8=Comparei com as digitais do arquivo, e são do Sr. Marlon.
+9=(Como ele deixou digitais numa posição tão incômoda?)
+10=E então, Sr. Nico, eu ajudei?
+11=Ajudou, sim. Muito obrigado, Perolinha.
+12=(Ainda não sei se têm a ver com o caso, mas vou guardar na cabeça...)
+13=Digitais da Escada anexadas ao Processo.

@@ -1,0 +1,8 @@
+0=O Tomo dos Segredos só é dado à sacerdotisa que realiza o Rito da Purificação.
+1=É esta a sua prova de que minha cliente podia canalizar Lady Kee'ra?
+2=Sim, de fato!
+3=Pois ele contém o nome verdadeiro de Lady Kee'ra, um segredo só ali revelado!
+4=Abade Em'mim...
+5=Receio que esteja enganado. Isto não serviria para canalizar Lady Kee'ra.
+6=Que disparate é esse?!
+7=S-Sr. Wright, poderia explicar?

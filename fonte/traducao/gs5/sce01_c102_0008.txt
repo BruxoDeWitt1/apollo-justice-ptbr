@@ -1,0 +1,13 @@
+0=18 de abril, 10:40|Corte Municipal - Saguão dos Réus n.º 3
+1=Ele arrebentou as algemas.
+2=É, o que foi aquilo? Já não se fazem mais algemas como antigamente.
+3=Melhor tomar cuidado, Apollo. Você despertou mesmo o samurai dele.
+4=Ainda mais depois de provar que havia um falso Tenma Taro na mansão.
+5=E qual é a daquele cara com esse teatrinho de samurai?
+6=Que bela esgrima... Aquilo não é mero teatro.
+7=Sr. Justice, é hora de eu desafiar esse promotor presidiário para um duelo!
+8=Não, espere! Vamos deixar os duelos para depois de provar a sua inocência!
+9=Hrmmm... Suponho que possa esperar.
+10=(*ai, ai* ALGUÉM lembra que isto é um julgamento?)
+11=Athena, vou lavar o rosto.
+12=Lembra do que o Blackquill disse, Apollo. Não se atrasa!

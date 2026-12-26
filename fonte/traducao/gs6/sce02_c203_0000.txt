@@ -1,0 +1,12 @@
+1=Ufa... Finalmente saí de lá!
+3=Que bom que o senhor está bem! Eu estava tão preocupado!
+4=*ganido*
+5=Sohm'bra... Aliás, o que aconteceu com ele?
+6=Ele saiu do bueiro uns cinco minutos depois que o senhor entrou.
+7=Desculpe por ele não ter ajudado muito!
+9=...E então? Encontrou algo de valor?
+10=Ah, hã... Eu tropecei e caí lá embaixo.
+11=Devo ter ficado um tempo desmaiado. [(É melhor não contar nada por enquanto.)
+12=Foi o que imaginei.
+13=(Tenho que achar aquele esconderijo secreto de que o Sr. Reb'eldi falou.)
+14=(É bom começar pelos lugares ligados ao sumo sacerdote.)

@@ -1,0 +1,17 @@
+0=Ah, Sr. Wright! Quase esqueci.
+1=Vi um casal de americanos agora há pouco.
+2=Eles tinham uns cabelos bem esquisitos, então achei que podiam ser seus amigos.
+3=...É-É mesmo? Hã...
+4=Parece que o seu amiguinho acha que todo americano tem um penteado estranho.
+5=Imagino que devamos isso a você, Wright?
+6=......... Então, como era o cabelo deles, exatamente?
+7=Tinha um moço com dois tufos de cabelo saindo da testa, que nem antenas.
+8=E uma moça com um cabelão comprido que parecia uma perna de aranha laranja gigante.
+9=Ah, parecem o Apollo e a Athena.
+10=O que eles tavam fazendo?
+11=Tavam correndo pelo bazar...
+12=...com a Guarda Real de Ga'ran atrás deles!
+13=Peraí, o quêêêêêê?!
+14=Por que estavam sendo perseguidos...?
+15=Não sei bem, mas tenho as minhas suspeitas. Só espero que eles tejam bem.
+16=D-Desculpa por não ter falado antes. É que acabei esquecendo, heh heh...

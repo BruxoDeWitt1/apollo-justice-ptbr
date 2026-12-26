@@ -1,0 +1,11 @@
+0=-- Você Não Tem Provas --
+1=Muito bem, advogado. Pintou-me como assassina só com sua lábia.
+2=No entanto, não tem prova alguma dessa teoria de mau gosto.
+3=Além disso, Dhurke podia ter cometido o crime canalizado pela Srta. Fey.
+4=Agora, encerremos esta farsa. Pela glória eterna de Khura'in e de seu povo!
+5=Compreende agora, pimenta pútrida?
+6=Não há mais sentido em defender Dhurke. Foi tudo em vão.
+7=(Desapegue-se e siga em frente... né? Pois hoje não.)
+8=Suas teorias são uma estátua de sal que se desfaz à menor brisa.
+9=Mas basta. Isso acaba aqui e agora.
+10=A defesa pode prosseguir com a acareação.

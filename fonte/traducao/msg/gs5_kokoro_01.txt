@@ -1,0 +1,9 @@
+0=Se eu vi o Tenma Taro|||| na Sala da Raposa?
+1=  Bom, quando|    abri a porta...|                  *treme*||         Eu vi... Eu vi...||
+2=         Sim!||||Agora eu lembrei!
+3=Y-Y-Yokai! Yokai!|   Bem ali,|     naquela sala!
+4=Fiquei com tanto|||| medo ao entrar|     na sala...
+5=   ...que as pernas||||falharam e eu caí|      no chão.
+6=||Ali, na Sala da|  Raposa, eu vi...     |    *treme*
+7=              ...o vereador|              morto numa mesa|| e o papai caído       | numa cadeira.
+8=   Não tinha mais|     ninguém! E isso|inclui o Tenma Taro!|

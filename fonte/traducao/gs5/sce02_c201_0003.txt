@@ -1,0 +1,12 @@
+0=21 de julho|Aquário Vento em Popa - Aquatúnel
+1=Aaaaagh! São vocês dois! A [dupla azul e amarela]!
+2=Estou furiosa com o que fizeram hoje de manhã!
+3=(Ih. Topamos com o leão-marinho antes da pinguim...)
+4=Eu escrevo a verdade. E vou achá-la com os meus próprios olhos!
+5=Não serei vencida por uma dupla azul e amarela qualquer!
+6=(Desde quando somos a "dupla azul e amarela"...?)
+7=A Athena nunca desiste!
+8=Nesse caso, deixo as perguntas com você, Athena.
+9=Muito obrigada, Widget.
+10=Bom, pelo menos é uma adversária à altura! Certo! Vamos lá!
+11=Ha ha ha. Vai se sair bem! [(Sabe, até que ser o chefe não é nada mau.)

@@ -1,0 +1,10 @@
+0=22 de setembro|Tribunal Distrital - Sala de Audiências nº 6
+1=A sessão está reaberta.
+2=......Nico! Lesinho!
+3=Cês dois vão me jogar na fogueira, né?!
+4=Não, nós dois, não. Só o Sr. Wright.
+5=N-Nico... Como cê pôde...?
+6=(Não acho mesmo que foi ele, claro, mas tenho que usar qualquer pista que der...)
+7=Sr. Beludo, existe a possibilidade de que você tenha movido a lanterna com o corpo.
+8=Então, se quiser se livrar das suspeitas, é só testemunhar.
+10=Pois bem, testemunha, seu depoimento, por favor.

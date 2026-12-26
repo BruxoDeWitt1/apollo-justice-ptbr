@@ -1,0 +1,3 @@
+0=Fechadura da Sala de Controle anexada ao Processo.
+1=Buraco de Bala anexado ao Processo.
+2=Bala anexada ao Processo.

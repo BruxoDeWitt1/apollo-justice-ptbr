@@ -1,0 +1,10 @@
+0=Depois do meu número,||||      fui visitar o|           Shisho.
+1=||||Chamei por ele do|lado de fora...
+2=||||...mas ele não respondeu.
+3=| Quando entrei no              |camarim,|                       || vi o Shisho caído sobre    |     a mesa, imóvel!       ||
+4=    Quando abri             |   a porta,                  |||  achei que ele                       |     estava dormindo.         |
+5=   Mas alguma              |coisa estava errada,        ||| então corri                      |   até ele.                   |
+6=  Levei um choque ao|vê-lo morto!                     |||  Não acreditei              |       no que vi!
+7=|   Tentei entrar no               | camarim,|            ||     mas dei uma                     |        topada na TV.           ||
+8=      Quando pus a TV |                          de volta no|                            lugar,      ||                      percebi que   |       o Shisho estava morto!
+9=      Ao vê-lo caído   |  sobre aquela                         |mesa toda                             | bagunçada...                          ||       *funga*... Ah, Shisho...|

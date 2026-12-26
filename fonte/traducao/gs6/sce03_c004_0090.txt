@@ -1,0 +1,14 @@
+0=(Qual pode ser a causa das emoções descontroladas dele...?)
+1=Hmpf. Está com dificuldades, é?
+2=Dã! Não tô achando a causa da aflição dele!
+3=Não é óbvio?!
+4=Foi aquela maldita pergunta que você fez que o tirou do sério, lembra?
+5=Ei, é mesmo...!
+10=(O Simon tem razão. A resposta da minha pergunta é que causou essa loucura!)
+11=Isto parece ser a causa do seu choque, da sua tristeza e da sua raiva, Ventino.
+12=Em cima das almofadas, eu expresso surpresa, tristeza, raiva e muito mais.
+13=Pra mim, essas expressões são só atuação.
+14=Se eu perdesse o controle disso, não ia me dar muito bem no palco, né?
+15=(Iiih. Parece que errei.)
+16=Pense de forma simples, Athena. Se pensar demais, você também enlouquecerá.
+17=(Hmm... Será que o Ventino viu alguma coisa que fez ele se sentir assim...?)

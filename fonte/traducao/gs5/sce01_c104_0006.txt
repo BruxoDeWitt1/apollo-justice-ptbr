@@ -1,0 +1,4 @@
+0=Isso mesmo. O assassino entrou no duto pela abertura fora da sala...
+1=...e deixou cair a chave lá dentro pela abertura do teto!
+2=Hrgh!
+3=Isso é um disparate!

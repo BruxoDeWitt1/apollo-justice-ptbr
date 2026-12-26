@@ -1,0 +1,4 @@
+0=(Então foi o Sr. Reb'eldi que deixou isto aqui.)
+1=O que foi, Cabeça Espetada? Parece bem interessado nessa bandeira de oração.
+2=Ah, não. Não é nada.
+3=(Quanto menos ela souber, melhor.)

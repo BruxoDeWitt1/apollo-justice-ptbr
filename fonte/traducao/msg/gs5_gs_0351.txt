@@ -1,0 +1,4 @@
+0=♪ Marujos! Terrestres à vista! ♪
+1=♪ Passem todo o ouro! ♪
+2=♪ Pilhar, saquear e festejar como reis! ♪
+3=♪ Eis a alegria de ser pirata! ♪

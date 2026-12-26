@@ -1,0 +1,10 @@
+0=-- A Acusação de Apollo Justice --
+1=Eu suspeitei que a Srta. Cykes tivesse matado Argilo Terran.
+2=As minhas suspeitas cresceram e se confirmaram com esta prova incriminadora.
+3=Além disso, só ela podia ter usado a troca de plataformas para fugir.
+4=Por isso, quero [denunciar] a Srta. Cykes por homicídio!
+6=Sr. Justice, percebe que está acusando a própria colega de assassinato?!
+7=Sim, Meritíssimo, porque foi a essa conclusão que a minha investigação me levou.
+8=Mas, Apollo... Por quê? Como é que até você suspeita de mim?
+9=............Sr. Wright, a sua acareação. Por favor.
+10=(Não entendo! O que você descobriu nestes dias para pensar assim...?)

@@ -1,0 +1,5 @@
+2=Olha quanta gente! Cercaram o templo inteiro.
+3=E parece que o Ehleh tá botando lenha na fogueira.
+4=A polícia vai ter muito trabalho com tantos manifestantes assim.
+5=Isto aqui parece um barril de pólvora prestes a explodir.
+6=É melhor a gente manter distância por enquanto.

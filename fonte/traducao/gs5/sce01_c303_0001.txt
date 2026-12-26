@@ -1,0 +1,15 @@
+0=-- O Senhor dos Demônios --
+7=............Hum...
+8=Então o réu afirma que a sala onde estava era muito escura naquela hora?
+9=Hrmm. Por estranho que seja, sim, deveras, tudo era escuridão.
+10=E a parte sobre o Tenma Taro e a Raposa de Nove Caudas estarem lá?
+11=Sim, também! Tenma Taro erguia-se no alto, e a Raposa reluzia em ouro!
+12=.........Aaaaah! Isso é maus-tratos contra advogados, Meritíssimo!
+14=Parece que as lembranças do réu não são dignas de confiança.
+15=Sim, bem, verdade seja dita, as lembranças de meu hospedeiro ainda são turvas.
+16=Como em meio sonho, aquele episódio paira em sua mente.
+17=...Apollo. Talvez eu possa ajudar aqui.
+18=Sério? Ah, quer dizer...?
+19=É, eu tô ouvindo. A [dissonância] no coração dele.
+20=Sinto uma [emoção estranha] na lembrança que o prefeito tem do incidente.
+21=Certo, só espero que isso não volte para nos assombrar... de novo.

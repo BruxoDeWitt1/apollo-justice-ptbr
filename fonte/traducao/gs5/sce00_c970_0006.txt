@@ -1,0 +1,16 @@
+0=É só olhar! Eu pego ele! [(Se bem que faz anos que não faço isso...)
+1=(Ugh, odeio admitir, mas talvez eu deva pedir uma revisão à Athena...)
+2=Hã, Athena, você lembra como se faz uma acareação, né?
+4=Calma, calma! Não se irrite! Mas que tal uma revisãozinha, só para me agradar...?
+8=Use a seta da direita para avançar até a próxima declaração.
+9=Use a seta da esquerda para voltar à declaração anterior.
+10=Preste bastante atenção no depoimento e, quando achar uma contradição...
+11=...use "[Apresentar]" (§) para abrir o Processo!
+13=Dá para procurar nele fatos que não batem com o que a testemunha disse.
+14=Quando achar algo, "[Apresente]" (§) a prova para refutar a declaração!
+15=E se nada contradisser o depoimento?
+16=Bom, aí é só "[Pressionar]" (§) a testemunha para saber mais.
+19=Você lembra direitinho do que ensinei. [(E, graças a você, agora eu também lembro!)
+20=(Não posso pedir à minha subordinada que me ensine a acarear!)
+21=(Vou ter que improvisar. Tomara que seja como andar de bicicleta...)
+22=Meritíssimo, estou pronto para acarear a testemunha!

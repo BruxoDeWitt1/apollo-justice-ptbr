@@ -1,0 +1,16 @@
+1=Que jeito de mostrar a saída...
+2=Que atrevimento o daquela mulher! Que grosseria horrível é essa?!
+3=Acho que é só o jeito dela.
+4=E por que o Apollo estava concordando com ela?
+5=(Acho que é porque eles têm algo em comum...)
+6=(O Apollo perdeu o Argilo, como a Aura perdeu a Dra. Cykes.)
+7=*ai, ai*... Estou tão preocupada com ele.
+8=Ele não está nada normal.
+9=Ele não costuma ser todo frio, sombrio e misterioso desse jeito!
+10=Acho que é verdade... [(Quer dizer que ele costuma ser bobo e desajeitado?)
+11=Vou ficar de olho nele!
+12=Ei, espere! Trucy! Volte aqui!
+13=............ [(Ela se foi.)
+14=(Hmm... E agora, o que eu faço?)
+15=(O detetive Brilhante ainda deve estar interrogando a Athena.)
+16=(Acho que vou voltar para o escritório... sozinho. *ai, ai*)

@@ -1,0 +1,17 @@
+0=18 de dezembro, 09:46|Corte Municipal - Tribunal n.º 5
+2=A defesa está pronta, Meritíssimo.
+4=(Ai. Agora que estou aqui de verdade, meu estômago está dando cambalhotas!)
+5=Ah, Sr. Wright. Faz tempo, mas é bom tê-lo de volta.
+6=Obrigado. É bom estar de volta!
+7=Para ser bem franco, achei que nunca mais o veria na bancada da defesa.
+8=Mas, agora que o senhor renasceu, por assim dizer, vejamos como se sai hoje.
+9=Bem, a-acho que o senhor verá que aprendi bastante nesse tempo, Meritíssimo!
+10=(Glup... A garganta secando... A voz... falhando...)
+11=É bom estar preparado aí, porque do nosso lado está um novo Phoenix Wright!
+12=Quer dizer, o "Belo Adormecido"? Então duvido que eu tenha com que me preocupar.
+13=Qu...! Ora, seu...! Tá bom! Acredite no que quiser!
+14=Mas anote aí: meu chefe vai tirar esse sorrisinho da sua cara em dez minutos!
+15=(Calma lá, Athena! Nada de promessas malucas, muito menos impossíveis!)
+16=Hmm. Um veredito rápido talvez não seja má ideia.
+17=Afinal, não há muito tempo numa demonstração!
+18=Pois bem, Sr. Graça. Conte-nos sobre o incidente, por favor.

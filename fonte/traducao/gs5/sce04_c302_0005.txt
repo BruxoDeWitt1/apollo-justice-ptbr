@@ -1,0 +1,6 @@
+0=............Lá vai ele.
+1=Nããããããããããããão! Deixamos o promotor Blackquill bravo!
+2=E agora, o que vamos fazer, Sr. Advogado?!
+3=(Não há muito o que POSSAMOS fazer...)
+4=...Detetive Brilhante? Posso perguntar mais um pouco sobre aquele caso antigo?
+5=Bom, acho que agora não faz mais diferença... O que quer saber?

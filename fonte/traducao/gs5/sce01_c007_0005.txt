@@ -1,0 +1,14 @@
+0=Prefeito Tenma, o horário de visitas acabou.
+1=Parece que esta reunião está encerrada.
+2=.........Apollo, acha mesmo que o Tenma Taro que a Azarina viu é o assassino?
+3=Não sei. Só sei que monstros não existem.
+4=E aquela matéria do jornal?
+5=Será que o assassino soltou o Tenma Taro para fazer o trabalho sujo?
+6=Ah, qual é! Para começar, nem havia Tenma Taro para soltar!
+7=É, mas os únicos suspeitos da polícia agora são o prefeito e um yokai.
+8=(Amanhã devemos acabar discutindo no tribunal se havia um yokai envolvido.)
+9=*ai, ai* Já consigo ver a cara de descrença do juiz.
+10=Apollo? Você tá bem?
+11=Estou ótimo! Estou ótimo! Eu, hã... Vou pensar em alguma coisa!
+12=(É bom mesmo, porque não dá para dizer que o assassino foi um demônio voador.)
+13=(Só tenho uma certeza: o julgamento de amanhã vai ser daqueles.)

@@ -1,0 +1,16 @@
+0=O senhor diz que o cajado do Tenma Taro tilintaria?
+1=Pois eu digo que a sua história não bate.
+2=Há algo que a defesa queira compartilhar com o tribunal?
+3=Sr. Furtado, o senhor diz que não viu o Tenma Taro no dia do incidente.
+4=Então por que acabou de supor que ele estaria com um cajado?
+6=É que o Tenma Taro que a Azarina viu tinha um cajado nas mãos.
+7=E ela descreveu o som como o senhor: um tilintar.
+8=Tá, ele tava com um cajado. E daí?
+9=Daí que o Tenma Taro não usa cajado. Não normalmente.
+11=Este é o [único documento conhecido] que retrata o Tenma Taro.
+12=Há algum cajado neste desenho, Sr. Furtado?
+13=Tem razão! Não há cajado! Nem bengala, nem bastão!
+15=Então por que a testemunha acha que o Tenma Taro usa um cajado?
+16=Acredito que a resposta vai derrubar o caso da promotoria pela base!
+17=.........Ora, ora, ISTO está ficando interessante.
+18=Muito bem, Sr. Justice, mostre ao tribunal aonde quer chegar.

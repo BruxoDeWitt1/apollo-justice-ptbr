@@ -1,0 +1,10 @@
+0=Vamos resumir o que sabemos até agora.
+1=O orbe está quase certamente dentro desta caixa que não conseguimos abrir.
+2=Quanto a esta caverna, não parece haver saída nenhuma.
+3=Nnrgh... A gente tá TÃO perto do orbe...
+4=Ah, vamos, filho. Não fique assim. É só um pouquinho de azar. Só isso.
+5=Pouquinho? O Murphy ligou. Quer a lei dele de volta.
+6=O que não nos mata nos fortalece, não é? Hah-ha ha ha ha ha!
+7=(Como ele consegue rir numa hora dessas?)
+8=Estamos presos aqui por ora, então podemos muito bem tentar abrir isto.
+9=Tá, vamos ver com o que a gente tá lidando.

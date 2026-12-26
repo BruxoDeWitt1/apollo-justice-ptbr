@@ -1,0 +1,13 @@
+0=-- Por que Eu Tava no Santuário Interno --
+1=Naquela noite, eu tava passeando pelo céu noturno com o meu parapente caseiro.
+2=Mas, bem quando eu chegava perto do Monte Poniponi, aconteceu uma coisa terrível!
+3=Um acidente me obrigou a fazer um pouso de emergência no Santuário Interno!
+4=No pouso, bati a cabeça e perdi a memória!
+5=Então, viu? Fui parar no Santuário Interno por puro acidente!
+6=Sr. Imoh, você nada mencionou disso no interrogatório prévio.
+7=Fazer o quê?! Eu só tô lembrando agora!
+8=Continue com esses depoimentos desleixados, e irá para o [Inferno das Cutículas]...
+9=...onde lhe arrancarão cutículas sem parar por oitocentos milhões de anos.
+10=HUU-HÁÁÁÁÁÁ! ...Essa eu dispenso!
+11=(Parece que isso pegou o promotor Sahdmadhi desprevenido.)
+12=(É a minha chance de fazer picadinho da argumentação dele!)

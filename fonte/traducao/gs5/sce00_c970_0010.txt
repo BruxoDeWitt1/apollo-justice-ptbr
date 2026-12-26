@@ -1,0 +1,11 @@
+4=A Junie está sofrendo por ter que lembrar da explosão assim...
+5=Será que a promotoria não vê que ela nem consegue falar?!
+6=(Assim não vai dar... Ei, espera aí!)
+7=(Se ela não consegue nos dizer o que quer, só há uma coisa a fazer!)
+8=(Sim, é a hora perfeita para usar o poder da Athena!)
+10=(Com a audição especial dela, dá para descobrir o que a testemunha sente.)
+11=(Em resumo, ela identifica as [emoções] pelo tom de voz da pessoa.)
+12=(Numa hora destas, só me resta confiar na Athena e na habilidade dela.)
+13=Athena, preciso que faça uma coisa por mim.
+14=Quero que use a psicologia analítica que estudou...
+15=...e ouça o [VERDADEIRO depoimento] da Srta. Woods.

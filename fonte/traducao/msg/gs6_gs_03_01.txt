@@ -1,0 +1,6 @@
+0=Hora de acordar, 201.|Temos mais perguntas.
+1=|Soem o alarme! O prisioneiro 201 fugiu!
+2=Pois é, com o Ehleh de volta às|ruas, tudo vai melhorar pra gente.
+3=Fala baixo! Você QUER que aquele|caçador de rebeldes ache a gente?
+4=|Ah, vai. A gente é peixe pequeno perto do...
+5=|Aaaagggh!

@@ -1,0 +1,9 @@
+0=A defesa solicita uma análise de digitais nesta prova!
+1=Talvez nos diga de quem ela é!
+2=Interessante... Então espera achar ali as digitais do yokai?
+3=Muito bem, peço um breve recesso até saírem os resultados.
+4=Não precisa, Vossa Calvície. Temos as digitais de todos os presentes na mansão.
+5=Chamou, promotor Blackquill?!
+6=(.........Dá para ser mais pau-mandado?)
+7=Bobo Brilhante! Analise as digitais disto. Tem três minutos.
+9=Muito bem, então. Acho que vamos esperar aqui mesmo.

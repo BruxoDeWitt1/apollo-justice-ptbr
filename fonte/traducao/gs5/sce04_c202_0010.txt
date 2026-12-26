@@ -1,0 +1,10 @@
+0=Se trocaram mesmo as plataformas, pode ter registro disso em algum lugar.
+1=Neste momento, a Plataforma 1 e o Museu Espacial estavam trocados.
+2=Então o corredor depois da porta devia ser o do Museu Espacial.
+3=Vejamos. Esta é uma imagem do corredor da Plataforma 1.
+4=O senhor vê alguma diferença em relação ao vídeo de segurança?
+5=Hã? [(O n-[número no chão[...!)
+6=Ora, quem diria? Parece que temos provas, afinal, promotor Blackquill.
+7=............E se for só mais um blefe?
+8=Ah, não se preocupe. Está tudo aqui.
+9=Bem aqui, neste vídeo.

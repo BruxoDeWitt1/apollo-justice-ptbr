@@ -1,0 +1,16 @@
+0=Jurei regenerar o promotor Blackquill e devolvê-lo à sociedade...
+1=...então não posso só ver as emoções o dominarem, enquanto ele destroça o réu!
+2=No tribunal, só vocês podem detê-lo.
+3=O senhor se importa mesmo com o promotor Blackquill, né, detetive?
+4=Deixe o tribunal conosco. [(Também não queremos um veredito de culpado!)
+5=Eu esperava que dissesse isso! Sou muito grato a vocês dois!
+6=Para agradecer, dou mais uma informação. É sobre a testemunha ocular.
+7=Há pouco, eu a vi perto da [entrada do Centro Espacial].
+8=S-Sério?! Então vamos atrás dela, Sr. Wright!
+9=Obrigado aos dois. Estou bem melhor agora que desabafei.
+10=Vou me esforçar em dobro para achar a prova perfeita para vocês!
+11="Na justiça nós confiamos" no três! Um, dois, três! Na justiça nós confiamos! Tchau!
+12=...Lá vai ele.
+13=(Espere, era para a gente dizer "Na justiça nós confiamos" também?)
+14=Vamos ver essa testemunha agora!
+15=Certo. Rumo à entrada do Centro Espacial!

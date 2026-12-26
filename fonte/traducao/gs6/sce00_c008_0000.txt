@@ -1,0 +1,16 @@
+0=A defesa gostaria de examinar o baú do tesouro!
+1=Pode haver nele vestígios que mostrem que a vítima o segurou.
+2="Pode"? É bom que ache algo mais definitivo do que isso, defesa.
+3=S-Sim, senhor, Vossa Magistratura!
+4=Muito bem... Meirinho! Traga o baú do tesouro!
+5=Aqui está, defesa. Pode examiná-lo à vontade.
+6=(Se eu não achar nada agora, todo o meu argumento vai por água abaixo.)
+7=(E, além disso... tem aquele pequeno detalhe da tesoura de língua...)
+8=(Tenho que achar alguma coisa! Tenho que achar!)
+9=(Agora, deixa eu ver se lembro como se faz isso...)
+10=(Posso girar a prova com §.)
+11=(Também posso usar § e § para aproximar e afastar, para ver melhor.)
+12=(E, se eu me enrolar demais...)
+13=(...posso usar "[Reiniciar]" (§) para voltar tudo ao estado inicial.)
+14=(É melhor vasculhar cada centímetro deste baú com cuidado...)
+15=(...e examinar com § os detalhes de qualquer coisa interessante.)

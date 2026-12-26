@@ -1,0 +1,16 @@
+0=Falando nas estátuas, ainda não sabemos como quebraram.
+1=Mas, se a gente supuser que o corpo bateu nelas...
+2=...isso também explica o barulhão que ouvimos na sala de espera.
+3=Oh, agora que mencionou...
+4=...a senhorita e o Sr. Wright foram ao palco depois de ouvir o barulho, correto?
+5=Interessante... Muito interessante. Mas posso fazer só uma pergunta?
+6=Quando foi que ouviram tal barulho?
+7=Foi um pouco depois do começo da simulação.
+8=O Sr. Wright e eu távamos quase morrendo de tédio na sala de espera, quando... Ah!
+9=Precisamente. Se o barulho foi mesmo quando moviam o corpo...
+10=...então ocorreu [durante a simulação]!
+11=(Uf. Então o corpo não podia tá lá antes do começo da simulação.)
+12=É que, logo antes de a simulação começar... eu vi o [corpo].
+13=(Ele disse que viu o corpo [antes da simulação]. Se for assim...)
+14=(...a minha tese de que moveram ele [durante a simulação] não se sustenta!)
+15=(Contradição idiota! Vai acabar comigo e com o nosso caso!)

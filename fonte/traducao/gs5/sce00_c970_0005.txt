@@ -1,0 +1,8 @@
+2=NOME DA BOMBA: HH-3000. ACIONADA POR TIMER OU CONTROLE REMOTO.
+5=Hmm. HH-3000... Então esse é o nome da bomba que estava nesta coisa, é?
+6=Se não me dissesse, eu jamais saberia que havia algo assim escondido aqui.
+9=ATÉ UM MACACO FARIA ISSO. CERTAMENTE A RÉ CONSEGUIRIA.
+10=Entendo. Bem, Sr. Wright, pode começar sua acareação.
+11=(Hora da [acareação]! É aqui que a verdadeira batalha começa!)
+12=Pega ele, Chefe! Mostra o famoso estilo Phoenix Wright!
+13=Solta as acusações malucas e os blefes descarados que todo mundo adora!

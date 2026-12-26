@@ -1,0 +1,16 @@
+0=-- Meu Álibi Perfeito --
+1=Eu estava na emissora na hora da apresentação no Penrose.
+2=Ocupado com outro programa de TV. Não tinha tempo a perder com o show de mágica.
+3=Perguntem à minha equipe, se duvidam.
+4=E aí está: um álibi simples e perfeito. Sem truques. Sem artifícios. Só a verdade!
+5=Compreendem agora, talvez?
+6=Só honrei o teatro com minha presença [depois do incidente].
+7=Então como eu poderia ter cometido o assassinato?
+8=(Hmm... A equipe dele disse mesmo que ele estava na emissora...)
+9=(...então parece mesmo um álibi à prova de tudo...)
+10=Mas não pode ser. Se ele é o assassino, tinha que estar no teatro.
+11=Tem que haver um furo em algum lugar dessa história...
+12=He he he. Garanto que não há furos no palco do Mr. Ério.
+13=Sem truques, sem artifícios. Magia de verdade não precisa de alçapão para escapar!
+14=Aproveitem meu show ao máximo...
+15=...e o meu álibi verdadeiro!

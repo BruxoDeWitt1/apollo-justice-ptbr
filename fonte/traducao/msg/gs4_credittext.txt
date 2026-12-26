@@ -1,0 +1,15 @@
+0=■Direção
+1=■Planejamento
+2=■Design/Arte
+3=■Gráficos
+4=■Gráficos de cenário
+5=■Programação
+6=■Música
+7=■Efeitos sonoros
+8=■Animação
+9=■Tradução
+10=■Localização
+11=■Agradecimentos especiais
+12=■Produção
+13=■Produção executiva
+14=■Criação original/Direção da série

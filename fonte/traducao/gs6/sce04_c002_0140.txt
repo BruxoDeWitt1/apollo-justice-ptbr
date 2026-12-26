@@ -1,0 +1,8 @@
+0=Tá, vamos repassar o que a gente descobriu até agora.
+1=Onde quer que o Dr. Lógico tenha ido, ele precisou de capa de chuva.
+2=E é um lugar onde cresce este musgo brilhante.
+3=Alguma ideia de onde pode ser, Sargento?
+4=Negativo, camarada. Lamento dizer que minhas informações são escassas nessa.
+5=Ando ocupado com minha estratégia de defesa do cerco desde que viemos para a aldeia.
+6=Bem, filho, parece que não temos outra escolha.
+7=Teremos que perguntar aos moradores se conhecem um lugar assim.

@@ -1,0 +1,14 @@
+0=Então eu procuro emoções inesperadas e reações que não são naturais, né?
+1=Isso, emoções e reações que não combinam com o conteúdo do depoimento.
+2=Quando achar uma, não deixa de me mostrar.
+3=E lembra de não olhar as reações emocionais dele isoladas.
+4=Às vezes, é importante ver como elas mudam de uma declaração pra outra.
+5=Tá, vou tentar.
+6=Hmm... Essa emoção não é tão estranha, considerando a declaração...
+7=Apollo, você só tá olhando as emoções de cada declaração isolada?
+8=É muito importante procurar variações entre as declarações também.
+9=Ah, é. Valeu por lembrar, Athena. [(Tá, vamos tentar de novo.)
+10=Que estranho... Você ficou chocado quando achou o corpo do seu pai...
+11=...mas nem de longe tão chocado quanto ao ver o Sr. Reb'eldi.
+12=O normal seria a morte do pai causar um impacto muito maior.
+13=...Fogo inimigo! Impacto direto!!!

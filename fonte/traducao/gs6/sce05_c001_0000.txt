@@ -1,0 +1,13 @@
+0=21 de setembro|Parque Engrenelli - Doca de Atracação
+1=Então este é o Parque Engrenelli... mas cadê o salão de festas?
+2=O salão? Ah, é...
+3=......Uau! Olha só ali!
+4=O-O quê? O que foi?
+5=Acabei de avistar uma gatinha! Não me espera, Nico!
+6=Peraí! Cadê o salão de festas?!
+7=Foi mal, Nico! Um homem tem que parar e cheirar as flores quando elas aparecem!
+8=Afinal, eu sou um artista!
+9=Ô, moçaaaa! Uhuuuuuuuuu!
+10=Argh. Achei que ele ia me levar pra cena do crime!
+11=Ah, fazer o quê. Com certeza ele volta de fininho quando levar um fora.
+12=Até lá, vou dar uma olhadinha por aqui.

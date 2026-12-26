@@ -1,0 +1,7 @@
+42=Athena, você não acha que esta emoção tá meio fora de lugar?
+43=Hmm... Pela minha análise, a probabilidade de essa emoção estar fora de lugar é...
+44=...de -120%.
+45="-120%"? Era mais fácil dizer logo: "Sem chance, meu filho!"
+46=Era mesmo, mas eu tava tentando ser legal!
+47=(Bom, também não precisa ser tão direta...)
+48=Tá bom, tá bom. Vou procurar outra emoção, então.

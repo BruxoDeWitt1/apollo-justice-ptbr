@@ -1,0 +1,10 @@
+0=Obrigado, Sr. Estrela. O senhor ajudou mais do que imagina.
+1=Se a gente provar que tinha essa [terceira pessoa] no local e que foi ela...
+2=...o senhor fica livre de qualquer suspeita!
+3=A chave vai ser identificarmos ou não essa terceira pessoa no tribunal amanhã.
+4=Pelo menos agora temos um ponto de partida, e isso já é ótimo.
+5=(Devia arrumar um pouco as provas, antes que me tomem por acumulador...)
+6=Provas irrelevantes organizadas.
+7=Agora que a gente tem um fiozinho de esperança, me deu uma fome!
+8=Que tal a gente voltar para o escritório e comemorar já, adiantado?!
+9=(Para quem tem tanta empatia, às vezes você é surpreendentemente insensível...)

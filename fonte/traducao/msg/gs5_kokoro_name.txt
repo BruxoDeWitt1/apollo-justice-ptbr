@@ -1,0 +1,17 @@
+1=Monstro Gato numa Roda de Fogo
+2=Monstro Parede
+3=Cão-Guaxinim
+4=Monstros Xícara
+5=Fantasmas Bola de Fogo
+7=Navarro
+9=Plateia
+11=Buccaneri
+12=De Pluma
+13=Machado
+14=Camarim
+15=Figurino
+16=Aparelho
+17=Dublê
+18=Matto
+19=Corte
+25=Dra. Cykes

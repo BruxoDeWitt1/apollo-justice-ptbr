@@ -1,0 +1,13 @@
+0=...tem uma coisa muito mais urgente!
+1=Acho que esta foto merece um exame melhor!
+2=(Só queria que desse pra ver mais do que escuridão e mais escuridão.)
+3=Talvez dê pra ver mais detalhes com uns ajustes na imagem.
+4=Vamos perguntar se a Ema pode ajudar.
+5=Meirinho, por favor, convoque a detetive Celestini ao tribunal.
+6=Aqui tá. Consegui uma imagem bem mais nítida aumentando o brilho.
+7=Hm? O que é isso bem aqui?
+8=Um ferimento? Não, peraí... Acho que é uma cicatriz de queimadura.
+9=Foto da Canalização atualizada no Processo.
+10=.........Um momento.
+11=Vossa Eminência...
+12=A senhora não tem uma cicatriz assim no peito.

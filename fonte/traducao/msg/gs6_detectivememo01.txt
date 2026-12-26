@@ -1,0 +1,5 @@
+0=Teatro Penrose - Morte de um Mágico
+4=Idade: ??
+5=- O corpo da vítima foi achado num|  caixão no show de mágica da Trucy.|- Acredita-se em acidente ligado|  à mágica.
+6=Teatro Penrose - Assassinato de um Mágico
+7=- O corpo da vítima foi achado num|  caixão no show de mágica da Trucy.|- Não sei por que virou assassinato.

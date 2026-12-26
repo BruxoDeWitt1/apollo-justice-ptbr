@@ -1,0 +1,15 @@
+0=23 de setembro, 8h50|Tribunal Distrital - Saguão dos Réus nº 3
+1=(Então o que a gente descobriu ontem é que o Ícaro tava na cena do crime.)
+2=(Só espero conseguir dele um depoimento que chegue ao cerne da questão...)
+4=Bom dia, Ellen.
+5=Olha, talvez você não goste do resultado do julgamento de hoje...
+7=N-Não me diga que ainda pensa em seguir esse caminho?!
+8=O Ícaro é inocente! Não podem condená-lo! Que me condenem no lugar dele!
+9=E-Ellen, por favor! Tenta se controlar!
+13=Acredito no Ícaro de todo o coração!
+14=Como ousa duvidar dele?!
+15=Não importa qual dos dois seja condenado hoje...
+16=...vai ser arrasador pra Ellen, né...?
+17=A gente só pode fazer tudo o que der. É o melhor que dá pra fazer, sabe...?
+18=O julgamento já vai começar, Sr. Wright.
+19=Certo. Vamos, Maya.

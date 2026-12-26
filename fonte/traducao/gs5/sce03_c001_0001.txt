@@ -1,0 +1,10 @@
+1=Este palco é para algum show? Me lembra um pouco um tribunal.
+2=Espere, Athena. Atrás do banco das testemunhas!
+5=Professora Corte! Está me ouvindo?! Professora!
+6=Espera, essa é... é com ela que a gente ia se reunir?!
+8=Parece que cancelaram a nossa reunião por nós.
+9=Não pode ser! Isso... Isso não pode ser verdade...!
+10=Chamei a polícia. Deve chegar logo. ...Também vou avisar todo mundo no auditório.
+11=Não, espere. Vão saber logo, quando a polícia chegar.
+15=Vamos dar uma olhada por aqui enquanto a cena está intacta.
+16=Mas...... Tá, o senhor é quem manda.

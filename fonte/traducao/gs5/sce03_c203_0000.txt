@@ -1,0 +1,9 @@
+0=25 de outubro|Academia Têmis - Corredor do 1º Andar
+1=Ei! Olha o Heitor ali!
+2=Heitor, a gente queria uma palavrinha, se não se importa.
+3=Se fosse com o Sr. Wright, claro, mas com vocês dois? Bah...
+4=(Eu sabia. Tem uma pontinha de dissonância na voz do Heitor.)
+5=Não vai se livrar tão fácil.
+6=Afinal, é um possível suspeito e ainda confessou no tribunal.
+7=Tanto faz. Então, o que querem de mim?
+8=Mas sejam breves. Não tenho muito tempo, e imagino que vocês também não.

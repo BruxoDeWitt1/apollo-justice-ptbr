@@ -1,0 +1,10 @@
+0=Parece que o nosso tal yokai não passa de um grande encrenqueiro.
+1=Diga, Sr. Furtado, o que fez depois de fugir para o vestíbulo?
+2=Tirei a fantasia rapidinho. Àquela altura, só ia dar encrenca!
+3=E onde está a fantasia agora?
+4=Sei lá eu. E num é culpa minha se ocês nunca achar.
+5=A polícia revistou cada canto. Não restou fantasia de yokai na mansão.
+6=(E se foi jogada para fora da mansão? ...Ah!)
+7=Não pode ser! Mas talvez, quem sabe...!
+8=Parece que a defesa teve uma ideia. Vamos, Sr. Justice, diga!
+9=Certo, é isto que eu acho...

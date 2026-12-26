@@ -1,0 +1,14 @@
+0=Testemunha, diga seu nome e sua profissão, por favor.
+1=Me chamo Furtado, Flávio Furtado, caseiro da Mansão Kyubi.
+2=Ah, e... Isso é pro senhor, Vossa Senhoria. Só uma lembrancinha.
+3=Minha nossa, que belo par de sapatos! E basta "Meritíssimo", Sr. Furtado.
+4=...Ah! Esses sapatos de novo!
+5=Hã... Eles não são do detetive Brilhante?
+6=Não me diga que o Furtado roubou de novo.
+7=É tudo seu, seu Meritíssimo.
+8=O quê?! Mas parecem caríssimos.
+9=É, caro demais pra mim, mas acho que combina com alguém igual ao Meritíssimo.
+10=Hmm... É muito gentil, mas a ética jurídica não me permite aceitar presentes.
+11=Ah, que ética que nada. Se quiser, pega. Até lustrei eles pro senhor.
+12=Lamento pelos sapatos, Sr. Furtado, mas o seu depoimento eu ACEITO.
+13=O tribunal quer saber se o senhor viu o Tenma Taro no vestíbulo após o crime.

@@ -1,0 +1,4 @@
+3=Olha o detetive Brilhante! Ainda parece perdido, mesmo num corredor reto.
+4=Então tomara que ele também ainda esteja a fim de cooperar.
+5=Se ele não cooperar, vou ter que usar os meus poderes nele.
+6=(...Está falando daquele número da "donzela em perigo"?)

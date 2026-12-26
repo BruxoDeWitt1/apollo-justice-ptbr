@@ -1,0 +1,17 @@
+0=-- A Verdade --
+1=A verdade é que eu fui pro mirante com o Pierce.
+2=É por isso que o meu nome não aparece no registro de entrada do porão.
+3=Eu tava muito ferido da facada, mas tava desesperado.
+4=Quando a gente chegou lá, já tinha acabado tudo.
+5=(Bom, isso não me ajuda em nada...)
+6=Sr. Engrenelli, já escondeu informações de nós repetidas vezes.
+7=Quem pensa que é para tratar este tribunal com tamanho desrespeito?!
+9=...Dito isso, agradeço o depoimento que acaba de dar.
+11=Graças a você, sabemos agora por que seu nome não aparece no registro.
+12=Já não há mais contradições no depoimento da testemunha!
+13=Arngh...!
+14=Esse é o Sr. Edgeworth! Nunca deixa uma ponta solta!
+15=Tá tudo bem, Nico?
+16=Eu não diria que a situação tá "bem"...
+17=De algum jeito, vou ter que arrancar dele uma informação que abra uma brecha.
+18=(Se é que eu consigo...)

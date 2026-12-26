@@ -1,0 +1,16 @@
+0=O assassinato da mãe da Athena...
+1=...por acaso teve alguma ligação com o lançamento da HAT-1?
+2=O quê? Ora, sim... teve.
+3=Se bem me lembro, foi na véspera do lançamento.
+4=Como eu suspeitava...
+6=(Então é desse assassinato que o diretor Cosmos falava...)
+7=(Será que o crime pelo qual o promotor Blackquill foi condenado...)
+8=(...é o assassinato da mãe da Athena...?)
+9=Há uma chance de a morte dela ter alguma ligação com este caso.
+10=T-Tem?
+11=Obrigado por toda a ajuda, Srta. Woods. E, por favor, tente não se preocupar.
+12=Não vou deixar nada acontecer com a Athena.
+13=Obrigada, Sr. Wright! Sei que vai cuidar bem dela.
+14=Então temos que investigar o [laboratório de robótica] e falar com a Athena.
+15=É muita coisa, papai. Tomara que dê para fazer tudo hoje...
+16=Então, primeiro, o Centro de Detenção. Antes que acabe o horário de visitas!

@@ -1,0 +1,12 @@
+0=...O sumo sacerdote voltou para o Reino Crepuscular.
+2=Tô me sentindo ótima! Acho que isso quer dizer que ele não deixou arrependimentos.
+3=Ah...! Mas e o julgamento, Nico?
+4=...Acabou.
+5=Foi uma triste realidade nascida do amor, e uma tragédia nascida da Lei CD.
+6=Bem, não vejo necessidade de prosseguir com este julgamento.
+7=A acusação tem algo a dizer?
+8=Sr. Phoenix Wright...
+9=Tenho uma dívida com você, que um dia pagarei no tribunal.
+10=Passo agora ao veredito de hoje, que anula o do julgamento de ontem.
+11=Quanto a todas as acusações, atuais e anteriores, que pesam sobre eles...
+12=...declaro a acusada, Maya Fey, e seu defensor, Phoenix Wright...

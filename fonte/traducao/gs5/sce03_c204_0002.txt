@@ -1,0 +1,16 @@
+0=Bom, acho que já examinamos quase tudo o que dava.
+1=Aliás, o promotor Blackquill lhe contou algo sobre o julgamento de amanhã?
+2=Na justiça nós confiamos! Não adianta tentar arrancar mais nada de mim!
+3=Agora que sabemos que o relógio estava uma hora adiantado...
+4=...voltamos à estaca zero quanto ao que a suspeita fez naquele dia.
+5=Hmm... Qual será o argumento principal agora?
+6=Eu chutaria como o corpo foi movido, mas o promotor tem planos próprios.
+7=Ah, é? Tem mesmo...?
+8=Hum, detetive Brilhante...
+9=Por mais que tentem, não digo mais uma palavra sobre a investigação!
+10=Não, não ia perguntar isso. Só queria saber se o senhor viu a Robin.
+11=Ah, a Srta. Robin Machado?! Ela estava aqui agora há pouco!
+12=E murmurou algo sobre ver vídeos no [auditório].
+13=(Vídeo? Que vídeo?)
+14=Obrigado, detetive. ...Athena, acho bom passarmos no auditório.
+15=Certo, vamos!

@@ -1,0 +1,3 @@
+0=Como podem ver, não há o que discutir.
+1=Protesto!
+2=Ora, mas é você...!

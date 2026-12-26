@@ -1,0 +1,12 @@
+0=-- Canalizando o Ministro --
+1=Hã... Não faço ideia do que tá acontecendo, mas...
+2=...sei que não canalizei o ministro Inga!
+3=Nem tive chance de fazer uma coisa dessas.
+4=E eu nunca ia colaborar quietinha com o plano de um criminoso.
+5=Se bem que com algumas coisas eu até colaboraria quietinha...
+6=Hmm... Parece que a testemunha não acredita ter canalizado o ministro da Justiça Inga.
+7=E, se as palavras dela forem verdade, defesa, seu argumento inteiro cai por terra.
+8=Compreende isso, não?
+11=(Não parece que a Srta. Fey tá mentindo.)
+13=A Maya tava escondendo alguma coisa agora há pouco.
+14=Então é melhor eu cavar um pouco e tentar fazer ela se abrir comigo primeiro.

@@ -1,0 +1,15 @@
+0=Eu vou defender a Juniper amanhã.
+1=Se estiver tudo bem para o senhor, Prof. Meyos.
+2=Minha maior preocupação é se conseguirá derrotar aquele promotor.
+3=...Mas não tentarei impedi-la. Assistirei da galeria.
+4=E aguardo ansioso para ver que resultados os seus métodos trarão.
+5=Boa sorte amanhã. Agora, se me dão licença.
+6=Thena... Me desculpa. De verdade.
+7=Queria ter confiado em você desde o começo.
+8=Você tem que revelar a verdade amanhã. Sei que consegue.
+9=Não se preocupe. Já sabemos que a principal prova da acusação é falsa.
+10=E, graças a você, descobrimos o motivo também.
+11=Vamos dar tudo de nós, Athena. Que amanhã seja o dia em que a Juniper fica livre!
+12=Não aceito menos que isso!
+13=(Agora tá tudo pronto. O que poderia dar errado desta vez?!)
+15=(Tô com uma sensação estranha, um mau pressentimento... Tomara que não seja nada.)

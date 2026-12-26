@@ -1,0 +1,8 @@
+0=Parece que você descobriu alguma coisa, Apollo.
+1=É que, se a acusação contra a Athena se baseia nas digitais do isqueiro...
+2=...acho que devíamos repensar a credibilidade da própria prova.
+3=Quer dizer que acha que este isqueiro pode ser uma prova forjada?!
+4=Isso mesmo. Pode ser parte de um plano maior do Brilhante.
+5=Ele fez algo fora do comum enquanto eu estava por conta própria?
+6=...Consigo pensar em algumas coisas.
+12=(Se supusermos que ele armava uma grande armadilha desde o começo...)

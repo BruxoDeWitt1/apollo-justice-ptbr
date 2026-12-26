@@ -1,0 +1,8 @@
+0=21 de julho|Agência Wright
+2=Uau! Você tirou o celular do Sr. Nico da calcinha mágica! Que incrível!
+3=Hi hi. E este foi o show de mágica da Trucy! Até a próxima!
+4=Muito bem, Trucy. Você sempre impressiona. Nem imagino como fez isso.
+5=Voltamos... Ah, Perolinha! Veio nos visitar?
+6=Hi hi. Oi, Sr. Nico. Não está sentindo falta de nada...?
+7=Hã, obrigado... [(Direto da velha calcinha mágica, é...)
+8=Como vai a investigação, Sr. Wright?

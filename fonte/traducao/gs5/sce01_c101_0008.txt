@@ -1,0 +1,9 @@
+0=Detetive Brilhante, o seu senso de justiça não tem nada de justo!
+1=O que é isso?! Ousa questionar a minha justiça de novo?!
+2=Sim, e vou provar.
+3=Dê uma olhada nesta foto.
+4=Esta... é a foto da cena do crime. E o que ela prova, exatamente?
+5=Prova [quando] as penas e as pegadas foram plantadas.
+6=Mas eu já disse, foram plantadas antes do assassinato!
+7=O réu plantou as provas do yokai e foi nocauteado enquanto matava a vítima!
+8=Mas isso seria impossível.

@@ -1,0 +1,12 @@
+0=Esta prova mostra que a Srta. Machado já conhecia o conteúdo do roteiro.
+1=Hmm... E em que baseia essa afirmação?
+2=Não entendi! Por que está inventando coisas?
+3=Ai, Athena! Que F-E-I-O!
+4=Sim, isso M-E-S-M-O!
+5=D-E-S-C-U-L-P-A!
+6=Gente, vocês dois! Que F-O-F-U-R-A!
+7=Ora, obrigado! Erhm, mas receio ter que dar uma penalidade à Srta. Cykes.
+8=(Quando a Robin comentou sobre o corpo na simulação...)
+9=(...foi como se dissesse que a professora usava o agasalho de sempre.)
+10=(Não é algo que se espere que ela diga, a não ser que...!)
+11=...O roteiro da simulação?

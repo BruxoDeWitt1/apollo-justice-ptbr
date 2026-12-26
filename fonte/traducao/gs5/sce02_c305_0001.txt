@@ -1,0 +1,15 @@
+0=(A Sasha poderia ter mostrado esses dois truques à testemunha?)
+1=Como disse o promotor Blackquill... a Srta. Buccaneri também poderia.
+2=...Exatamente como afirmei!
+3=E não é muito mais natural supor que foi a ré quem fez isso?!
+4=............Hã?
+5=Hmm, sim. Também me parece ser o caso.
+6=...E-Espere! Posso retirar?! Por favor, deixe-me tentar de novo!
+7="Retirar"?! "Tentar de novo"?! Sr. Wright, quer zombar do meu tribunal?
+8=(...Mas espere. Será que a Sasha conseguiria criar as mesmas condições?)
+9=Mas, pensando bem, duvido que a Srta. Buccaneri criasse as mesmas condições.
+10=E com que base afirma isso?! Se quer me desafiar, mostre a espada!
+11=(Pode deixar... A minha espada está em punho!)
+12=Não, acho que a Srta. Buccaneri não criaria as mesmas condições do culpado.
+13=Está me desafiando? Espero que sua espada esteja afiada...
+14=Mostre-me a sua habilidade com a espada!

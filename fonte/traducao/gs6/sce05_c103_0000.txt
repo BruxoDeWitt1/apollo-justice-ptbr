@@ -1,0 +1,11 @@
+0=-- O Nico é um Babacão! --
+1=Nico, seu babaca bobão fedorento!
+2=Como cê duvida do seu melhor amigo?! A gente se conhece desde o primário!
+3=P-P-Pois fica sabendo, meu chapa! Nossa amizade acabou!
+8=......Bem, vá em frente, Sr. Wright. Ele é todo seu.
+9=Por que eu?!
+10=Foi você quem o chamou para depor, então a responsabilidade é sua.
+11=Valeu, velho amigo...
+12=N-Nenhum de vocês pode ter um pingo de respeito por mim?! Nem um pinguinho?!
+13=Pode realizar a acareação da testemunha, Sr. Wright.
+14=(Eu até faria, se tivesse algum depoimento...)

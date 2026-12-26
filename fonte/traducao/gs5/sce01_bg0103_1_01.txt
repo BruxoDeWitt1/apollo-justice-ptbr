@@ -1,0 +1,9 @@
+1=18 de abril|Mansão Kyubi - Sala da Raposa
+2=Ei, estamos tentando conduzir uma investigação aqui!
+3=Voltem mais tarde, quando a gente terminar.
+4=*ai, ai*
+5=(Fazer o quê? Vamos ter que arrumar um jeito de matar o tempo.)
+6=Vamos falar com o Sr. L'Beleza enquanto a gente espera.
+7=Está bem, eu queria mesmo perguntar uma coisa para ele.
+8=Se procuram o assessor do prefeito Tenma, eu o vi no jardim há pouco.
+9=Já estamos acabando. Enquanto isso, vão fazer companhia àquele narcisista.

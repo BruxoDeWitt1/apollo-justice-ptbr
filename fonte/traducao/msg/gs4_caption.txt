@@ -1,0 +1,16 @@
+0=Aponte o local relevante
+1=Borrife o luminol
+2=Examine os vestígios de sangue
+3=Selecione a digital a examinar
+4=Aplique pó nas digitais
+5=Examine a digital
+6=Selecione sua resposta
+7=Recrie a cena do crime!
+8=Descubra o tique da testemunha
+9=Selecione a pintura a examinar
+10=Julgue o réu com sabedoria...
+11=Borrife o reagente de detecção
+12=Localize a deixa perdida
+13=Localize o tiro
+14=Prova de que ele tocou com uma mão
+15=Gire o dial para focar uma camada

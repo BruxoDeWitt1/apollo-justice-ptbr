@@ -1,0 +1,17 @@
+0=Esta é a criança que nasceu do Dhurke e da rainha Amara há quinze anos.
+10=O promotor Sahdmadhi parece absolutamente sem palavras.
+11=Bom, antes que todo mundo fique sem palavras, preciso confessar...
+12=Eu errei. Desculpa.
+16=Pensa na idade que teria hoje o bebê desta foto de quinze anos atrás.
+17=Quem a gente conhece que se encaixa?
+18=C-Certo, Sr. Wright.
+19=Agora eu acerto.
+20=(Todas aquelas coisas estranhas que ela dizia... Agora tudo faz sentido...)
+41=...Agora entendi, Nahyuta, por que você faz tudo o que mandam.
+43=A outra criança que nasceu do Dhurke e da rainha Amara era--
+45=Creio saber o que você vai dizer...
+46=...mas não permitirei que chame uma alma inocente de filha de pecadores.
+47=.........Imaginei que você ia tentar me impedir.
+48=Afinal, só de revelar isso, já se põe em perigo quem você tenta proteger.
+49=...Urgh.
+50=Acho que isto aqui deixa claro do que eu tô falando.

@@ -1,0 +1,12 @@
+0=Será possível que alguém mexeu no corpo depois que a vítima caiu na lanterna?
+1=A defesa acredita... que é possível que a ré tenha mexido no corpo da vítima!
+2=O-O que você tá fazendo, Nico?!
+3=Tá apoiando o que a Ema disse?!
+4=......Ops! Eu queria dizer que não!
+5=Ou seja, quer afirmar exatamente o contrário do que acabou de dizer?
+6=Uma reviravolta tão dramática...
+7=...merece uma punição igualmente dramática.
+8=Não precisa fazer tanto drama, Meritíssimo...
+9=(Bom, então só me resta uma resposta. Agora não posso errar!)
+14=Desculpa, detetive, mas não tem como terem mexido no corpo depois da morte.
+15=Ah, é? E por que tem tanta certeza?

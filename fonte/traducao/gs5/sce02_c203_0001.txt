@@ -1,0 +1,15 @@
+0=21 de julho|Aquário Vento em Popa - Palco do Show
+1=(Então é aqui que fazem o Espetáculo Bucaneiro, é...)
+2=(Parece que a polícia já terminou o trabalho aqui.)
+3=Ei! São vocês, advogados!
+4=Como puderam deixar prenderem a Sasha?!
+5=Eu não pedi para cuidarem dela?!
+6=Sentimos muito por não termos evitado a prisão...
+7=...mas, como advogados dela, vamos fazer tudo o que pudermos.
+8=............ Foi mal ter me exaltado...
+9=Se eu puder ajudar a Sasha de algum jeito, é só falar.
+10=Sr. Marlon, pode confiar no Sr. Nico.
+11=Eu também vou fazer o que puder, com este [kit de períssia]!
+12=Vou fazer [períssia] em cada cantinho daqui!
+13=É isso aí, Sardinha! Pode mexer em tudo por aqui!
+14=(Quero examinar este lugar, mas é melhor falar com o Sr. Rimas também.)

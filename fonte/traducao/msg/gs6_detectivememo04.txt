@@ -1,0 +1,7 @@
+0=Recuperar o Orbe da Fundadora
+3=- Testemunhar a entrega do Orbe da|  Fundadora.|- A outra parte é um arqueólogo da|  Aldeia Kurain.
+4=Assassinato do Ministro da Justiça Inga
+7=- O corpo do Inga foi achado no túmulo.|- O Dhurke foi resgatar a Maya Fey,|  mas foi preso por suspeita de|  matar o Inga.
+8=Assassinato da Rainha Amara
+10=Falecida
+11=- Morreu há 23 anos, quando atearam|  fogo à residência particular dela.|- Acredita-se que o Dhurke tenha|  começado o incêndio.

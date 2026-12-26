@@ -1,0 +1,4 @@
+0=Voltar
+1=Digite o código
+2=Código incorreto
+3=Código confirmado

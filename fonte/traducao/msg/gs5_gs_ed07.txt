@@ -1,0 +1,12 @@
+0=Vou ficar ótimo, vou ficar ótimo, vou ficar ótimo...|
+1=Vou ficar ótimo, vou ficar ótimo, vou ficar ótimo...|- Faltam quinze segundos.
+2= |- Faltam quinze segundos.
+13=Lançar!
+14=Sr. Estrela!
+15=O senhor vai ficar ótimo!
+16=É só acreditar em si mesmo!
+17=A Lua está mais perto do que parece!
+18=Valeu, pessoal.
+19=Eu não teria voltado ao espaço|se não fosse por vocês.
+20=Aê, iuuupiiii!
+21=Isso aííí!

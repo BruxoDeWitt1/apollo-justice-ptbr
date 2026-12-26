@@ -1,0 +1,13 @@
+0=P-Promotor Blackquill!
+2=Que bela farsa conduzem aqui. Quase morro de rir.
+3=...Promotor Blackquill, do que está falando?
+4=Falo de que seu argumento se baseia numa premissa totalmente falsa.
+5=C-Continue. Estamos ouvindo. [(Será este o milagre de que preciso?!)
+6=(Mas o que o promotor Blackquill está tramando...?)
+7=............Sete anos. Por sete longos anos...
+8=...este caso não me saiu da mente. Não houve um instante em que não pensei nele.
+9=Fui eu quem matou minha mentora, e não creiam que podem mudar esse fato agora.
+10=Vossa Calvície, irei ao banco das testemunhas, e não aceito recusa!
+11=C-Claro, promotor Blackquill. Vá em frente, por favor.
+12=-- Sete Anos Atrás --
+13=Fui ao Centro Espacial Cosmos com a intenção de matar a Dra. Cykes!

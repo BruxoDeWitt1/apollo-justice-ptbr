@@ -1,0 +1,15 @@
+0=Está satisfeito agora?
+1=Não há uma única falha no álibi do abade Em'mim.
+2=(S-Se eu desistir agora, acabou!)
+3=E-Espere aí!
+4=(Há alguma coisa, QUALQUER coisa errada no depoimento do sacerdote?)
+5=Espere... Deixe para lá.
+6=Foi o que pensei.
+7=Afinal, não pode haver outro assassino além da acusada.
+8=De fato. E, portanto, não vejo necessidade de prosseguir.
+9=(Quero mesmo desistir agora?)
+10=(Se eu desistir, a Maya vai ser condenada.)
+11=(Não havia mesmo nada de errado no depoimento do sumo sacerdote?)
+12=Por favor, Vossa Magistratura, espere.
+20=HÁ uma falha no depoimento do sumo sacerdote!
+21=Há? Pois então talvez possa explicar qual seria.

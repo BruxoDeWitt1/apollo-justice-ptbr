@@ -1,0 +1,10 @@
+0=Bom, naquele dia...|          *cof*
+1=Eu assistia da|    galeria...|    *cof, cof*
+2=A bomba             |   explodiu...  |       *cof*
+3=|*cof* E os destroços||     começaram a cair...
+4=Caíram em cima|     de mim... *cof, cof*
+5=Tentei correr,|   mas fui lenta demais.
+6=Antes de eu fugir,|  a bomba explodiu.
+7=Levei um susto tão         |    grande que tropecei! |    E os destroços|      caíram em mim.
+8=Achei que                 |    era o meu fim...
+9=|Mas aí o Apollo||   veio e me salvou!

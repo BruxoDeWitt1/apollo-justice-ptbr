@@ -1,0 +1,13 @@
+0=O-O-O quê?!
+1=Salvo a entrada do vestíbulo, não há outro modo de fugir da mansão, há?
+2=Não estou me sentindo muito bem.
+3=Espera! Acho que TEM outro jeito de fugir além da entrada!
+4=Tem uma janela grande no vestíbulo.
+5=Dá para escapar por ela sem ser visto pela câmera.
+7=Hmph. Preciso apontar cada detalhe crucial à defesa?
+8=Parece que, além de cérebro, lhes falta talento para investigar.
+9=Aquele é o lado do penhasco.
+10=O único assassino a fugir por ali seria um assassino morto.
+11=N-Nooooooooon!
+12=Espera... Então o assassino não fugiu pela janela do vestíbulo?
+13=Mas que droga, hein?

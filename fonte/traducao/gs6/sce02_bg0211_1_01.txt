@@ -1,0 +1,9 @@
+0=A tampa daquele bueiro... Está aberta!
+1=Au, au, au, au!
+2=Eita! O que foi, Sohm'bra?!
+3=Ele farejou alguém ou alguma coisa no bueiro?
+4=(Hmm, será...)
+5=O Sohm'bra conseguiria rastrear o Sr. Reb'eldi com algo que tivesse o cheiro dele?
+6=N-Não sei...
+7=(Sinto que tenho alguma coisa com o cheiro do Sr. Reb'eldi...)
+8=(Algo em que ele possa ter tocado...)

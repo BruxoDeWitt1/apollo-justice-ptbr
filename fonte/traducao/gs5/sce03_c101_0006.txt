@@ -1,0 +1,17 @@
+0=Olhem a foto em que as luzes tão baixas e o holofote tá na Srta. Woods.
+1=Reparem nas mãos do Sr. Machado, ali na bancada da acusação.
+2=Como podem ver, tão brilhando, igualzinho à tinta da Srta. Woods.
+3=Hmm... Estão brilhando mesmo. E bastante, devo dizer.
+4=Mas por que ele passaria tinta fluorescente nas mãos para a simulação?
+5=A resposta é: não passaria, não de propósito. Foi quando ele vestiu o figurino.
+6=Oh...? Quer dizer, oh! Isso significa...! ......O que mesmo?
+7=Que a pessoa fotografada com o figurino não era a nossa cliente, Juniper Woods.
+8=Era o colega dela, Robin Machado!
+9=O QUÊÊÊÊÊÊÊÊÊ?!
+10=...E pensar que você conseguiu mesmo provar isso...
+11=Bom, nunca se sabe o que vem depois. Essa é a emoção do tribunal!
+12=Hmm... Então...
+13=...quer dizer que o Robin é o nosso culpado...?
+14=Hmm... Bom... É o que parece...
+15=Hmph. Muito bem, que seja Robin Machado!
+16=Ele está na galeria, suponho? Mostre-se! Eu o desafio para um duelo!

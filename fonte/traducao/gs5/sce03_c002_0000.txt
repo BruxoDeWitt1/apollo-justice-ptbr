@@ -1,0 +1,16 @@
+1=A escola inteira está em polvorosa. Não vai mais ter aula hoje.
+2=Um assassinato na escola... É a última coisa que eu esperava de uma academia de direito.
+3=Vou contar ao Prof. Meyos o que vimos quando achamos o corpo.
+4=Vocês dois esperem aqui até falarem com a polícia.
+5=Sim, Chefe!
+6=*ai, ai* Não acredito que isso está acontecendo.
+7=Não acredito que a gente tem que esperar. Não consigo ficar parada numa hora dessas.
+8=(Tomara que a Junie não tenha desmaiado com o choque.)
+9=Ah! Thena... er, quer dizer, Athena. Aí está você.
+10=Junie! Que bom te ver! Eu tava com medo de que...
+11=Não se preocupe. Afinal, sou a presidente do grêmio. Preciso ser forte.
+12=Presidente do grêmio? Uau, tô impressionada.
+13=(Ela mudou mesmo. Antes era meio doentinha e tímida.)
+14=Juniper, não é? Podemos fazer umas perguntas?
+15=É, a gente tá presa aqui esperando a polícia. E não tem muito o que fazer.
+16=Claro, o que gostariam de saber?

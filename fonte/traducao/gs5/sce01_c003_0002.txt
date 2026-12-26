@@ -1,0 +1,10 @@
+0=Bom, mãos à obra!
+1=A gente tem que achar pistas ligadas ao crime, né?
+2=Isso. Investigando o local, devemos achar alguma [prova] para o julgamento.
+3=Vamos ver a cena do crime de ângulos diferentes.
+4=Nunca se sabe o que se esconde logo ali, né?
+5=Então a gente move o cursor com §...
+6=E muda a perspectiva com §.
+7=Se quiser examinar um ponto específico, é só selecionar.
+8=Beleza, vamos olhar cada cantinho!
+9=Nous allons commencer! Vamos começar!

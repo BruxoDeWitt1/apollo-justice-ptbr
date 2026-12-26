@@ -1,0 +1,10 @@
+0=...Não tenho mais tempo para conversa fiada.
+1=Preciso me preparar para o julgamento de amanhã.
+2=Agora, se me derem licença...
+5=Senti um turbilhão de emoções vindo de dentro do promotor Sahdmadhi agora.
+6=Raiva, choque, perplexidade...
+7=...e uma tristeza gelada, funda e escura como um abismo.
+8=É, eu também percebi.
+9=Parece que o Dhurke não vai ser o único que vai precisar da minha ajuda amanhã.
+10=...Acho que é hora de fazer outra visita à rainha Ga'ran...
+11=...e perguntar sobre a irmã dela, a Amara.

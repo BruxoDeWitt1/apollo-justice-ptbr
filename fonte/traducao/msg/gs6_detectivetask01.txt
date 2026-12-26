@@ -1,0 +1,7 @@
+0=Falar com a Trucy no centro de detenção.
+1=Procurar o caderno da Trucy no|camarim.
+2=Investigar a cena do crime.
+3=Devolver o caderno à Trucy.
+4=Provar que a assinatura da Trucy é falsa.
+5=Investigar a passagem sob o palco.
+6=Apurar onde o Roger Ibopetti estava|durante o show.

@@ -1,0 +1,7 @@
+0=Criando dados salvos...|Não feche o jogo.
+1=Falha ao salvar.
+2=Espaço de armazenamento insuficiente para salvar.|Inicie o jogo novamente com pelo menos {0} MB|de espaço livre.
+3=Salvando o jogo. Aguarde um momento.
+4=Carregando...|Não feche o jogo.
+5=Ocorreu um erro. Falha ao carregar os dados salvos.
+6=Não foi possível ler os dados salvos.|Atualize o jogo para a versão mais recente.

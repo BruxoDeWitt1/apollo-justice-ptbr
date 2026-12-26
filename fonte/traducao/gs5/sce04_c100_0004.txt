@@ -1,0 +1,17 @@
+0=Haaaaaaaaaaaaaaaangh... Da liberdade do espaço às paredes de uma cela...
+1=Mas aquele promotor disse que o céu da noite não é tão ruim visto pelas grades.
+2=............O senhor tá ótimo! Salomão Estrela está ótimo! Vai dar tudo certo!
+4=E Athena Cykes está ótima! Vamos, Sr. Wright! O senhor também!
+5=(Preciso mesmo...?) [Phoenix Wright está ótimo...
+6=Não tô ouviiiiiiindooooooo!
+7=Ph-Phoenix Wright está ótimo!
+8=A gente ainda vai levar o senhor de volta ao espaço, Sr. Estrela!
+9=Acredita na sua inocência e confia na gente!
+10=O Apollo acreditava de coração no senhor, e isso me basta.
+11=Eu também acredito!
+12=............Obrigado. Obrigado aos dois. Vou confiar em vocês.
+13=E juro que vou voltar ao espaço! Antes, só preciso de um veredito de "inocente"!
+14=(É mesmo bom afirmar, de vez em quando, que estamos todos ótimos.)
+15=Muito bem, Sr. Wright!
+16=Vamos começar a investigação do Centro Espacial! Pronto!
+17=Boa ideia. Vamos!

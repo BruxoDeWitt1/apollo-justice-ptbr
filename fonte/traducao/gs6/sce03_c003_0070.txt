@@ -1,0 +1,5 @@
+0=Vamos ver. Onde ficava esta carta "G" originalmente?
+1=......Hmpf. As manchas não batem se você puser essa carta aí.
+2=Como não enxerga isso? Essa franja ridícula está tapando sua visão?
+3=Ei, não precisa ser grosso assim! Afe, tanto faz. Vou tentar de novo...
+8=Perfeito! Tá. Agora é a carta "[O]" do cachorro.

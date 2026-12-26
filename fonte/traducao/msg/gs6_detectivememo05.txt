@@ -1,0 +1,3 @@
+0=Assassinato num Casamento
+3=- A vítima foi achada morta a|  pancadas depois da festa.|- A Ellen é a principal suspeita do|  assassinato.
+6=- A Ellen é a principal suspeita.|- Para manter o crime da Ellen em|  segredo, todos os parentes|  conspiraram para encobri-lo.

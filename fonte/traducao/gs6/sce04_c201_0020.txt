@@ -1,0 +1,16 @@
+0=18 de maio|Palácio de Ga'ran - Residência Real
+1=Apollo! O que aconteceu?!
+2=......Não sei dizer ao certo.
+3=Mas, pelo que deu pra ver, parece que o Dhurke matou o ministro Inga.
+4=O quêêêêêêêêê?!
+5=Será que ele fez isso pra salvar a Srta. Fey?
+6=É o mais provável... Mas vai saber. Tô muito confuso agora...
+7=M-Meu pai... Ele...? Não pode ser!
+8=Preciso ver com os meus próprios olhos!
+9=Vossa Benevolência! Não podemos permitir que passe!
+10=Tolos! Saiam da frente!
+11=Perdoe-nos! Mas são ordens diretas de Sua Eminência, a rainha Ga'ran!
+12=Uuuuuuuuuh! Pai... Oh, meu pai...!
+13=Dhuuuuurke! Você vai pagar por isto!
+14=...Apollo, vamos nos reunir em outro lugar.
+16=(Dhurke... Não foi você de verdade... né?)

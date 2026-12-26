@@ -1,0 +1,3 @@
+0=V-Você está bem?!
+1=Q-Quem é você...?
+2=S-Socorro!|Alguém chame uma ambulância!

@@ -1,0 +1,16 @@
+0=-- O Direito de Ficar Calado --
+7=S-Sr. Nichody! Por que você não disse nada?!
+9=(Ele acabou de tirar uma foto minha... ou coisa assim...!)
+10=Você quer que eu fale por vontade própria, torcendo para eu dar com a língua nos dentes.
+11=Não é um plano muito impressionante... nem um cérebro, diga-se de passagem.
+12=(Ai... Precisava disso...?)
+13=Se quer saber de algo, VOCÊ faz a pergunta.
+14=Eu responderei, mas não pretendo declarar nada por conta própria.
+16=O que ele tá tentando fazer, Nico?
+17=A estratégia dele é o silêncio, pra não cair em contradição.
+18=Espertinho...
+19=Chega de mentiras, Sr. Nichody. De agora em diante, só nos dirá a verdade!
+21=O-O que pensa que está fazendo?!
+22=Ninguém pediu para você falar. Fique quieto aí e vá brincar com os seus babados.
+23=C-Como ousa?!
+24=Bem! A situação é pouco convencional, mas prossiga, por favor, Sr. Wright.

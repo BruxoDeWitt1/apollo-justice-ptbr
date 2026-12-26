@@ -1,0 +1,15 @@
+0=O Museu Espacial
+1=Uma réplica em tamanho real da HAT-1|e itens importantes da exploração|espacial e da expedição da HAT-1|estão em exposição.|O Museu Espacial abre ao público|todos os dias do ano,|das 9h às 19h.|
+3=Hora estimada da morte: entre|13h e 15h do dia 7 de outubro.|Causa: morte instantânea por|uma facada no coração.
+5=- Policiais e tropa de choque deram|  instruções de evacuação na hora.|- Faltou energia, e as áreas|  afetadas ficaram no escuro.|- A segurança passou para a energia|  de emergência e seguiu funcionando.|- Os evacuados foram para o abrigo no subsolo.
+6=Oxigênio Restante nos Tanques
+7=O visor no ombro esquerdo do astronauta|mostra o oxigênio restante. Depois do|incidente, o tanque da vítima estava|rompido, com 0% de oxigênio. O do|Estrela, que diz ter carregado a vítima,|estava com 80%. Os tanques funcionavam|normalmente na ocasião.
+8=Recursos da Série Ponca
+9=- Detecta a presença de humanos com o|  sistema detector de batimentos.|- Reconhece pessoas pelo crachá|  do traje ou da jaqueta.|- Também reconhece pelo rosto, depois|  que ele é cadastrado.|- Deduz as emoções pelo tom de voz e|  consegue conversar com as pessoas.
+10=Sistema de Leitura de Digitais
+11=- Só são autorizadas as digitais do|  diretor Cosmos, do Estrela e do Terran.|- Uma empresa de segurança|  independente guarda os registros.|- A energia de reserva o mantém|  funcionando quando falta luz.|- As tentativas de uso também são|  gravadas pela câmera de segurança.
+12=- Só são autorizadas as digitais do|  diretor Cosmos, do Estrela e do Terran.|- Tem energia de reserva.|- As tentativas de uso são gravadas|  pela câmera de segurança.|- As digitais do Estrela estavam na tela|  do leitor após o incidente.
+13=Lab. de Robótica: Lado Oeste
+14=- O corpo da vítima foi achado na|  mesa de operação.|- Uma katana, a jaqueta da vítima|  e um carrinho estavam por perto.
+15=Lab. de Robótica: Lado Leste
+16=- A Rocha Lunar foi roubada.|- Vê-se a cápsula Esperança na bancada.|- Há baús com rodinhas para equipamento,|  uma estação de recarga de robôs e um kit|  de ferramentas no chão.|- Há um pergaminho e uma máscara de|  teatro japonês na parede.

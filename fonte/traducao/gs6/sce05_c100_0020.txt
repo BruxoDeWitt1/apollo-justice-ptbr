@@ -1,0 +1,15 @@
+1=Ema Celestini. Investigadora forense.
+2=E-E eu só queria dizer, senhor...!
+3=Que é uma grande honra tá no mesmo tribunal que você!
+4=......Hm?
+5=Ah, é mesmo... Você é fã do Edgeworth, né, Ema?
+6=A gente é bem amigo e tal, Sr. Wright...
+7=...mas, só desta vez, pretendo testemunhar pela acusação com toda a lealdade!
+8=E digo isso de todo o coração!
+9=Heh. Não espero menos de você.
+10=Sim, senhor! Vou dar o meu melhor!
+11=Parece que você perdeu o concurso de popularidade pro Sr. Edgeworth, Nico.
+12=...Ah, nem ligo. Além disso...
+13=...ela vai ver quem é o melhor advogado quando eu ganhar este julgamento.
+14=É... Talvez aí você nem ligue de verdade.
+15=Agora, detetive Celestini, por favor.

@@ -1,0 +1,11 @@
+0=(O Igor viu o rosto do verdadeiro assassino! É um depoimento ocular ultracrítico!)
+1=(Ele deve ter ficado com tanto medo...)
+2=(...Peraí. O que é que essa única emoção tá fazendo aí...?)
+3=Igor, esta emoção é contraditória com o que você falou.
+4="Contradi..." Hã? O que é isso?
+5=Hmm, vamos ver... É que o que você sentiu e o que você falou não combinam.
+6=Q-Quer dizer que eu fiz coisa feia?
+7=Não, não, não é isso que eu...
+8=D-Desculpa mesmo! Vou tentar ser bonzinho de agora em diante, juro! *snif*
+9=Ai, ai. Não tô chegando a lugar nenhum.
+10=(Hmm... Vai ver quem errou fui EU. É melhor repensar isso.)

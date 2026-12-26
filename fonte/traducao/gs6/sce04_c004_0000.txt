@@ -1,0 +1,11 @@
+0=16 de maio|???
+1=Ei, Apollo. Está me ouvindo?
+2=...Unngh. [(.........Dhurke?)
+3=Hã? Onde a gente tá?
+4=Uau! Que lugar é este?!
+5=Também fiquei espantado. Estas ruínas parecem bem antigas.
+6=Com certeza não é o que se espera encontrar no meio de uma caverna.
+7=Vai ver o doutor escondeu o orbe por aqui?
+8=Tipo, aquilo ali parecem pegadas.
+9=Filho, acho que a nossa pequena aventura está prestes a render frutos!
+10=Hora de achar aquele orbe!

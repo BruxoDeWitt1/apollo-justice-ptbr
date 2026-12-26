@@ -1,0 +1,12 @@
+0=25 de outubro|Academia Jurídica Têmis - Palco ao Ar Livre
+2=É imaginação minha ou alguma coisa se mexeu?
+3=Boa tarde, vocês dois.
+4=Promotor Gavin. O que está fazendo aqui?
+5=Não acha que entrar assim na escola, de fininho... é meio suspeito?
+6=Pois saiba que continuo a minha investigação, no mais absoluto sigilo.
+7=Não quero ser pega de surpresa de novo no julgamento de amanhã.
+8=Então temos que investigar bem hoje. Pode nos dar uma mãozinha?
+9=Não sou de recusar ajuda a uma donzela em perigo.
+10=Mas nem precisava pedir, Fräulein. Eu pretendia ajudar desde o começo.
+11=O senhor é o máximo, promotor Gavin!
+12=(Certo, hora de investigar a fundo. Aposto que deixamos passar muita coisa ontem!)

@@ -1,0 +1,10 @@
+0=Relato do Sehgui anexado ao Processo.
+1=Foto da Canalização anexada ao Processo.
+4=Sehgui, você não saberia como este vaso caiu, saberia?
+6=É que Sua Benevolência me contou uma coisa bem interessante.
+10=O "cachorro tantã" que ela mencionou não seria o Sohm'bra, seria?
+11=...Uuh...!
+12=......... Acho que o senhor farejou a verdade.
+13=Desculpe ter mentido. É que fiquei com medo de levar bronca.
+14=Sei que não devia mentir assim pra um advogado.
+15=Não, não é bom mentir assim pra ninguém. Vamos falar só a verdade, tá, Sehgui?
