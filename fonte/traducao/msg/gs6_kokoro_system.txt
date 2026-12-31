@@ -1,0 +1,5 @@
+0=Qual é a emoção inesperada?
+1=Qual é a causa dessa perturbação?
+301=RUÍDO    
+302=ATUALIZAÇÃO
+303=TCHAU

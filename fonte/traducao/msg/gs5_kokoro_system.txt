@@ -1,0 +1,12 @@
+0=Qual é a emoção inesperada?
+1=O que está causando este ruído?
+2=Aperte o botão Localizar (<ICN 4>)!
+3=Aperte o botão Sondar (<ICN 4>)!
+4=Aponte o yokai na roda de fogo!
+5=O que causa a raiva e a tristeza?
+6=O que está causando a raiva?
+7=O que está causando a alegria?
+8=O que causa as emoções fortes?
+307=RUÍDO    
+308=ATUALIZAÇÃO
+309=TCHAU

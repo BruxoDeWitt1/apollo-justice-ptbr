@@ -34,22 +34,36 @@ def cabe(R,W,H,z,cx):
     print('escala %.2f'%k); return r
 T=gritos.LAY; sem=lambda W:[(x,[c for c in l if c[0]!='!'],f+12) for x,l,f in W]
 PAL={'calma':sem(T['etc00b'][1]),'tome':sem(T['etc012'][1]),'tepeguei':sem(T['minuku'][1]),'protesto':sem(T['etc00a'][1]),
-  'entendi':[(14,[('E',860,1030,0,.95),('n',420,850,0,1),('t',560,800,0,1),('e',400,740,0,1.05),('n',400,700,0,1),('d',640,650,0,1),('i',470,600,0,1)],0)],
+  'entendi':[(14,[('E',860,1030,0,.95),('n',420,850,0,1),('t',560,800,0,1),('e',400,740,0,1.05),('n',400,700,0,1),('d',640,650,0,1),('i',500,600,0,1.05,26)],0)],
 
  'silencio':[(14,[('S',1000,1150,0,.95),('l',700,830,0,1),('ê',560,770,0,1),('n',390,735,0,1),('c',370,690,0,1),('i',470,700,0,1),('o',390,610,0,1)],4)]}
 def palavra(n,W,H,cx,z=2): return estilo(cabe(gritos.mascara(PAL[n],(2600,1500),z),W,H,z,cx),W,H,z)
 def letra(ch,W,H,cx,z=3,esc=1):
     g=gritos.glifo(L[ch]); m=np.array(g)>127; return estilo(cabe([m],W,H,z,cx),W,H,z,ext=(26,28))
+# "Protesto" letra por letra (estado DRAMATIC): o jogo desenha 9 letras em posicoes fixas (feitas para "Objection") + a "!" original.
+# (recorte na textura, centro na tela, tamanho na tela) dos quadros 2 a 10 do bigfont.gui; as letras saem do desenho da palavra
+# inteira e cada uma vai no quadro que a contem, para a palavra montar certo. O quadro 7 fica vazio; nao desenhar outra "!".
+Q={2:((1976,1792,2496,3072),-420,-18,332,817.5),3:((2496,1792,3088,3072),-305,-18,337,817.5),4:((3072,1792,3584,3072),-199,-18,328,822),
+   5:((1984,3072,2304,3840),-74,-103,204.5,494),6:((2304,3072,2624,3840),40,-106,204.5,494),8:((2944,3072,3200,3840),181,-196,164,494),
+   9:((3200,3072,3520,3840),259,-116,207,512),10:((3520,3072,3968,3840),377,-106,289,496.5)}
+def dramatica(b,z=3,k=.64,cy=-389):
+    R=gritos.mascara(PAL['protesto'],(2600,1500),2)
+    b.paste((0,0,0,0),(1984,1792,3584,3072)); b.paste((0,0,0,0),(1984,3072,3968,3840))
+    # (quadro, x inicial na tela, alargamento)
+    for m,(q,x,kx) in zip(R,[(2,-578,.965),(3,-328,.96),(4,-198,1),(5,-107,1),(6,14,1),(8,107,1),(9,191,1),(10,292,1.06)]):
+        (x0,y0,x1,y1),px,py,w,h=Q[q]; W,H=x1-x0,y1-y0; ys=np.flatnonzero(m.any(1)); xs=np.flatnonzero(m.any(0)); fx,fy=W/w,H/h
+        g=Image.fromarray((m[ys[0]:ys[-1]+1,xs[0]:xs[-1]+1]*255).astype('uint8')); g=np.array(g.resize((round(g.width/2*k*kx*fx*z),round(g.height/2*k*fy*z)),Image.LANCZOS))>127
+        X=round((x-px+w/2)*fx*z); Y=round((ys[0]/2*k+cy-py+h/2)*fy*z); p=np.zeros((H*z,W*z),bool)
+        sob=(X-12*z,Y-12*z,W*z-X-g.shape[1]-38*z,H*z-Y-g.shape[0]-40*z)
+        if min(sob)<0: print('sem folga',q,[v//z for v in sob])
+        p[Y:Y+g.shape[0],X:X+g.shape[1]]=g
+        L=estilo([p],W,H,z,ext=(26,28)); b.alpha_composite(L,(x0,y0))
 if __name__=='__main__':
     S=sys.argv[1]; a=Image.open(P/'gs5_bigfont00_iml4_en.png').convert('RGBA'); b=Image.open(P/'gs5_bigfont01_iml4_en.png').convert('RGBA')
-    for n,(x,y),cx in [('calma',(0,0),(120,30,1740,1300)),('entendi',(1872,0),(80,40,1700,1300)),('tome',(0,1328),(120,14,1740,1314)),('tepeguei',(1872,1328),(80,14,1720,1314)),('protesto',(0,2656),(60,20,1800,1300))]:
+    for n,(x,y),cx in [('calma',(0,0),(120,30,1700,1300)),('entendi',(1872,0),(60,40,1540,1300)),('tome',(0,1328),(120,14,1740,1314)),('tepeguei',(1872,1328),(80,14,1720,1314)),('protesto',(0,2656),(60,20,1745,1300))]:
         a.paste(palavra(n,1872,1328,cx),(x,y))
     b.paste(palavra('silencio',1984,1536,(50,30,1960,1500)),(0,1792))
-    ex=b.crop((3584,1792,3904,3072)) # "!" original
-    C=[(1976,1792,2496,3072,'P',(19,200,505,1230)),(2496,1792,3072,3072,'r',(40,420,520,1080)),(3072,1792,3584,3072,'o',(20,330,480,1020)),
-       (1984,3072,2304,3840,'t',(6,60,314,700)),(2304,3072,2624,3840,'e',(6,130,300,660)),(2624,3072,2944,3840,'s',(5,60,305,640)),(2944,3072,3200,3840,'t',(4,30,252,620)),(3200,3072,3520,3840,'o',(10,60,305,590))]
-    for x0,y0,x1,y1,ch,cx in C: b.paste(letra(ch,x1-x0,y1-y0,cx),(x0,y0))
-    q=Image.new('RGBA',(448,768)); e=ex.crop(ex.getbbox()); e=e.resize((int(e.width*.72),int(e.height*.72)),Image.LANCZOS); q.paste(e,(120,30)); b.paste(q,(3520,3072))
+    dramatica(b)
     o=Image.new('RGB',(1840,920),(90,90,120))
     for i,(t,n) in enumerate(((a,'00'),(b,'01'))):
         t.save(OUT/f'gui__gs5__1_ig__12_cutin__tex__bigfont{n}_iml4.en.png'); t=t.copy(); t.thumbnail((910,910)); o.paste(t,(i*920,0),t)
